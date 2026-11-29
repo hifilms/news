@@ -1,6 +1,60 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Jose Mourinho comes to Vinicius Jr's defence after boos erupt due to loss against Alaves",
+    "desc": "Real Madrid hit a roadblock in their brilliant run of form of late; the side took on Alaves at the Santiago Bernabeu in the La Liga, and while many expected Madrid to come out on...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/football/jose-mourinho-comes-to-vinicius-jr-s-defence-after-boos-erupt-due-to-loss-against-alaves-2026-11-29-1060660",
+    "time": "2026-11-29T06:32:17.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "New Zealand assert dominance on Day 3, put India under pressure with 243-run lead in Christchurch",
+    "desc": "Day 3 of the ongoing second Test between India and New Zealand saw India come out to bat on a score of 116/6 with Dhruv Jurel and Anshul Kamboj at the crease. While all hopes...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/new-zealand-assert-dominance-on-day-3-put-india-under-pressure-with-243-run-lead-in-christchurch-2026-11-29-1060659",
+    "time": "2026-11-29T06:09:25.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Why was Mohammed Siraj not brought in as the substitute against New Zealand? Former cricketer opines",
+    "desc": "The Indian team continued the second Test of the ongoing series against New Zealand. Day 3 of the clash saw India continue from 116/6 with Dhruv Jurel and Anshul Kamboj on strike. With an inspirational...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/why-was-mohammed-siraj-not-brought-in-as-the-substitute-against-new-zealand-former-cricketer-opines-2026-11-29-1060655",
+    "time": "2026-11-29T05:24:15.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Mauricio Pochettino makes his feelings clear as Manchester United continue winless run in the Premier League",
+    "desc": "Manchester United’s horrid run in the Premier League has continued; the 20-time league champions are in the relegation battle, finding themselves in 19th place in the standings. After consistent losses in the league, United lost...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/football/mauricio-pochettino-makes-his-feelings-clear-as-manchester-united-continue-winless-run-in-the-premier-league-2026-11-29-1060651",
+    "time": "2026-11-29T04:17:09.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Prasidh Krishna comes in as concussion substitute as Akash Deep gets subbed out against NZ in Christchurch",
+    "desc": "The Indian team continued the second Test of the ongoing series against New Zealand. The two sides met at Hagley Oval for the clash in Christchurch, and the visitors posted a total of 246 runs...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/prasidh-krishna-comes-in-as-concussion-substitute-as-akash-deep-gets-subbed-out-against-nz-in-christchurch-2026-11-29-1060645",
+    "time": "2026-11-29T02:47:58.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Sourav Ganguly brushes aside Vaibhav Sooryavanshi's comparisons with Sachin Tendulkar after recent double ton",
+    "desc": "Star India batter Vaibhav Suryavanshi is once again in the limelight; the 15-year-old rocked world cricket after he scored a double century in 53 deliveries against the UAE in the Asia Cup Rising Stars 2026....",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/sourav-ganguly-brushes-aside-vaibhav-sooryavanshi-s-comparisons-with-sachin-tendulkar-after-recent-double-ton-2026-11-29-1060643",
+    "time": "2026-11-29T02:05:42.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Sairaj Bahutule opens up on what went wrong for India after shaky Day 2 against New Zealand in Christchurch",
     "desc": "The Indian team continued the second Test of the ongoing series against New Zealand. After a fruitful Day 1, New Zealand further mounted pressure on the Indian team. Notably, the hosts posted 356 in the...",
     "img": "",
@@ -34,59 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/football/manchester-united-set-series-of-unwanted-records-after-humiliating-4-0-defeat-to-brentford-at-old-trafford-2026-11-28-1060630",
     "time": "2026-11-28T17:32:42.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "India beat China 3-1 in final, register hat-trick of Women's Asian Champions Trophy titles",
-    "desc": "India secured their fourth Women’s Asian Champions Trophy title on Saturday, beating a determined China 3-1 in the final at the International Sports Complex in Bhopal. The hosts recovered from a first-half deficit with three...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/hockey/india-beat-china-3-1-in-final-register-hat-trick-of-women-s-asian-champions-trophy-titles-2026-11-28-1060626",
-    "time": "2026-11-28T16:24:55.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "India announce squad for U19 Women's Asia Cup 2027, Bhavika Ahire named captain",
-    "desc": "India have announced a 15-member squad for the upcoming Under-19 Women’s Asia Cup 2027. Keeper-batter Bhavika Ahire has been announced as the new captain, while Anaadi Tagde has been selected as vice-captain. The tournament is...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/india-announce-squad-for-u19-women-s-asia-cup-2027-bhavika-ahire-named-captain-2026-11-28-1060625",
-    "time": "2026-11-28T15:57:14.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Nepal announce 15-member squad for ODI World Cup qualifier, Sandeep Lamichhane to lead",
-    "desc": "Nepal have announced a 15-member squad for the upcoming eight-team ODI World Cup Qualifier Playoff, starting December 4. Experienced leg-spinner Sandeep Lamichhane has been retained as captain, despite the team suffering a massive defeat to...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/nepal-announce-15-member-squad-for-odi-world-cup-qualifier-sandeep-lamichhane-to-lead-2026-11-28-1060623",
-    "time": "2026-11-28T15:13:13.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Mushfiqur Rahim confirms international retirement, set to play one final Test in February",
-    "desc": "Veteran Bangladesh cricketer and former captain Mushfiqur Rahim will bring his international career to an end after the opening Test against England in February 2027. Bangladesh Cricket Board (BCB) president Tamim Iqbal confirmed the 39-year-old’s...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/mushfiqur-rahim-confirms-international-retirement-set-to-play-one-final-test-in-february-2026-11-28-1060619",
-    "time": "2026-11-28T13:44:48.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Virat Kohli names India's historic Gabba triumph as most special Test win, recalls watching from hospital",
-    "desc": "Former India captain Virat Kohli has described India’s remarkable Test victory at the Gabba in 2021 as the most special win of his cricketing career. He recalled following the historic contest on his mobile phone...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/virat-kohli-names-india-s-historic-gabba-triumph-as-most-special-test-win-recalls-watching-from-hospital-2026-11-28-1060615",
-    "time": "2026-11-28T12:34:25.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Jacob Duffy bounces back against India after 'one of the worst weeks' in Wellington, credits NZC management",
-    "desc": "New Zealand pacer Jacob Duffy experienced a difficult outing in the first Test against India in Wellington. In the Christchurch Test, the 32-year-old bounced back with two wickets on Day 2 of the match. Reflecting...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/jacob-duffy-bounces-back-against-india-after-one-of-the-worst-weeks-in-wellington-credits-nzc-management-2026-11-28-1060610",
-    "time": "2026-11-28T11:48:43.000Z"
   }
 ];
