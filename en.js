@@ -1,5 +1,356 @@
 const newsData_en = [
   {
+    "cat": "Entertainment",
+    "title": "'Ramayana' OTT rights sold for Rs 450 crore? Producer Namit Malhotra breaks silence",
+    "desc": "Part 1', revealing that there has been no agreement with JioHotstar thus far. He encouraged audiences to immerse themselves in the cinematic experience at theaters before its eventual digital release. Although talks for an OTT premiere are ongoing, there are currently no confirmed plans.",
+    "img": "https://static.toiimg.com/photo/msid-136275234,imgsize-451214.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-ott-rights-acquired-for-rs-450-crore-by-a-leading-platform-producer-namit-malhotra-breaks-silence-audiences-should-enjoy-the-film-in-theatres/articleshow/136275186.cms",
+    "time": "2026-11-29T19:35:34.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "DMK has betrayed T.N.’s interests on delimitation: Aadhav Arjuna",
+    "desc": "He says the number of Lok Sabha seats should remain at the existing 543 for the next 25 years, and the 33% reservation for women should be implemented within the existing strength of the House",
+    "img": "https://th-i.thgim.com/public/incoming/5xekt7/article71758582.ece/alternates/LANDSCAPE_1200/DSC_8867.JPG",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-has-betrayed-tns-interests-on-delimitation-aadhav-arjuna/article71758481.ece",
+    "time": "2026-11-29T18:47:17.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Javokhir Sindarov beats D Gukesh in Game 5 to take lead in World Chess Championship",
+    "desc": "Javokhir Sindarov has triumphed over D Gukesh in an intense Game 5 of their championship, securing a 3-2 advantage in the overall 14-game series. This match showcased an intriguing rook endgame, emphasizing Sindarov's tactical brilliance. After a series of four draws, this pivotal victory could redefine the competition. Gukesh's next move will be crucial as he seeks to regain momentum in the ensuing games.",
+    "img": "https://static.toiimg.com/photo/msid-136274239,imgsize-62598.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-beats-d-gukesh-in-game-5-to-take-lead-in-world-chess-championship/articleshow/136274003.cms",
+    "time": "2026-11-29T18:33:11.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Support for the Delimitation Bill is ‘betrayal’: Uddhav Thackeray",
+    "desc": "Thackeray urges DMK chief to reconsider, says he is betraying Tamil Nadu; says Sharad Pawar should consider interests of State and country, not just party; Shiv Sena (UBT) whip to MPs includes six who joined Eknath Shinde",
+    "img": "https://th-i.thgim.com/public/incoming/7pzdjh/article71758375.ece/alternates/LANDSCAPE_1200/20261129425L.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/cities/mumbai/support-for-the-delimitation-bill-is-betrayal-uddhav-thackeray/article71758255.ece",
+    "time": "2026-11-29T18:21:08.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "FIR against Bhuvan Bam for alleged obscenity and objectionable act at Parul University",
+    "desc": "Controversy surrounds Bhuvan Bam following his suggestive remarks during a Parul University performance. A video from November 25 has surfaced where he, along with Sanjeeda Shaikh, reportedly crossed the line with inappropriate comments. The backlash led to a formal complaint alleging obscenity, prompting an FIR against Bam. Meanwhile, the university claimed it was unaware of the controversial performance at the time.",
+    "img": "https://static.toiimg.com/photo/msid-136273929,imgsize-166080.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/fir-against-bhuvan-bam-for-alleged-obscenity-and-objectionable-act-at-parul-university-in-vadodara-fir-registered-under-bns-section-296/articleshow/136273880.cms",
+    "time": "2026-11-29T18:18:37.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Thirupparankundram case shows Article 144 allows State little wriggle room",
+    "desc": "Article 144 of the Constitution gives no breathing space or discretion to civil and judicial authorities; it binds all authorities, civil and judicial, in the territory of India to act in aid of the Supreme Court",
+    "img": "https://th-i.thgim.com/public/incoming/4kzywg/article71758607.ece/alternates/LANDSCAPE_1200/20261128495L.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-case-shows-article-144-allows-state-little-wriggle-room/article71758081.ece",
+    "time": "2026-11-29T18:16:45.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Opec+ delays review of members' oil output capacity, defers 2027 quota decision to June",
+    "desc": "Opec+ has decided to postpone the evaluation of its members' oil production capacities amid disagreements, particularly from Iraq and Kazakhstan. The organization aims to finalize output targets for 2027 by June, contingent on market conditions. Current output targets will remain unchanged through the first quarter of 2027. Oil prices continue to be influenced by geopolitical issues and the fluctuating supply outlook.",
+    "img": "https://static.toiimg.com/photo/msid-136273505,imgsize-55028.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/international-business/opec-delays-review-of-members-oil-output-capacity-defers-2027-quota-decision-to-june/articleshow/136273405.cms",
+    "time": "2026-11-29T17:58:18.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Last-wicket magic! SL stun Pak in a thriller to win Asia Cup Rising Stars title",
+    "desc": "Sri Lanka A clinched a nail-biting victory against Pakistan A in the Asia Cup Rising Stars final, overcoming the odds while chasing 217 runs. After losing wickets in a dramatic series, Lahiru Samarakoon and Garuka Sanketh stepped up to craft a vital partnership for the last wicket, accumulating an unbeaten 22 runs.",
+    "img": "https://static.toiimg.com/photo/msid-136273296,imgsize-402447.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/last-wicket-magic-sri-lanka-a-stun-pakistan-a-in-thrilling-finish-to-win-asia-cup-rising-stars-title/articleshow/136273097.cms",
+    "time": "2026-11-29T17:47:01.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Jhandu Kumar wins silver at Para Powerlifting World Championships with 196kg lift",
+    "desc": "Jhandu Kumar won a silver medal in the men's up to 72kg category at the 2026 Para Powerlifting World Championships in Bahrain. His successful lift of 196kg in bench press secured his second-place finish on the podium. Kumar, who began his sporting journey in para athletics, has faced various financial and physical challenges. Over the years, he transitioned to para powerlifting and achieved multiple national and international milestones.",
+    "img": "https://static.toiimg.com/photo/msid-136273023,imgsize-97608.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/more-sports/others/jhandu-kumar-wins-silver-at-2026-para-powerlifting-world-championships-with-196kg-lift/articleshow/136272925.cms",
+    "time": "2026-11-29T17:34:25.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Kerala high court pushes for master plan to improve Guruvayoor Temple facilities",
+    "desc": "The kerala high court is currently supervising the creation of a master plan for the Guruvayoor Temple, responding to the growing number of visitors that has hampered efficient crowd management. To address these issues, the Guruvayoor Devaswom board has recommended that a shopping complex be transformed into queueing facilities for devotees.",
+    "img": "https://static.toiimg.com/photo/msid-136272855,imgsize-219485.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/kerala-high-court-pushes-for-master-plan-to-improve-guruvayoor-temple-facilities/articleshow/136272515.cms",
+    "time": "2026-11-29T17:33:53.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "I was caught between Supreme Court and temple in deepam row, Madurai Collector tells Supreme Court",
+    "desc": "Nishant Krishna says revenue and police officials under his direct control had already been deployed, waiting for a word from the temple management about who would be the members of the team to light the lamp at the deepathoon on the Thirupparankundram hillock",
+    "img": "https://th-i.thgim.com/public/incoming/hcfa94/article71758457.ece/alternates/LANDSCAPE_1200/Dheepathon%20Thirupparakundram%205.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/i-was-caught-between-supreme-court-and-temple-in-deepam-row-madurai-collector-tells-supreme-court/article71758286.ece",
+    "time": "2026-11-29T17:11:21.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Tanvi Sharma scripts history! Set to become youngest Indian in top 20 since Sindhu",
+    "desc": "Tanvi Sharma finished as a runner-up at the Syed Modi International 2026, achieving a milestone in her career. At the age of 17 years and 11 months, she will enter the BWF World Rankings top 20. The teenager dominated the opening game but lost in a closely contested final to Thailand's Supanida Katethong. Additionally, in women's doubles, the pairing of Treesa Jolly and Gayatri Gopichand faced a heartbreaking defeat.",
+    "img": "https://static.toiimg.com/photo/msid-136271751,imgsize-704023.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/badminton/tanvi-sharma-scripts-history-teenager-set-to-become-youngest-indian-in-bwf-top-20-since-pv-sindhu/articleshow/136271717.cms",
+    "time": "2026-11-29T16:41:36.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Delimitation or 'the limitation'? Round 2 puts NDA's floor math and INDIA unity to test",
+    "desc": "Parliament is preparing for a special session focused on a legislative package designed to expand the Lok Sabha. Key elements of this package include provisions for women's reservation and a delimitation exercise. Following the previous failed attempt at legislation, the government claims to have garnered more support. As the political atmosphere shifts, the opposition's changing stances could significantly influence the outcome of the upcoming legislative vote.",
+    "img": "https://static.toiimg.com/photo/msid-136271776,imgsize-210466.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/delimitation-or-the-limitation-round-2-puts-ndas-floor-math-and-india-unity-to-test/articleshow/136271684.cms",
+    "time": "2026-11-29T16:41:32.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Amid Tata Sons listing row, SP Group proposes Rs 25,000 crore share buyback",
+    "desc": "Shapoorji Pallonji Group is urging Tata Sons to expedite a buyback of its stake to raise funds. The group, holding over 18 percent in Tata Sons, needs liquidity for debt repayment obligations. They specifically requested that this process avoid delays involving the National Company Law Tribunal. Their proposal is independent of ongoing discussions on Tata Sons' corporate structure and regulatory compliance.",
+    "img": "https://static.toiimg.com/photo/msid-136271068,imgsize-37086.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/amid-tata-sons-listing-row-shapoorji-pallonji-group-proposes-rs-25000-crore-share-buyback/articleshow/136270992.cms",
+    "time": "2026-11-29T16:08:00.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Ambiguity over K. Sudhakaran’s Lok Sabha attendance for Delimitation Bill vote leaves Congress in Keralam on tenterhooks",
+    "desc": "Though TV channels broadcast images of the Kannur MP leaving a hospital in Dubai on wheelchair, the KPCC is yet to confirm or deny reports that he was heading to New Delhi to take part in the voting. Sudhakaran’s son reportedly said that the hospital authorities had barred the family from meeting the MP.",
+    "img": "https://th-i.thgim.com/public/incoming/p3egx9/article71758341.ece/alternates/LANDSCAPE_1200/Kerala-AssemblyGR9FR4B7C.3.jpg.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/kerala/ambiguity-over-k-sudhakarans-lok-sabha-attendance-for-delimitation-bill-vote-leaves-congress-in-keralam-on-tenterhooks/article71758011.ece",
+    "time": "2026-11-29T15:57:34.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "'If he wasn't like this, there is no Pant': Aakash defends batter after criticism",
+    "desc": "In the wake of criticism, Aakash Chopra stands by Rishabh Pant, who faced backlash for his careless dismissal during the Test against New Zealand. With his aggressive style in focus, Ravichandran Ashwin advised Pant to sharpen his decision-making in tight match situations. This dismissal added to India's batting challenges, leaving them in a tough spot at the end of Day 2.",
+    "img": "https://static.toiimg.com/photo/msid-136270788,imgsize-49992.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/if-he-wasnt-like-this-there-is-no-rishabh-pant-aakash-chopra-defends-batter-after-ashwins-criticism/articleshow/136270541.cms",
+    "time": "2026-11-29T15:50:06.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Telangana’s advantage is investment stability, safety, skilled workforce and moderate climate: Uttam Kumar Reddy",
+    "desc": "Irrigation Minister says Telangana has ensured policy stability across administrations which has helped Hyderabad and its surrounding areas emerge as an attractive destination not only in India but also globally, unlike some States where governments changed policies after coming to power thereby unsettling investors and entrepreneurs",
+    "img": "https://th-i.thgim.com/public/incoming/b1gjzg/article71758285.ece/alternates/LANDSCAPE_1200/The%20Hindu%20Huddle%20Telangana%20Edition%20%2006.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/telangana/telanganas-advantage-is-investment-stability-safety-skilled-workforce-and-moderate-climate-uttam-kumar-reddy/article71758258.ece",
+    "time": "2026-11-29T15:44:16.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Vivek says the reaction of children to 'Ramayana' holds more value than crores of box office",
+    "desc": "Vivek Oberoi expresses that the cultural significance of 'Ramayana' transcends its impressive box-office revenue. He highlights the film's role in educating children about India's heritage. During a special screening for children battling cancer, he shared positive feedback from young viewers. Despite his limited screen time, he values his role in the mythological epic. 'Ramayana' has gained immense popularity across various age groups, according to reported box-office figures.",
+    "img": "https://static.toiimg.com/photo/msid-136270439,imgsize-255796.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vivek-oberoi-says-the-reaction-of-children-to-ramayana-holds-more-value-than-its-box-office-collection-of-over-rs-1800-crore-everyone-from-grandparents-aged-80-to-85-years-old-to-five-year-old-children/articleshow/136270279.cms",
+    "time": "2026-11-29T15:31:58.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "‘Will be used to benefit BJP’: Left parties accuse Centre of pushing partisan delimitation ahead of Parliament session",
+    "desc": "Five Left parties have expressed concerns regarding the government's proposed delimitation exercise, claiming it lacks consultation. They allege that the exercise is designed to benefit the BJP politically and deepen existing divides. Additionally, the parties oppose linking women's reservation to the delimitation process, advocating for immediate implementation. A fresh Constitution amendment Bill is expected to be introduced in Parliament, seeking a significant increase in seats.",
+    "img": "https://static.toiimg.com/photo/msid-136270512,imgsize-98836.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/will-be-used-to-benefit-bjp-left-parties-accuse-centre-of-pushing-partisan-delimitation-ahead-of-parliament-session/articleshow/136270232.cms",
+    "time": "2026-11-29T15:29:45.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Emerging economies to drive 53% of global GDP by 2034; India among top gainers: Report",
+    "desc": "By the year 2034, emerging economies are poised to represent more than half of global GDP. This remarkable growth will be fueled by diminishing productivity disparities and enhanced currency strength. India is projected to ascend the economic ladder, potentially reaching a staggering $19.5 trillion by 2050, while Germany is expected to drop to the fourth position. Policymakers must navigate this evolving economic terrain with savvy and foresight.",
+    "img": "https://static.toiimg.com/photo/msid-136270411,imgsize-601429.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/emerging-economies-set-to-drive-over-half-of-global-gdp-by-2034-india-among-biggest-gainers-report/articleshow/136270343.cms",
+    "time": "2026-11-29T15:23:42.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Liverpool, Everton serve up thrilling derby draw as Frimpong own goal denies Reds",
+    "desc": "The iconic 249th Merseyside derby saw Liverpool and Everton share the spoils in a tense 1-1 draw at Hill Dickinson Stadium. Dominik Szoboszlai netted an early goal for Liverpool, but Everton equalised through an own goal by Jeremie Frimpong. Both teams earnestly sought a win, but the contest ended in a stalemate, halting Liverpool's winning momentum while giving Everton a boost in the Premier League race.",
+    "img": "https://static.toiimg.com/photo/msid-136269969,imgsize-867638.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/football/epl/top-stories/liverpool-everton-serve-up-thrilling-merseyside-derby-draw-as-frimpong-own-goal-denies-reds/articleshow/136269796.cms",
+    "time": "2026-11-29T14:59:53.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week",
+    "desc": "US equities are set for a bumpy ride as they await pivotal labor statistics and critical Federal Reserve announcements. The November jobs report is anticipated to shed light on the labor market's vitality, potentially swaying interest rate decisions. Investors remain wary of the Fed's possible rate increases due to persistent inflation issues. Additionally, earnings disclosures from prominent technology companies will likely impact the markets.",
+    "img": "https://static.toiimg.com/photo/msid-136269605,imgsize-70972.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/international-business/ai-stock-turmoil-fed-rate-fears-what-investors-are-watching-on-wall-street-next-week/articleshow/136269459.cms",
+    "time": "2026-11-29T14:43:34.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "‘Listen to Bhupen da’: PM Modi's ‘naraz fufa’ jibe at opposition parties",
+    "desc": "Prime Minister Narendra Modi spoke at the closing ceremony of legendary singer Bhupen Hazarika's centenary celebrations in New Delhi. He emphasized Hazarika's impact on national unity and cultural identity while criticizing political figures for division. Assam Chief Minister Himanta Biswa Sarma expressed gratitude for Hazarika's Bharat Ratna award conferred by Modi in 2019. The event celebrated diverse cultural performances from Assam, showcasing its artistic heritage.",
+    "img": "https://static.toiimg.com/photo/msid-136269438,imgsize-109930.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/listen-to-bhupen-da-pm-modis-naraz-fufa-jibe-at-opposition-parties/articleshow/136269216.cms",
+    "time": "2026-11-29T14:34:53.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Salman Khan gets notice over pan masala ad from Rajasthan Consumer Commission",
+    "desc": "Bollywood actor Salman Khan is facing legal notices from the Rajasthan State Consumer Commission regarding misleading advertisements. The Commission is set to conduct a hearing on January 19, 2027, about the advertisement promoting Rajshree Pan Masala. A Jodhpur resident has raised concerns about the impact of celebrity endorsements on young audiences and health. Salman Khan's legal team claims he endorsed only cardamom and questions the complaint's jurisdiction.",
+    "img": "https://static.toiimg.com/photo/msid-136269296,imgsize-131096.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/after-fdas-notices-to-shah-rukh-khan-and-ajay-devgn-salman-khan-gets-notice-over-pan-masala-ad-from-rajasthan-consumer-commission-calling-it-allegedly-misleading/articleshow/136268650.cms",
+    "time": "2026-11-29T14:25:57.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "'How will Siraj make a comeback sitting outside?': Kaif questions team over snub",
+    "desc": "Mohammad Kaif has expressed his dissatisfaction over Mohammed Siraj's omission from the Indian Test squad despite Siraj leading as India's top wicket-taker in the current World Test Championship cycle. Kaif has questioned the rationale behind the selection of Prasidh Krishna as a concussion substitute instead of opting for Siraj. Positive remarks from the coaching staff about Siraj's training performance have intensified the ongoing debate about team selection and management strategies.",
+    "img": "https://static.toiimg.com/photo/msid-136269150,imgsize-63742.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/how-will-he-make-a-comeback-sitting-outside-mohammad-kaif-unleashes-scathing-attack-on-india-management-over-sirajs-snub/articleshow/136268954.cms",
+    "time": "2026-11-29T14:19:04.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Assam's Rs 1,600-crore NRC remains incomplete six years after final list was published",
+    "desc": "More than six years after the final NRC was published, its legal status remains unclear and unresolved. Assam's citizenship verification process has affected millions and required extensive resources and administrative effort. Despite the significant investment, ambiguity persists regarding those excluded from the list released in 2019. The book by Bikash Singh examines these ongoing issues and the institutional accountability surrounding the NRC.",
+    "img": "https://static.toiimg.com/photo/msid-136269186,imgsize-182474.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/assams-rs-1600-crore-nrc-remains-incomplete-six-years-after-final-list-was-published/articleshow/136269097.cms",
+    "time": "2026-11-29T14:18:13.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Women's reservation bill: Shaina NC appeals to parties to extend support",
+    "desc": "Shiv Sena leader Shaina NC urged political parties to rally in support of the Nari Shakti Vandan Adhiniyam and its accompanying bills, which focus on women's reservation and increased political representation. With a special session of parliament set to commence on Monday, the Central government is expected to unveil crucial legislative proposals.",
+    "img": "https://static.toiimg.com/photo/msid-136269181,imgsize-79394.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/womens-reservation-bill-shaina-nc-appeals-to-parties-to-extend-support/articleshow/136269084.cms",
+    "time": "2026-11-29T14:17:32.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "After sharp depreciation, rupee sees big turnaround: Will India’s ‘challenge next year be its strength’?",
+    "desc": "Rupee has given up its losses in the ongoing financial year 2026-27, and has appreciated sharply from its all time low level of almost 97 versus the US dollar. At Friday’s closing of 92.9, it is now down over 3% since the start of the year. The appreciation has been so rapid that the rupee has become Asia’s best performing currency in November.",
+    "img": "https://static.toiimg.com/photo/msid-136269003,imgsize-666839.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/after-sharp-depreciation-rupee-sees-big-turnaround-will-indias-challenge-next-year-be-its-strength/articleshow/136268469.cms",
+    "time": "2026-11-29T14:08:19.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Treesa-Gayatri surrender title after collapse, Tanvi also loses final",
+    "desc": "India's hopes of clinching two titles at the Syed Modi India International Super 300 tournament came to a disheartening halt. Treesa Jolly and Gayatri Gopichand fell short in the women's doubles final after losing a game advantage to an Indonesian duo. Similarly, Tanvi Sharma was unable to grab the title in women's singles, falling to Thailand's Supanida Katethong.",
+    "img": "https://static.toiimg.com/photo/msid-136268528,imgsize-832733.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/badminton/syed-modi-india-international-treesa-gayatri-surrender-title-after-collapse-tanvi-sharma-also-loses-final/articleshow/136268363.cms",
+    "time": "2026-11-29T13:37:25.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Here's what's on agenda amid ongoing dispute with Tata Trusts",
+    "desc": "Tata Sons is set for a crucial board meeting where pivotal matters will be debated, including leadership appointments and structural changes. The agenda also includes the potential listing of Tata Sons as required by the Reserve Bank of India. Furthermore, strategies for offering liquidity support to the financially troubled Shapoorji Pallonji Group will be explored, along with anticipated debates over voting rights and board relations, shaping the Tata Group's future.",
+    "img": "https://static.toiimg.com/photo/msid-136268167,imgsize-52676.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-board-meeting-from-chandrasekaran-reappointment-to-noels-restructuring-plan-whats-on-agenda/articleshow/136267659.cms",
+    "time": "2026-11-29T13:35:22.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Bhagwat",
+    "desc": "RSS chief Mohan Bhagwat stated that representatives from the Commonwealth expressed their expectation for India to lead. He highlighted that the Sangh has conducted extensive international outreach to address false narratives about India and Hindutva. Bhagwat's remarks came after the recent Commonwealth Heads of Government Meeting in Antigua and Barbuda. He asserted that India's economic growth and cultural diversity have generated considerable international interest.",
+    "img": "https://static.toiimg.com/photo/msid-136268213,imgsize-165304.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/people-in-commonwealth-want-india-to-take-leadership-of-grouping-bhagwat/articleshow/136268109.cms",
+    "time": "2026-11-29T13:21:14.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "‘Congress proposed no alternative’: Stalin rebuffs Rahul, Kharge on delimitation bills",
+    "desc": "DMK chief MK Stalin defended his party's decision to support the Centre's delimitation Bill during a meeting. Senior leaders of the INDIA bloc, including Sonia Gandhi, urged him to oppose the legislation. Stalin argued that defeating the Bill would risk Tamil Nadu's parliamentary representation safeguards. The Centre plans to introduce the legislative package in Parliament starting November 30. This package includes amendments regarding delimitation and women's reservation in legislatures.",
+    "img": "https://static.toiimg.com/photo/msid-136268095,imgsize-153622.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/dmk-firm-on-fair-delimitation-rahul-kharge-fail-to-convince-stalin-on-opposing-bill/articleshow/136267814.cms",
+    "time": "2026-11-29T13:14:22.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Marsh surpasses Finch to become Australia's second-highest six-hitter in T20Is",
+    "desc": "In a thrilling fourth T20I clash at the Sydney Cricket Ground, Mitchell Marsh showcased his talent by scoring an impressive 119 runs. Unfortunately for Australia, this effort fell short as they lost by seven runs, resulting in a series defeat. England had initially struggled, sitting at 32 for four, but managed to reach 181 runs. Key bowler Henry Crocombe played a pivotal role, securing three crucial wickets.",
+    "img": "https://static.toiimg.com/photo/msid-136267999,imgsize-137970.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/mitchell-marsh-surpasses-aaron-finch-to-become-australias-second-highest-six-hitter-in-t20is/articleshow/136267683.cms",
+    "time": "2026-11-29T13:08:39.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Soundarya Rajinikanth welcomes Kavya Maran into the family",
+    "desc": "Soundarya Rajinikanth shared a touching photo from the wedding of Anirudh Ravichander and Kavya Maran, held in Greece. In her post, she expressed warmth and affection as she welcomed Kavya into the family. The couple exchanged vows on November 11 in an intimate ceremony, followed by a grand reception at ITC Grand Chola in Chennai on November 21, showcasing the joy and unity of both families.",
+    "img": "https://static.toiimg.com/photo/msid-136266620,imgsize-221165.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/soundarya-rajinikanth-welcomes-kavya-maran-into-the-family-with-an-unseen-picture-from-anirudhs-greece-wedding/articleshow/136266611.cms",
+    "time": "2026-11-29T12:54:07.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Marsh's 119 goes in vain as England beat Australia in thriller to seal T20I series",
+    "desc": "The fourth T20I match saw England sneak a narrow seven-run victory over Australia, thanks to a sensational 119-run performance from Mitchell Marsh. Despite his efforts, Australia fell short, while Sam Curran's late score of 50 not out played a key role for England. Henry Crocombe's crucial wicket in the final over sealed the deal. The decisive fifth match is set for December 2 in Canberra.",
+    "img": "https://static.toiimg.com/photo/msid-136267620,imgsize-706575.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/mitchell-marshs-stunning-119-goes-in-vain-as-england-beat-australia-in-thriller-to-seal-t20i-series/articleshow/136267466.cms",
+    "time": "2026-11-29T12:49:52.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Quote of the day by Mike Love",
+    "desc": "Mike Love shared insights about aging and the importance of expressing love for those who matter. He emphasized that growing older provides clarity and a chance for reconciliation in relationships. Love reflected on his estrangement from family and how he made amends before Brian Wilson's passing. The article highlights Love's prominent role in The Beach Boys and their enduring legacy in music.",
+    "img": "https://static.toiimg.com/photo/msid-136263964,imgsize-107294.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/quote-of-the-day-by-mike-love-the-great-thing-about-getting-older-is-that-you-get-chance-to-tell-the-people-in-your-life-who-matter-what-they-mean-to-you-the-beach-boys-singers-words-of-wisdom-on-how-important-it-is-to-be-open-and-public-about-your-love-for-the-people-around-you/articleshow/136263750.cms",
+    "time": "2026-11-29T12:30:00.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "CEC, SEC, MPs &amp; MLAs: Who will be part of delimitation commission to redraw constituencies",
+    "desc": "The government is set to form a delimitation commission comprised of various officials and representatives aimed at redrawing the electoral landscape of India. This initiative proposes increasing the Lok Sabha's total members to as many as 850, alongside modifications to the sizes of state assemblies. However, opposition parties have raised alarms, arguing that these adjustments may favor the ruling party.",
+    "img": "https://static.toiimg.com/photo/msid-136267188,imgsize-148734.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/cec-sec-mps-mlas-who-will-be-part-of-delimitation-commission-to-redraw-constituencies/articleshow/136266535.cms",
+    "time": "2026-11-29T12:25:52.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "'Never compare anyone with Sachin': Ganguly's message amid Sooryavanshi comparisons",
+    "desc": "Sourav Ganguly has remarked that drawing analogies between Vaibhav Sooryavanshi and Sachin Tendulkar is misguided. He emphasised the caliber of bowlers faced by Tendulkar, who achieved an extraordinary 100 international centuries. At just 15 years old, Sooryavanshi has already made waves with a remarkable double century in List A cricket, an achievement noted by Kapil Dev as well.",
+    "img": "https://static.toiimg.com/photo/msid-136266792,imgsize-1116709.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/never-compare-anyone-with-sachin-tendulkar-sourav-gangulys-strong-message-amid-vaibhav-sooryavanshi-comparisons/articleshow/136266694.cms",
+    "time": "2026-11-29T12:06:32.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Emraan Hashmi's 'Gunmaaster G9' faces backlash over Avneet's dance number",
+    "desc": "Emraan Hashmi's recent release, 'Gunmaaster G9', has had a lukewarm reception at the box office. Critics point to a dance sequence by Avneet Kaur, which is receiving negative feedback online. Many viewers have drawn comparisons to Janhvi Kapoor's performance in 'Peddi', leading to discussions about the representation of actresses in such roles. The film's future performance will ultimately reveal its financial success.",
+    "img": "https://static.toiimg.com/photo/msid-136265656,imgsize-217560.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/emraan-hashmis-gunmaaster-g9-faces-backlash-over-avneet-kaurs-dance-number-netizens-compare-it-with-janhvi-kapoors-peddi-song/articleshow/136265639.cms",
+    "time": "2026-11-29T11:28:21.000Z"
+  },
+  {
     "cat": "Sports",
     "title": "'I would never have dropped Siraj': Sourav Ganguly questions Gautam Gambhir's call",
     "desc": "Sourav Ganguly shared his bewilderment over Mohammed Siraj missing from the Indian squad in the match against New Zealand. He highlighted the importance of winning over player experimentation at this pivotal moment. Ganguly questioned head coach Gautam Gambhir’s choice of Anshul Kamboj over the seasoned Siraj, a decision that stirred controversy.",
@@ -7,33 +358,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/i-would-never-have-dropped-siraj-sourav-ganguly-questions-gambhirs-call-to-leave-pacer-out-against-new-zealand/articleshow/136265115.cms",
     "time": "2026-11-29T11:12:16.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "When transgender welfare initiatives run into social barriers",
-    "desc": "The Kozhikode Corporation’s inability to find a building for a shelter home for transgender persons, reportedly because of the unwillingness of private owners to rent out their premises, highlights the challenges in translating official welfare initiatives for the community into reality",
-    "img": "https://th-i.thgim.com/public/incoming/iavfvb/article71755746.ece/alternates/LANDSCAPE_1200/TRANS%20BILL%20PROTEST%20DELHI%202026_26_03_100.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/kerala/when-transgender-welfare-initiatives-run-into-social-barriers/article71754425.ece",
-    "time": "2026-11-29T10:58:56.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Shop owned by father of student protester at Keralam’s Kalady university gutted",
-    "desc": "Roadside at Peringottukurissi, near Palakkad, set up with the help of a local body was the sole income source of the family, says the student’s father. The gutting of the shop is assumed to be an attack",
-    "img": "https://th-i.thgim.com/public/incoming/y4hjql/article71757412.ece/alternates/LANDSCAPE_1200/80968_23_11_2026_19_13_58_1_IMG_4150.JPEG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/kerala/shop-owned-by-father-of-student-protester-at-keralams-kalady-university-gutted/article71757298.ece",
-    "time": "2026-11-29T10:57:41.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Heavy vehicles banned on Kotagiri Road during peak hours from December 1",
-    "desc": "Restrictions do not apply to cars, sports utility vehicles, vans and mini buses while ambulances, fire and rescue service vehicles, police vehicles, relief and road restoration work vehicles, fuel and LPG transport vehicles and vehicles transporting essential goods.",
-    "img": "https://via.placeholder.com/600x400?text=News",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/heavy-vehicles-banned-on-kotagiri-road-during-peak-hours-from-december-1-2026/article71757301.ece",
-    "time": "2026-11-29T10:54:46.000Z"
   },
   {
     "cat": "Entertainment",
@@ -63,15 +387,6 @@ const newsData_en = [
     "time": "2026-11-29T10:35:29.000Z"
   },
   {
-    "cat": "Politics",
-    "title": "New fish species found off Chennai coast named after Bay of Bengal",
-    "desc": "Named Siphamia bengalensis, the new species of cardinal fish was identified from two specimens collected from trawl bycatch landed at the Kasimedu fish landing centre in June 2022. It has been named after the Bay of Bengal, where the specimens were collected.",
-    "img": "https://th-i.thgim.com/public/news/national/tamil-nadu/w0nlh6/article71757364.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-29%20at%203.31.24%20PM.jpeg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/sci-tech/energy-and-environment/new-fish-species-found-off-chennai-coast-named-after-bay-of-bengal/article71757274.ece",
-    "time": "2026-11-29T10:17:15.000Z"
-  },
-  {
     "cat": "Sports",
     "title": "'I have enough sweat': NZ pacer disagrees with Shubman Gill over saliva's return",
     "desc": "Kyle Jamieson believes that sweat is sufficient for maintaining the cricket ball, contrary to Shubman Gill's opinion. Jamieson expressed doubts over the necessity of returning to saliva for ball shining. He acknowledged the challenges bowlers face when the ball loses hardness during games with few conditions. The cricketer stated that discussions about changing the regulations belong to officials, not players.",
@@ -81,15 +396,6 @@ const newsData_en = [
     "time": "2026-11-29T10:11:09.000Z"
   },
   {
-    "cat": "Politics",
-    "title": "'Support party's stand': Congress, AAP issue whip to MPs to attend Parliament special session on delimitation",
-    "desc": "The Congress and Aam Aadmi Party have instructed their Lok Sabha MPs to be present for a special session scheduled from November 30 to December 4. This session will address key legislative measures, including the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill. Additional parties, such as the Samajwadi Party and Janata Dal (United), have also mandated attendance.",
-    "img": "https://static.toiimg.com/photo/msid-136264230,imgsize-199068.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/india/support-partys-stand-congress-aap-issue-whip-to-mps-to-attend-parliament-special-session-on-delimitation/articleshow/136263941.cms",
-    "time": "2026-11-29T10:09:53.000Z"
-  },
-  {
     "cat": "Entertainment",
     "title": "'Ramayana' day 25 Vs 'Gunmaaster G9' and 'Yeh Prem Mol Liya' day 3 box office (LIVE)",
     "desc": "In an astounding achievement, Ranbir Kapoor's 'Ramayana' has surpassed the Rs 1,000 crore mark in India. While the film faces competition from new entries 'Gunmaaster G9' and 'Yeh Prem Mol Liya', which are struggling to capture audience attention, 'Ramayana' not only retains a leading position but also excels with impressive daily collections, cementing its status as a box office giant.",
@@ -97,15 +403,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-day-25-vs-gunmaaster-g9-and-yeh-prem-mol-liya-day-3-box-office-collection-live-ranbir-kapoors-film-dominates-over-the-emraan-hashmi-starrer/articleshow/136263940.cms",
     "time": "2026-11-29T09:59:51.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Gangasagar to get rail link, railways approves survey for 34 km link, including 4.5-km Hooghly bridge",
-    "desc": "The Indian Railways has greenlit the Final Location Survey for the ambitious 34-km Kakdwip-Gangasagar railway line. This initiative features a pivotal 4.5 km bridge spanning the Hooghly river. The project's goal is to enhance rail connections to Sagar Island and simplify access to the Gangasagar pilgrimage site. The survey will assess the alignment, land requirements, and overall feasibility, expecting to boost local economic activities and streamline pilgrim traffic during festivals.",
-    "img": "https://static.toiimg.com/photo/msid-136264025,imgsize-256132.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/india/gangasagar-to-get-rail-link-railways-approves-survey-for-34-km-link-including-4-5-km-hooghly-bridge/articleshow/136263717.cms",
-    "time": "2026-11-29T09:56:22.000Z"
   },
   {
     "cat": "Entertainment",
@@ -153,15 +450,6 @@ const newsData_en = [
     "time": "2026-11-29T09:18:38.000Z"
   },
   {
-    "cat": "Politics",
-    "title": "Every Indian part of one ‘kutumb’, our youth wants India to lead world: Bhagwat",
-    "desc": "Speaking at an event 'Rashtra Vandanam' in New Delhi, the RSS chief also said the country's youth want India to become the top-most country in the world, and they believe in the philosophy of nation-first",
-    "img": "https://th-i.thgim.com/public/news/national/tamil-nadu/iq3qy3/article71757198.ece/alternates/LANDSCAPE_1200/RSS.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/rashtriya-swayamsevak-sangh-congregation-in-rohini-on-november-29-2026-mohan-bhagwat/article71757190.ece",
-    "time": "2026-11-29T09:10:59.000Z"
-  },
-  {
     "cat": "Sports",
     "title": "'Jurel sort of wrote his luck': Kyle Jamieson after Day 3 in second Test",
     "desc": "New Zealand pacer Kyle Jamieson believes the Hagley Oval pitch still offers enough assistance for bowlers, with cracks potentially creating uneven bounce on the final days. He praised Dhruv Jurel's fighting 88 but noted his good fortune. New Zealand ended day three with a 243-run lead, while Jamieson expects an interesting fourth-innings battle despite possible rain.",
@@ -178,15 +466,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatts-daughter-raha-has-vanity-of-her-own-mahesh-bhatt-reveals-says-he-stayed-out-of-her-room/articleshow/136263387.cms",
     "time": "2026-11-29T09:06:27.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Eight minors detained for attacking couple at Mumbai’s Kurla garden",
-    "desc": "Ghatkopar police identified the eight minors from a viral video and detained them; they were produced before the Juvenile Justice Board (JJB) on November 21 and sent to juvenile observation home until December 4; their parents have been served notices",
-    "img": "https://th-i.thgim.com/public/news/national/k1bwy4/article71757176.ece/alternates/LANDSCAPE_1200/iStock-1193478121.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/maharashtra/eight-minors-detained-for-attacking-couple-at-mumbais-kurla-garden/article71757177.ece",
-    "time": "2026-11-29T08:56:35.000Z"
   },
   {
     "cat": "Entertainment",
@@ -207,24 +486,6 @@ const newsData_en = [
     "time": "2026-11-29T08:50:25.000Z"
   },
   {
-    "cat": "Entertainment",
-    "title": "Brooke Shields gets matching tattoos with her daughter, Rowan Henchy",
-    "desc": "Brooke Shields recently got her third matching tattoo with her daughter, Rowan Henchy, while in Barcelona. They celebrated this bond by getting matching hummingbird tattoos behind their ears. Their journey of matching tattoos started in 2021, marking Rowan's graduation with a ladybug design. Shields also has a matching tattoo with her younger daughter, Grier, reflecting their special connection.",
-    "img": "https://static.toiimg.com/photo/msid-136262920,imgsize-222420.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/endless-love-star-brooke-shields-and-daughter-rowan-henchy-get-matching-tattoos-in-barcelona-3rd-tattoo-with-my-bug/articleshow/136262852.cms",
-    "time": "2026-11-29T08:27:39.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Akshara Singh backs Shraddha Kapoor amid Chhath puja row",
-    "desc": "During a promotional event in Patna, Akshara Singh expressed support for Shraddha Kapoor amid the Chhath Puja controversy. Singh asserted that actors shouldn't be responsible for addressing every social or political matter, as their focus should be on their craft rather than external controversies. This situation flared up after the Maharashtra Navnirman Sena raised objections to celebrations in specific locations.",
-    "img": "https://static.toiimg.com/photo/msid-136262809,imgsize-155344.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshara-singh-defends-eetha-co-star-shraddha-kapoor-amid-chhath-puja-controversy-says-our-job-is-to-make-movies/articleshow/136262800.cms",
-    "time": "2026-11-29T08:18:30.000Z"
-  },
-  {
     "cat": "Sports",
     "title": "'You need people with attitude': Karthik reveals what India lack to win WTC title",
     "desc": "Dinesh Karthik believes India's poor fielding could hurt their chances of winning the World Test Championship. Following several dropped catches against New Zealand, he urged players to show more energy, aggression and commitment on the field. He highlighted India's eighth-place ranking in catching efficiency, stressing that better facilities mean the team has no excuse for repeated fielding mistakes.",
@@ -243,51 +504,6 @@ const newsData_en = [
     "time": "2026-11-29T08:15:08.000Z"
   },
   {
-    "cat": "Entertainment",
-    "title": "Yuvan Shankar Raja introduces Na Muthukumar's son Aadhavan as lyricist",
-    "desc": "Aadhavan Muthukumar, the son of the late lyricist Na Muthukumar, is poised to make his mark as a lyricist. In a moving tribute to his father's legacy, he will work alongside acclaimed composer Yuvan Shankar Raja on the film 'Raja's Playlist'. This project rekindles the magic of the duo's previous collaborations, with an exciting production team led by director Sujith N Subramaniam.",
-    "img": "https://static.toiimg.com/photo/msid-136262737,imgsize-227663.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/yuvan-shankar-raja-introduces-late-lyricist-na-muthukumars-son-aadhavan-as-lyricist-for-rajas-playlist/articleshow/136262727.cms",
-    "time": "2026-11-29T08:14:16.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Salman Khan congratulates Sooraj Barjatya's 'Yeh Prem Mol Liya'",
-    "desc": "Salman Khan expressed his best wishes to filmmaker Sooraj Barjatya for his recent film titled 'Yeh Prem Mol Liya.' He shared a message on Instagram, reflecting on their past collaborations and his character name, Prem. Both lead actors, Ayushmann Khurrana and Sharvari, acknowledged Salman's message with gratitude. The film gained momentum at the box office, experiencing a significant increase in collections on its second day.",
-    "img": "https://static.toiimg.com/photo/msid-136262621,imgsize-196657.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/badhai-ho-sooraj-babu-salman-khan-congratulates-sooraj-barjatya-on-ayushmann-khurrana-and-sharvaris-yeh-prem-mol-liya/articleshow/136262577.cms",
-    "time": "2026-11-29T08:05:07.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Meghan Markle didn’t accompany Prince Harry for his recent meeting with King Charles",
-    "desc": "Prince Harry held a private meeting with King Charles at Balmoral Estate, which did not include Meghan Markle. This meeting marked their first encounter since Harry returned to the UK in August. The nature of the meeting remains undisclosed, as neither Charles nor Harry provided details. Harry has been striving for reconciliation with his family, in contrast to his relationship with Prince William.",
-    "img": "https://static.toiimg.com/photo/msid-136262579,imgsize-264807.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/prince-harry-and-king-charles-held-their-first-meeting-since-the-prince-moved-to-the-uk-reports-reveal-meghan-markle-didnt-accompany-him/articleshow/136262535.cms",
-    "time": "2026-11-29T08:03:21.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Shraddha shares 55-year-old team picture",
-    "desc": "Shraddha Kapoor shared a rare black-and-white photo of her father Shakti Kapoor as his school cricket team captain, roughly 55 years old. The actress often posts throwbacks, including wishes for Lata Mangeshkar and brother Siddhanth. She will next be seen in 'Eetha', releasing December 4 against Salman Khan's 'Maatrubhumi'.",
-    "img": "https://static.toiimg.com/photo/msid-136262476,imgsize-493472.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/spot-shakti-kapoor-in-this-55-year-old-school-cricket-team-photo-shared-by-daughter-eetha-actor-shraddha-kapoor-n-former-post/articleshow/136262451.cms",
-    "time": "2026-11-29T07:53:34.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Rishab Shetty unveils first look of pan-India film ‘Motorcycle Diarys’",
-    "desc": "Rishab Shetty and Telugu producer Naga Vamsi are collaborating on a new film titled Motorcycle Diarys. The film will be directed by Shivaa Chiranthanaa, marking his directorial debut in the industry. The technical team includes notable names such as Navin Nooli and GV Prakash Kumar for editing and music composition respectively. Motorcycle Diarys is planned for a pan-India release in multiple languages including Telugu and Kannada.",
-    "img": "https://static.toiimg.com/photo/msid-136262419,imgsize-153486.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/rishab-shetty-and-naga-vamsi-join-hands-for-motorcycle-diarys-films-shoot-to-begin-soon/articleshow/136262399.cms",
-    "time": "2026-11-29T07:49:36.000Z"
-  },
-  {
     "cat": "Business",
     "title": "India has world's most vibrant capital market after US, says Jefferies report",
     "desc": "India's capital market has become increasingly vibrant, now ranked second globally after the United States. This growth has been supported by a relatively closed capital account, protecting local exchanges from foreign outflows. The report suggests that India's equity market is healthier than the US market, with greater portfolio diversification and a strong mid-cap segment.",
@@ -295,42 +511,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/business/india-business/india-has-worlds-most-vibrant-capital-market-after-us-says-jefferies-report/articleshow/136262065.cms",
     "time": "2026-11-29T07:43:13.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Did you know Sudhir Dalvi's Sai Baba role made it difficult for him to find work?",
-    "desc": "Sudhir Dalvi gained fame for his portrayal of Sai Baba in a popular film but encountered challenges afterward. Despite being an established actor, he struggled to find diverse roles due to his strong association with the character. His career revived with television projects, leading to iconic appearances in multiple series over time. Financial support came from the film industry during a health crisis, highlighting his contributions.",
-    "img": "https://static.toiimg.com/photo/msid-136261925,imgsize-213802.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/did-you-know/did-you-know-sudhir-dalvis-sai-baba-role-made-it-difficult-for-him-to-find-work-ranbir-kapoor-and-others-helped-during-his-2025-medical-crisis/articleshow/136261868.cms",
-    "time": "2026-11-29T07:14:50.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Over 80% of U.P. supports BJP; remaining 20% free to back Congress, SP: Yogi Adityanath",
-    "desc": "Adityanath added that the SP and BSP collectively formed governments in Uttar Pradesh seven times, but his government has provided more than twice as many jobs in the last nine and a half years than the two parties did during their tenures combined",
-    "img": "https://th-i.thgim.com/public/incoming/k2kij4/article71757101.ece/alternates/LANDSCAPE_1200/20261127242L.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/uttar-pradesh/over-80-of-up-supports-bjp-remaining-20-free-to-back-congress-sp-yogi-adityanath/article71756970.ece",
-    "time": "2026-11-29T07:06:54.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes",
-    "desc": "The Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026, will significantly enlarge the electoral college that elects the President while preserving States’ relative weight; but with no corresponding expansion of the Rajya Sabha, its influence in the presidential vote could decline sharply",
-    "img": "https://th-i.thgim.com/public/incoming/n18cpq/article71755655.ece/alternates/LANDSCAPE_1200/20260813144L.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
-    "time": "2026-11-29T06:57:09.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Denied ticket for Punjab polls, AAP Chamkaur Sahib MLA Charanjit Singh joins SAD",
-    "desc": "After the AAP denied him a ticket, Mr. Singh, who had emerged as a giant slayer after defeating former Chief Minister and Congress leader Charanjit Singh Channi in the 2022 Assembly polls, had said that he would contest the elections at any cost",
-    "img": "https://th-i.thgim.com/public/incoming/f8imew/article71757121.ece/alternates/LANDSCAPE_1200/de15_Charanjit_Screenshot.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/punjab/denied-ticket-for-punjab-polls-aap-chamkaur-sahib-mla-charanjit-singh-joins-sad/article71757087.ece",
-    "time": "2026-11-29T06:47:31.000Z"
   },
   {
     "cat": "Sports",
@@ -342,15 +522,6 @@ const newsData_en = [
     "time": "2026-11-29T06:35:47.000Z"
   },
   {
-    "cat": "Politics",
-    "title": "PM Modi",
-    "desc": "Highlighting various aspects of the menace in his monthly radio broadcast ‘Mann Ki Baat’, Mr. Modi said he was satisfied that active participation by society in the fight against addiction was growing in the country",
-    "img": "https://th-i.thgim.com/public/incoming/5denq9/article71757098.ece/alternates/LANDSCAPE_1200/PTI11_03_2026_000215B.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/140th-episode-of-mann-ki-baat-pm-modi-on-november-29-2026/article71757079.ece",
-    "time": "2026-11-29T06:31:29.000Z"
-  },
-  {
     "cat": "Sports",
     "title": "India's next chess generation shines as Mani, Gumudavelly bag gold",
     "desc": "India enjoyed a successful outing at the FIDE World Cadet Championship 2026 in Batumi, Georgia, with Sarbartho Mani and Nakshatra Gumudavelly winning gold in the Under-10 Open and Girls categories. Divi Bijesh added a bronze in the Under-12 Girls section. AICF President Nitin Narang congratulated the young players and praised their achievements on X.",
@@ -360,15 +531,6 @@ const newsData_en = [
     "time": "2026-11-29T05:44:08.000Z"
   },
   {
-    "cat": "Politics",
-    "title": "Rajnath Singh to NDA cadets",
-    "desc": "The Minister noted that in the coming decades, India’s youthfulness will begin to decline, so before that happens, the country must develop its capabilities so that changing demographics never become an obstacle to its progress",
-    "img": "https://th-i.thgim.com/public/news/national/8oo184/article71756932.ece/alternates/LANDSCAPE_1200/Rajnath%20Singh.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/prepare-for-shift-from-manpower-to-machine-power-rajnath-singh-to-nda-cadets/article71756922.ece",
-    "time": "2026-11-29T05:43:06.000Z"
-  },
-  {
     "cat": "Business",
     "title": "Explained",
     "desc": "The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away",
@@ -376,15 +538,6 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
     "time": "2026-11-29T05:43:03.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "A dry spell for the folk",
-    "desc": "Drought, inflation and dwindling audiences have pushed Maharashtra’s tent Tamasha troupes into a financial crisis. Chinmay R. Gaikwad reports on how thousands of artistes and workers are struggling to sustain their livelihoods and keep the State’s traditional folk theatre alive, as they seek government support",
-    "img": "https://th-i.thgim.com/public/incoming/y89wf9/article71754320.ece/alternates/LANDSCAPE_1200/11908_26_11_2026_23_57_15_1_DSC_7794.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/maharashtra/a-dry-spell-for-the-folk/article71754307.ece",
-    "time": "2026-11-29T05:43:00.000Z"
   },
   {
     "cat": "Sports",
@@ -412,24 +565,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/jasprit-bumrah-ends-292-ball-wicket-drought-in-new-zealand-unwanted-record-comes-to-an-end/articleshow/136259474.cms",
     "time": "2026-11-29T04:13:40.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'Siraj could be too fresh to come in': Ashwin explains India's choice of substitute",
-    "desc": "India pacer Akash Deep has been ruled out of the second Test against New Zealand after developing delayed concussion symptoms following two helmet blows from Kyle Jamieson. Prasidh Krishna has been named his concussion substitute instead of Mohammed Siraj. Meanwhile, Dhruv Jurel top-scored with 88 as India finished their first innings at 246, trailing by 110 runs.",
-    "img": "https://static.toiimg.com/photo/msid-136259350,imgsize-41503.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/siraj-could-be-too-fresh-to-come-in-ashwin-explains-indias-choice-of-prasidh-krishna-as-akash-deeps-concussion-substitute/articleshow/136258896.cms",
-    "time": "2026-11-29T03:55:27.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "The struggle behind the scenes",
-    "desc": "Tamasha artistes sustain one of Maharashtra’s most vibrant folk theatre forms amidst several hardships, including having to travel and live with bare-minimum facilities and a lack of privacy, while droughts dry up the income of their main patrons",
-    "img": "https://via.placeholder.com/600x400?text=News",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/photos/news-in-frames-the-struggle-behind-the-scenes/article71756828.ece",
-    "time": "2026-11-29T03:52:47.000Z"
   },
   {
     "cat": "Sports",
@@ -477,78 +612,6 @@ const newsData_en = [
     "time": "2026-11-29T02:31:00.000Z"
   },
   {
-    "cat": "Sports",
-    "title": "Mohammedan SC mull pullout from IFL, send SOS to CM Suvendu Adhikari",
-    "desc": "Buried under a severe financial crisis and lacking a major sponsor, Mohammedan Sporting Club is scrambling to stay afloat in the ongoing Indian Football League (IFL). Following a Saturday meeting, club officials decided to send an SOS to the Suvendu Adhikari government for financial assistance.",
-    "img": "https://static.toiimg.com/photo/msid-136258453,imgsize-142317.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/mohammedan-sc-mull-pullout-from-ifl-send-sos-to-cm-suvendu-adhikari/articleshow/136258401.cms",
-    "time": "2026-11-29T02:24:27.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Akash Deep ruled out of 2nd NZ Test due to concussion, Prasidh Krishna replaces him",
-    "desc": "During the intense Test match with New Zealand, Akash Deep faced a concussion from a helmet hit but was tenacious enough to bat on until Prasidh Krishna stepped in as substitute. Akash's 29-run contribution became key during a vital partnership with Dhruv Jurel, who achieved 88 runs. Their combined efforts allowed India to bounce back from a tough spot, highlighting their resilience amid adversity in the Test series.",
-    "img": "https://static.toiimg.com/photo/msid-136258402,imgsize-1917722.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/india-suffer-major-blow-as-akash-deep-ruled-out-of-2nd-nz-test-due-to-concussion-prasidh-krishna-named-substitute/articleshow/136258347.cms",
-    "time": "2026-11-29T02:11:55.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'Chess is equal': Sindarov after 4th draw; Gukesh says 'a lot of more games to come'",
-    "desc": "D Gukesh and Javokhir Sindarov settled for their fourth consecutive draw in Geneva after a tense Petroff opening encounter lasting under four hours. Gukesh secured a threefold repetition in 34 moves, leaving the 14-game match level at 2-2. Despite creating some pressure, neither player gained a decisive advantage. Ten games remain, with Sindarov playing White in Sunday's fifth game.",
-    "img": "https://static.toiimg.com/photo/msid-136258330,imgsize-429765.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/chess/chess-is-equal-if-both-sides-play-well-javokhir-sindarov-after-4th-draw-gukesh-says-a-lot-of-more-games-to-come/articleshow/136258307.cms",
-    "time": "2026-11-29T02:09:09.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "From Jackie Chan fan to Youth Olympic medallist, Rajkumari fights her way to history",
-    "desc": "Rajkumari had trained in gymnastics for about a year when wushu caught her eye at Khuman Lampak Stadium in Imphal. The wushu training area was next to the gymnastics arena and, fascinated by a sport that reminded her of the action she had watched on screen, she decided to give it a try.",
-    "img": "https://static.toiimg.com/photo/msid-136258169,imgsize-85238.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/more-sports/others/from-jackie-chan-fan-to-youth-olympic-medallist-rajkumari-fights-her-way-to-history/articleshow/136258156.cms",
-    "time": "2026-11-29T01:31:52.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Dhruv Jurel enters record books, joins MS Dhoni with rare feat in New Zealand",
-    "desc": "Dhruv Jurel played a crucial role in India’s innings by scoring an unbeaten 55 runs. His half-century helped India reach 206/8, still trailing New Zealand’s 356 runs. Jurel became the third Indian batter to score multiple Test fifties while batting at No. 7 or lower in New Zealand. He formed important partnerships with Akash Deep and debutant Gurnoor Brar during his innings.",
-    "img": "https://static.toiimg.com/photo/msid-136258108,imgsize-127096.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/dhruv-jurel-enters-record-books-joins-ms-dhoni-with-rare-feat-in-new-zealand/articleshow/136258095.cms",
-    "time": "2026-11-29T01:13:47.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'Look at money spent advertising IPL; Test cricket needs that IPL too’: Cook",
-    "desc": "In an exclusive interview with TOI, Alastair Cook, who visited the Queen Elizabeth’s School, Gurugram, for an interactive experience with the students and their parents on Saturday, spoke about the changing art of Test batting, Joe Root's pursuit of Sachin Tendulkar's Test runs record and the future of the longest format.",
-    "img": "https://static.toiimg.com/photo/msid-136258107,imgsize-22802.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/look-at-the-money-spent-advertising-the-ipl-and-franchise-cricket-test-cricket-needs-that-help-too-alastair-cook/articleshow/136258092.cms",
-    "time": "2026-11-29T01:13:25.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "How are people branded Mafias, Allahabad HC asks Uttar Pradesh government",
-    "desc": "The order came on November 26 from a Division Bench of Justice Abdul Moin and Justice Pramod Kumar Srivastava of Lucknow Bench of the High Court which was hearing a writ petition filed by Gabbar Singh alias Devendra Pratap Singh alias Rajesh Singh",
-    "img": "https://via.placeholder.com/600x400?text=News",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/uttar-pradesh/how-are-people-branded-mafias-allahabad-hc-asks-uttar-pradesh-government/article71756749.ece",
-    "time": "2026-11-29T01:09:44.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'World Cups are special, ODIs will be here for a long time': Chris Harris",
-    "desc": "In this TimesofIndia.com exclusive, Chris Harris shares his insights on how cricket has transformed, particularly in the realms of batting and bowling strategies. He points out the trend towards player specialisation, resulting in a decline in genuine all-rounders in current formats. Harris also recognises the financial growth in cricket, enabling players to thrive outside international play.",
-    "img": "https://static.toiimg.com/photo/msid-136257663,imgsize-166732.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/world-cups-are-so-special-odis-will-be-here-for-a-long-time-chris-harris-exclusive/articleshow/136254990.cms",
-    "time": "2026-11-28T23:30:00.000Z"
-  },
-  {
     "cat": "Business",
     "title": "Tata Sons files caveats in Bombay high court, Supreme Court",
     "desc": "Tata Sons has submitted caveats to the Bombay High Court and the Supreme Court regarding Tata Trusts. These measures ensure Tata Sons can present its case if appeals arise. An interim order permits a board meeting while making sure that all decisions abide by court directives. Interestingly, Tata Trusts seem disinclined to contest the single-judge ruling, allowing Tata Sons to stay aware and ready for any forthcoming legal actions.",
@@ -556,15 +619,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-files-caveats-in-bombay-high-court-supreme-court/articleshow/136257466.cms",
     "time": "2026-11-28T23:26:46.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'Hard to digest': Ex-India star slams Gambhir&amp; management over Jadeja's omission",
-    "desc": "Hanuma Vihari has voiced criticism regarding India's decision to exclude Ravindra Jadeja from the Tests against New Zealand. Vihari argues that Jadeja's experience and performance in SENA conditions make him a preferable choice. He points out that Washington Sundar's recent performances have been modest in comparison. Furthermore, Vihari suggests that Jadeja could have impacted India's performance in Wellington as well.",
-    "img": "https://static.toiimg.com/photo/msid-136257457,imgsize-83396.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/hard-to-digest-ex-india-star-slams-gautam-gambhir-and-team-management-over-ravindra-jadejas-omission/articleshow/136257439.cms",
-    "time": "2026-11-28T23:24:01.000Z"
   },
   {
     "cat": "Business",
@@ -601,15 +655,6 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/opinion/op-ed/bhupen-hazarika-the-voice-that-gave-philosophy-a-song/article71753911.ece",
     "time": "2026-11-28T19:12:32.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Fourth draw in a row! Gukesh, Sindarov remain locked at 2-2 after Game 4 of World C'ship",
-    "desc": "Defending champion D Gukesh and challenger Javokhir Sindarov drew Game 4 in the World Chess Championship. The match ended in a stalemate after 34 moves, leaving the overall score tied at 2-2. Neither player has achieved a decisive advantage in the first four games of the championship. Sindarov demonstrated patience despite facing clock pressure, managing to neutralise Gukesh's offensive moves.",
-    "img": "https://static.toiimg.com/photo/msid-136253948,imgsize-429765.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/chess/fourth-draw-in-a-row-gukesh-sindarov-remain-locked-at-2-2-after-game-4-of-world-chess-championship/articleshow/136253857.cms",
-    "time": "2026-11-28T18:21:19.000Z"
   },
   {
     "cat": "World",
@@ -730,24 +775,6 @@ const newsData_en = [
   },
   {
     "cat": "Business",
-    "title": "Adani may take stake in existing airline or back startup, says group CFO",
-    "desc": "Adani Group has expressed its intention to invest in the airline industry to support growth and expansion. The group's CFO mentioned that India's aviation market has significant untapped potential, with approximately 60 crore potential passengers. Current government regulations limit the group's equity stake in scheduled airlines, prompting a request for an exemption. They aim to enhance passenger services and address existing route limitations across the country.",
-    "img": "https://static.toiimg.com/photo/msid-136235473,imgsize-51276.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/adani-may-take-stake-in-existing-airline-or-back-startup-says-group-cfo/articleshow/136235471.cms",
-    "time": "2026-11-27T23:08:44.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Minority shareholders’ interest protection a key priority: Sebi",
-    "desc": "Sebi chairman Tuhin Kanta Pandey highlighted the priority of protecting minority shareholders amid concerns regarding the Tata Steel-APL Apollo transaction. The structure and valuation of the deal have raised questions from proxy advisory firms, necessitating further review. Tata Steel plans to acquire a significant stake in APL Apollo Tubes while simultaneously selling its steel businesses. Sebi is also focusing on improving compliance processes for stock brokers and reviewing IPO regulations.",
-    "img": "https://static.toiimg.com/photo/msid-136235444,imgsize-88440.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/minority-shareholders-interest-protection-a-key-priority-sebi/articleshow/136235441.cms",
-    "time": "2026-11-27T22:59:05.000Z"
-  },
-  {
-    "cat": "Business",
     "title": "The fiscal cost of cash-transfer schemes",
     "desc": "A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring to address potential shortcomings",
     "img": "https://th-i.thgim.com/public/incoming/8i5ffi/article71747862.ece/alternates/LANDSCAPE_1200/PTI04-05-2020_000035A.jpg",
@@ -790,15 +817,6 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/news/national/kerala/malayalam-director-martin-prakkat-two-others-booked-over-displaying-mans-phone-number-in-film/article71749373.ece",
     "time": "2026-11-27T09:32:24.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Left, right, left, right...",
-    "desc": "India have had a left-right opening combine in Tests from the time Jaiswal made his debut three and a half years back in the Caribbean; Rahul, Padikkal, skipper Gill, Pant and Jurel are the others who make the top-6 at present",
-    "img": "https://th-i.thgim.com/public/sport/rl1ycg/article71748030.ece/alternates/LANDSCAPE_1200/JAISWAL.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/sport/cricket/left-right-left-right/article71747962.ece",
-    "time": "2026-11-26T18:40:38.000Z"
   },
   {
     "cat": "Entertainment",
@@ -880,23 +898,5 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/business/Industry/nvidia-ignominy-is-it-a-new-normal/article71741171.ece",
     "time": "2026-11-25T05:24:16.000Z"
-  },
-  {
-    "cat": "Tech",
-    "title": "Chinese tech giant Huawei is guilty of conspiracy to steal trade secrets, U.S. jury finds",
-    "desc": "Huawei was also accused of doing business in countries subject to U.S. sanctions, including Iran and North Korea, and making false statements to U.S. government officials and banks as part of an effort to hide its misdeeds",
-    "img": "https://th-i.thgim.com/public/incoming/iseakk/article71740061.ece/alternates/LANDSCAPE_1200/US_Huawei_Trial_3978_.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/sci-tech/technology/chinese-tech-giant-huawei-is-guilty-of-conspiracy-to-steal-trade-secrets-us-jury-finds/article71740060.ece",
-    "time": "2026-11-24T22:55:50.000Z"
-  },
-  {
-    "cat": "Tech",
-    "title": "Scindia announces advisory panel to resolve startup, MSME matters",
-    "desc": "‘I would like to make an announcement today that I would like to set up an advisory group, as I have for the TSPs [telecom service providers], an advisory group for our startups and MSMEs that would meet with me regularly with your pain points so that we can resolve,’ says Mr. Scindia",
-    "img": "https://th-i.thgim.com/public/incoming/ikmbgu/article71737912.ece/alternates/LANDSCAPE_1200/20261119347L.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/sci-tech/technology/scindia-announces-advisory-panel-to-resolve-startup-msme-matters/article71737886.ece",
-    "time": "2026-11-24T09:27:27.000Z"
   }
 ];

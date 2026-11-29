@@ -1,6 +1,15 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Jamie Maclaren's lone goal helps Mohun Bagan beat East Bengal in ISL 2026-27 derby",
+    "desc": "Mohun Bagan clinched a 1-0 win over East Bengal in the ISL 2026-27 derby match at the iconic Vivekananda Yuba Bharati Krirangan, Salt Lake Stadium on Sunday, November 29. Jamie Maclaren's 67th minute goal helped the 'The...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/football/jamie-maclaren-s-loan-goal-helps-mohun-bagan-to-beat-east-bengal-in-isl-2026-27-derby-2026-11-29-1060693",
+    "time": "2026-11-29T17:49:02.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Jose Mourinho comes to Vinicius Jr's defence after boos erupt due to loss against Alaves",
     "desc": "Real Madrid hit a roadblock in their brilliant run of form of late; the side took on Alaves at the Santiago Bernabeu in the La Liga, and while many expected Madrid to come out on...",
     "img": "",
@@ -79,14 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/other/gukesh-and-sindarov-settle-for-fourth-straight-draw-as-world-championship-remains-level-at-2-2-2026-11-28-1060634",
     "time": "2026-11-28T18:17:46.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Manchester United set series of unwanted records after humiliating 4-0 defeat to Brentford at Old Trafford",
-    "desc": "Manchester United’s miserable Premier League campaign took another turn for the worse as Brentford handed Mauricio Pochettino’s side a crushing 4-0 defeat at Old Trafford. With that, United have managed just one league victory this...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/manchester-united-set-series-of-unwanted-records-after-humiliating-4-0-defeat-to-brentford-at-old-trafford-2026-11-28-1060630",
-    "time": "2026-11-28T17:32:42.000Z"
   }
 ];
