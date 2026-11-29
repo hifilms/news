@@ -1,6 +1,24 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Sairaj Bahutule opens up on what went wrong for India after shaky Day 2 against New Zealand in Christchurch",
+    "desc": "The Indian team continued the second Test of the ongoing series against New Zealand. After a fruitful Day 1, New Zealand further mounted pressure on the Indian team. Notably, the hosts posted 356 in the...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/sairaj-bahutule-opens-up-on-what-went-wrong-for-india-after-shaky-day-2-against-new-zealand-in-christchurch-2026-11-29-1060636",
+    "time": "2026-11-29T00:54:30.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "George Bailey weighs in on Cameron Bancroft's absence from Australia's Test squad post sandpaper gate incident",
+    "desc": "The sandpaper gat incident has once again rocked Cricket Australia. After the trio of Cameron Bancroft, David Warner, and Steve Smith faced bans for using sandpaper on the ball, the incident once again came to...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/george-bailey-weighs-in-on-cameron-bancroft-s-absence-from-australia-s-test-squad-post-sandpaper-gate-incident-2026-11-29-1060635",
+    "time": "2026-11-28T23:18:14.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Gukesh and Sindarov settle for fourth straight draw as World Championship remains level at 2-2",
     "desc": "Defending champion D Gukesh missed another opportunity to register his first victory in the World Chess Championship 2026. He settled for a fourth consecutive draw against Javokhir Sindarov in Geneva on Saturday, November 28. The...",
     "img": "",
@@ -70,23 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/jacob-duffy-bounces-back-against-india-after-one-of-the-worst-weeks-in-wellington-credits-nzc-management-2026-11-28-1060610",
     "time": "2026-11-28T11:48:43.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Rohit Sharma reveals to be bit hesitant about taking over Mumbai Indians captaincy again, mentions why he did",
-    "desc": "Rohit Sharma has once again been announced as Mumbai Indians captain for the IPL 2027 season. The veteran revealed that MI co-owner Akash Ambani offered him the chance to return to captaincy earlier in the...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/rohit-sharma-reveals-to-be-bit-hesitant-about-taking-over-mumbai-indians-captaincy-again-mentions-why-he-did-2026-11-28-1060601",
-    "time": "2026-11-28T10:21:38.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Xabi Alonso comes to Wesley Fofana's defence as Chelsea continue subpar run in the Premier League",
-    "desc": "Chelsea FC are in a perplexing situation in the ongoing Premier League season; with Xabi Alonso at the helm, the side is struggling to find its footing. The team finds itself in eighth place in...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/xabi-alonso-comes-to-wesley-fofana-s-defence-as-chelsea-continue-subpar-run-in-the-premier-league-2026-11-28-1060590",
-    "time": "2026-11-28T06:37:06.000Z"
   }
 ];
