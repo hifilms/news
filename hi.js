@@ -1,92 +1,92 @@
 const newsData_hi = [
   {
     "cat": "Sports",
-    "title": "Manchester City demand answers from PGMOL after referee mistakes cost them three points against Arsenal",
-    "desc": "The Premier League 2026/27 race is heating up, and two of the biggest contenders for the title took on each other on November 29th. The two sides met at the Emirates Stadium in London for...",
+    "title": "Steve Smith's wicket will be very important in Border-Gavaskar Trophy; I have plans for him: Kuldeep Yadav",
+    "desc": "India spinner Kuldeep Yadav has identified Steve Smith as a crucial wicket for the hosts in the upcoming Border-Gavaskar Trophy, starting January 21. Ahead of that, the left-arm wrist spinner noted that he is already...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/manchester-city-demand-answers-from-pgmol-after-referee-mistakes-cost-them-three-points-against-arsenal-2026-11-30-1060703",
-    "time": "2026-11-30T02:11:13.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/steve-smith-s-wicket-will-be-very-important-in-border-gavaskar-trophy-i-have-plans-for-him-kuldeep-yadav-2026-11-30-1060768",
+    "time": "2026-11-30T12:28:14.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Rachin Ravindra joins elite list, completes 2000 runs for New Zealand in Test cricket",
-    "desc": "India and New Zealand continued the second Test of the ongoing series between the two sides. The teams met at Hagley Oval in Christchurch on Day 4 of the clash, and the Black Caps continued...",
+    "title": "Neymar Jr scores 500th career goal with brace in Santos' victory over Victoria",
+    "desc": "Brazilian football star Neymar scored his landmark 500th career goal with a brace against Victoria in Serie A on Sunday. Courtesy of that, Santos registered a 3-2 win in the league. Meanwhile, both the goals...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/rachin-ravindra-joins-elite-list-completes-2000-runs-for-new-zealand-in-test-cricket-2026-11-30-1060700",
-    "time": "2026-11-30T01:32:19.000Z"
+    "url": "https://www.indiatvnews.com/sports/football/neymar-jr-scores-500th-career-goal-with-brace-in-santos-victory-over-victoria-2026-11-30-1060763",
+    "time": "2026-11-30T11:43:06.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Harry Brook gives his verdict as England clinch T20I series against AUS with exceptional victory",
-    "desc": "England put forth a brilliant showing as they took on Australia in the fourth T20I of the ongoing five-game series. The two sides met at the Sydney Cricket Ground on November 29th, and England managed...",
+    "title": "India batting coach reveals exact reason why Prasidh Krishna came in as concussion sub and not Mohammed Siraj",
+    "desc": "India batting coach Sitanshu Kotak has backed the team management’s decision to leave Mohammed Siraj out of the playing XI during the ongoing Test series against New Zealand in Christchurch. On top of that, when...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/harry-brook-gives-his-verdict-as-england-clinch-t20i-series-against-aus-with-exceptional-victory-2026-11-30-1060697",
-    "time": "2026-11-30T00:52:36.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/india-batting-coach-reveals-exact-reason-why-prasidh-krishna-came-in-as-concussion-sub-and-not-mohammed-siraj-2026-11-30-1060754",
+    "time": "2026-11-30T10:24:57.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Mitchell Marsh's century goes in vain as England clinch T20I series with stellar win in Sydney",
-    "desc": "England and Australia continued their T20I series in the fourth T20I. The two sides met at the Sydney Cricket Ground for the clash on November 29th, and it was England who came out on top...",
+    "title": "Hassan Yazdani, Manisha Bhanwala head star-studded PWL Season 6 auction pool",
+    "desc": "Olympic champion Hassan Yazdani, reigning world champion Manisha Bhanwala and Asian Games gold medallist Sujeet Kalkal will be among the leading attractions when the Pro Wrestling League (PWL) Season 6 auction takes place in Mumbai...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/mitchell-marsh-s-century-goes-in-vain-as-england-clinch-t20i-series-with-stellar-win-in-sydney-2026-11-30-1060695",
-    "time": "2026-11-29T23:51:25.000Z"
+    "url": "https://www.indiatvnews.com/sports/other/hassan-yazdani-manisha-bhanwala-head-star-studded-pwl-season-6-auction-pool-2026-11-30-1060747",
+    "time": "2026-11-30T09:27:17.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Jamie Maclaren's lone goal helps Mohun Bagan beat East Bengal in ISL 2026-27 derby",
-    "desc": "Mohun Bagan clinched a 1-0 win over East Bengal in the ISL 2026-27 derby match at the iconic Vivekananda Yuba Bharati Krirangan, Salt Lake Stadium on Sunday, November 29. Jamie Maclaren's 67th minute goal helped the 'The...",
+    "title": "Marco Jansen shocks with sudden retirement from IPL with immediate effect, explains reason",
+    "desc": "Punjab Kings all-rounder Marco Jansen has announced his retirement from the IPL. The franchise retained him for the IPL 2027 season just a couple of weeks ago. However, Jansen has now confirmed that he wants...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/jamie-maclaren-s-loan-goal-helps-mohun-bagan-to-beat-east-bengal-in-isl-2026-27-derby-2026-11-29-1060693",
-    "time": "2026-11-29T17:49:02.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/marco-jansen-shocks-with-sudden-retirement-from-ipl-with-immediate-effect-explains-reason-2026-11-30-1060736",
+    "time": "2026-11-30T07:50:14.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Jose Mourinho comes to Vinicius Jr's defence after boos erupt due to loss against Alaves",
-    "desc": "Real Madrid hit a roadblock in their brilliant run of form of late; the side took on Alaves at the Santiago Bernabeu in the La Liga, and while many expected Madrid to come out on...",
+    "title": "England retain number 1 T20I rank after confirming series victory over Australia",
+    "desc": "England have guaranteed themselves the No. 1 position in the ICC Men’s T20I Team Rankings until the end of the year after defeating Australia by seven runs in the fourth T20I at the Sydney Cricket...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/jose-mourinho-comes-to-vinicius-jr-s-defence-after-boos-erupt-due-to-loss-against-alaves-2026-11-29-1060660",
-    "time": "2026-11-29T06:32:17.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/england-retain-number-1-t20i-rank-after-confirming-series-victory-over-australia-2026-11-30-1060734",
+    "time": "2026-11-30T07:31:16.000Z"
   },
   {
     "cat": "Sports",
-    "title": "New Zealand assert dominance on Day 3, put India under pressure with 243-run lead in Christchurch",
-    "desc": "Day 3 of the ongoing second Test between India and New Zealand saw India come out to bat on a score of 116/6 with Dhruv Jurel and Anshul Kamboj at the crease. While all hopes...",
+    "title": "'Can't play bouncer? Don't play cricket'",
+    "desc": "India pacer Akash Deep was struck twice on his helmet by New Zealand fast bowler Kyle Jamieson while batting on Day 3 of the second Test in Christchurch. He initially continued playing following a medical...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/new-zealand-assert-dominance-on-day-3-put-india-under-pressure-with-243-run-lead-in-christchurch-2026-11-29-1060659",
-    "time": "2026-11-29T06:09:25.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/can-t-play-bouncer-don-t-play-cricket-sunil-gavaskar-wants-end-of-concussion-substitute-rule-2026-11-30-1060729",
+    "time": "2026-11-30T06:50:40.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Why was Mohammed Siraj not brought in as the substitute against New Zealand? Former cricketer opines",
-    "desc": "The Indian team continued the second Test of the ongoing series against New Zealand. Day 3 of the clash saw India continue from 116/6 with Dhruv Jurel and Anshul Kamboj on strike. With an inspirational...",
+    "title": "India need 303 runs to win second Test ahead of Day 5, Rahul-Padikkal leave it all to play for on final day",
+    "desc": "The fourth day of the ongoing second Test between India and New Zealand saw New Zealand tighten their grip on the game even further as India attempted a fightback in the dying stages of the...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/why-was-mohammed-siraj-not-brought-in-as-the-substitute-against-new-zealand-former-cricketer-opines-2026-11-29-1060655",
-    "time": "2026-11-29T05:24:15.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/india-need-303-runs-to-win-second-test-ahead-of-day-5-rahul-padikkal-leave-it-all-to-play-for-on-final-day-2026-11-30-1060722",
+    "time": "2026-11-30T06:02:12.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Mauricio Pochettino makes his feelings clear as Manchester United continue winless run in the Premier League",
-    "desc": "Manchester United’s horrid run in the Premier League has continued; the 20-time league champions are in the relegation battle, finding themselves in 19th place in the standings. After consistent losses in the league, United lost...",
+    "title": "Mitchell Marsh achieves massive feat with brilliant ton despite loss against England in Sydney",
+    "desc": "Australia and England continued their T20I series at the Sydney Cricket Ground. The teams met on November 29th, and it was England who came out on top, registering a seven-run victory in the clash and...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/mauricio-pochettino-makes-his-feelings-clear-as-manchester-united-continue-winless-run-in-the-premier-league-2026-11-29-1060651",
-    "time": "2026-11-29T04:17:09.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/mitchell-marsh-achieves-massive-feat-with-brilliant-ton-despite-loss-against-england-in-sydney-2026-11-30-1060718",
+    "time": "2026-11-30T05:28:06.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Prasidh Krishna comes in as concussion substitute as Akash Deep gets subbed out against NZ in Christchurch",
-    "desc": "The Indian team continued the second Test of the ongoing series against New Zealand. The two sides met at Hagley Oval for the clash in Christchurch, and the visitors posted a total of 246 runs...",
+    "title": "Mikel Arteta gives his take on controversial handball as Arsenal get away with a draw against Manchester City",
+    "desc": "The Premier League 2026-27 season continued with defending champions Arsenal taking on Manchester City. The two sides met at the Emirates Stadium in London on November 29th, and after 90 minutes of a gruelling battle,...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/prasidh-krishna-comes-in-as-concussion-substitute-as-akash-deep-gets-subbed-out-against-nz-in-christchurch-2026-11-29-1060645",
-    "time": "2026-11-29T02:47:58.000Z"
+    "url": "https://www.indiatvnews.com/sports/football/mikel-arteta-gives-his-take-on-controversial-handball-as-arsenal-get-away-with-a-draw-against-manchester-city-2026-11-30-1060713",
+    "time": "2026-11-30T05:02:52.000Z"
   }
 ];
