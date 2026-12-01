@@ -1,6 +1,78 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Shubman Gill gives his take as second Test against New Zealand ends in a draw after weather disruption",
+    "desc": "The second Test of the series between India and New Zealand resulted in a draw. After four days of gruelling play at Hagley Oval in Christchurch, the game ended up being a no result as...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/shubman-gill-gives-his-take-as-second-test-against-new-zealand-ends-in-a-draw-after-weather-disruption-2026-12-01-1060807",
+    "time": "2026-12-01T04:52:08.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Is Xabi Alonso's job at Chelsea FC in danger after subpar results? Paul Merson weighs in",
+    "desc": "The ongoing Premier League 2026-27 season has been a roller coaster ride so far for Chelsea FC. Under new head coach Xabi Alonso, while Chelsea hoped for a good start to the season, the side...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/football/is-xabi-alonso-s-job-at-chelsea-fc-in-danger-after-subpar-results-paul-merson-weighs-in-2026-12-01-1060805",
+    "time": "2026-12-01T04:00:07.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Rain plays spoilsport on Day 5 as second Test between India and New Zealand ends in a draw",
+    "desc": "The second Test between India and New Zealand ended in a draw as rain played spoilsport on the final day of the clash in Christchurch. The teams met at Hagley Oval for the clash, and...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/rain-plays-spoilsport-on-day-5-as-second-test-between-india-and-new-zealand-ends-in-a-draw-2026-12-01-1060801",
+    "time": "2026-12-01T03:19:25.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Former India cricketer gives his take on Marco Jansen's sudden IPL retirement",
+    "desc": "Star South Africa all-rounder Marco Jansen recently came forward and shocked world cricket after he announced his retirement from the IPL (Indian Premier League). It is worth noting that Jansen was a part of Punjab...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-gives-his-take-on-marco-jansen-s-sudden-ipl-retirement-2026-12-01-1060797",
+    "time": "2026-12-01T02:12:05.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Will Ben Stokes be a bad idea for Chennai Super Kings ahead of IPL 2027? Former cricketer opines",
+    "desc": "The IPL (Indian Premier League) 2027 mini auction is looming; the marquee event is slated for December 16th in Goa, and the 10 teams will look to put in a strong bid and secure the...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/will-ben-stokes-be-a-bad-idea-for-chennai-super-kings-ahead-of-ipl-2027-former-cricket-opines-2026-12-01-1060793",
+    "time": "2026-12-01T01:04:03.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Jhye Richardson reflects on his memories of the sandpaper gate incident amid recent controversy",
+    "desc": "The sandpaper gate incident surrounded Australia Cricket, which has followed the team for almost a decade now. The recent comments of former batter Usman Khawaja, where he claimed that all of the players were involved...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/jhye-richardson-reflects-on-his-memories-of-the-sandpaper-gate-incident-amid-recent-controversy-2026-12-01-1060792",
+    "time": "2026-12-01T00:10:01.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "How will weather in Christchurch fare as India eye record chase?",
+    "desc": "India’s pursuit of a historic 418-run target in the Christchurch Test could be disrupted by rain on Day 5, with showers forecast at Hagley Oval on Wednesday. The visitors require another 303 runs to win,...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/ind-vs-nz-2nd-test-day-5-weather-report-how-will-weather-in-christchurch-fare-as-india-eye-record-chase-2026-11-30-1060775",
+    "time": "2026-11-30T14:16:51.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Aaron Mehta, 15-year-old F4 driver, secures double podium in Indian Championship at Buddh circuit",
+    "desc": "Indian-origin racing prodigy Aaron Mehta, 15, delivered another standout performance in the 2026 F4 Indian Championship, securing a double podium, including a race victory, at the Buddh International Circuit over the weekend. Racing for Kolkata...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/other/aaron-mehta-15-year-old-f4-driver-secures-double-podium-in-indian-championship-at-buddh-circuit-2026-11-30-1060771",
+    "time": "2026-11-30T13:22:50.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Steve Smith's wicket will be very important in Border-Gavaskar Trophy; I have plans for him: Kuldeep Yadav",
     "desc": "India spinner Kuldeep Yadav has identified Steve Smith as a crucial wicket for the hosts in the upcoming Border-Gavaskar Trophy, starting January 21. Ahead of that, the left-arm wrist spinner noted that he is already...",
     "img": "",
@@ -16,77 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/football/neymar-jr-scores-500th-career-goal-with-brace-in-santos-victory-over-victoria-2026-11-30-1060763",
     "time": "2026-11-30T11:43:06.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "India batting coach reveals exact reason why Prasidh Krishna came in as concussion sub and not Mohammed Siraj",
-    "desc": "India batting coach Sitanshu Kotak has backed the team management’s decision to leave Mohammed Siraj out of the playing XI during the ongoing Test series against New Zealand in Christchurch. On top of that, when...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/india-batting-coach-reveals-exact-reason-why-prasidh-krishna-came-in-as-concussion-sub-and-not-mohammed-siraj-2026-11-30-1060754",
-    "time": "2026-11-30T10:24:57.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Hassan Yazdani, Manisha Bhanwala head star-studded PWL Season 6 auction pool",
-    "desc": "Olympic champion Hassan Yazdani, reigning world champion Manisha Bhanwala and Asian Games gold medallist Sujeet Kalkal will be among the leading attractions when the Pro Wrestling League (PWL) Season 6 auction takes place in Mumbai...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/other/hassan-yazdani-manisha-bhanwala-head-star-studded-pwl-season-6-auction-pool-2026-11-30-1060747",
-    "time": "2026-11-30T09:27:17.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Marco Jansen shocks with sudden retirement from IPL with immediate effect, explains reason",
-    "desc": "Punjab Kings all-rounder Marco Jansen has announced his retirement from the IPL. The franchise retained him for the IPL 2027 season just a couple of weeks ago. However, Jansen has now confirmed that he wants...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/marco-jansen-shocks-with-sudden-retirement-from-ipl-with-immediate-effect-explains-reason-2026-11-30-1060736",
-    "time": "2026-11-30T07:50:14.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "England retain number 1 T20I rank after confirming series victory over Australia",
-    "desc": "England have guaranteed themselves the No. 1 position in the ICC Men’s T20I Team Rankings until the end of the year after defeating Australia by seven runs in the fourth T20I at the Sydney Cricket...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/england-retain-number-1-t20i-rank-after-confirming-series-victory-over-australia-2026-11-30-1060734",
-    "time": "2026-11-30T07:31:16.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'Can't play bouncer? Don't play cricket'",
-    "desc": "India pacer Akash Deep was struck twice on his helmet by New Zealand fast bowler Kyle Jamieson while batting on Day 3 of the second Test in Christchurch. He initially continued playing following a medical...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/can-t-play-bouncer-don-t-play-cricket-sunil-gavaskar-wants-end-of-concussion-substitute-rule-2026-11-30-1060729",
-    "time": "2026-11-30T06:50:40.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "India need 303 runs to win second Test ahead of Day 5, Rahul-Padikkal leave it all to play for on final day",
-    "desc": "The fourth day of the ongoing second Test between India and New Zealand saw New Zealand tighten their grip on the game even further as India attempted a fightback in the dying stages of the...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/india-need-303-runs-to-win-second-test-ahead-of-day-5-rahul-padikkal-leave-it-all-to-play-for-on-final-day-2026-11-30-1060722",
-    "time": "2026-11-30T06:02:12.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Mitchell Marsh achieves massive feat with brilliant ton despite loss against England in Sydney",
-    "desc": "Australia and England continued their T20I series at the Sydney Cricket Ground. The teams met on November 29th, and it was England who came out on top, registering a seven-run victory in the clash and...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/mitchell-marsh-achieves-massive-feat-with-brilliant-ton-despite-loss-against-england-in-sydney-2026-11-30-1060718",
-    "time": "2026-11-30T05:28:06.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Mikel Arteta gives his take on controversial handball as Arsenal get away with a draw against Manchester City",
-    "desc": "The Premier League 2026-27 season continued with defending champions Arsenal taking on Manchester City. The two sides met at the Emirates Stadium in London on November 29th, and after 90 minutes of a gruelling battle,...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/mikel-arteta-gives-his-take-on-controversial-handball-as-arsenal-get-away-with-a-draw-against-manchester-city-2026-11-30-1060713",
-    "time": "2026-11-30T05:02:52.000Z"
   }
 ];
