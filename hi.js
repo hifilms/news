@@ -1,6 +1,24 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Akash Deep opens up on his injury, recalls struggling with concussion before being substituted in Christchurch",
+    "desc": "The second Test of the series between India and New Zealand resulted in a draw. It is interesting to note that the Indian team had a target of 418 runs to chase down in the...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/akash-deep-opens-up-on-his-injury-recalls-struggling-with-concussion-before-being-substituted-in-christchurch-2026-12-01-1060817",
+    "time": "2026-12-01T06:36:50.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Can India still qualify for the WTC 2025-27 final despite second Test draw against NZ? Check details",
+    "desc": "The second Test of the series between India and New Zealand resulted in a draw, as India looked to chase down a target of 418 runs. Due to rain playing spoilsport on the final day,...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/can-india-still-qualify-for-the-wtc-2025-27-final-despite-second-test-draw-against-nz-check-details-2026-12-01-1060812",
+    "time": "2026-12-01T05:49:24.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Shubman Gill gives his take as second Test against New Zealand ends in a draw after weather disruption",
     "desc": "The second Test of the series between India and New Zealand resulted in a draw. After four days of gruelling play at Hagley Oval in Christchurch, the game ended up being a no result as...",
     "img": "",
@@ -70,23 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/other/aaron-mehta-15-year-old-f4-driver-secures-double-podium-in-indian-championship-at-buddh-circuit-2026-11-30-1060771",
     "time": "2026-11-30T13:22:50.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Steve Smith's wicket will be very important in Border-Gavaskar Trophy; I have plans for him: Kuldeep Yadav",
-    "desc": "India spinner Kuldeep Yadav has identified Steve Smith as a crucial wicket for the hosts in the upcoming Border-Gavaskar Trophy, starting January 21. Ahead of that, the left-arm wrist spinner noted that he is already...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/steve-smith-s-wicket-will-be-very-important-in-border-gavaskar-trophy-i-have-plans-for-him-kuldeep-yadav-2026-11-30-1060768",
-    "time": "2026-11-30T12:28:14.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Neymar Jr scores 500th career goal with brace in Santos' victory over Victoria",
-    "desc": "Brazilian football star Neymar scored his landmark 500th career goal with a brace against Victoria in Serie A on Sunday. Courtesy of that, Santos registered a 3-2 win in the league. Meanwhile, both the goals...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/neymar-jr-scores-500th-career-goal-with-brace-in-santos-victory-over-victoria-2026-11-30-1060763",
-    "time": "2026-11-30T11:43:06.000Z"
   }
 ];
