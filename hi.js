@@ -1,6 +1,78 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Mitchell Marsh stars as Australia register consolation victory against England in Canberra",
+    "desc": "Australia and England took on each other in the fifth and final T20I of their series; the two sides met at the Manuka Oval, Canberra, on December 2nd, and it was Australia who came out...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/mitchell-marsh-stars-as-australia-register-consolation-victory-against-england-in-canberra-2026-12-02-1060930",
+    "time": "2026-12-02T13:10:47.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Ajinkya Rahane backs star India batter to bat up the order after New Zealand Tests",
+    "desc": "There were several talking points from the recently concluded Test series between India and New Zealand. The two sides met across two Test matches, and the series ended up being a draw due to both...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/ajinkya-rahane-backs-star-india-batter-to-bat-up-the-order-after-new-zealand-tests-2026-12-02-1060923",
+    "time": "2026-12-02T11:48:34.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Mitchell Marsh joins elite list, smashes exceptional ton against England in the fifth T20I",
+    "desc": "Australia and England continued the ongoing T20I series between them. The two sides met at the Manuka Oval, Canberra, on December 2nd, and the game began with Australia coming in to bat first after winning...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/mitchell-marsh-joins-elite-list-smashes-exceptional-ton-against-england-in-the-fifth-t20i-2026-12-02-1060915",
+    "time": "2026-12-02T10:40:02.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Shubman Gill, Jasprit Bumrah suffer losses as ICC reveal Test player rankings after NZ series",
+    "desc": "The ICC (International Cricket Council) took centre stage and revealed the updated player rankings, and the likes of Shubman Gill and Jasprit Bumrah sustained losses. It is worth noting that the Indian team drew their...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/shubman-gill-jasprit-bumrah-suffer-losses-as-icc-reveal-test-player-rankings-after-nz-series-2026-12-02-1060911",
+    "time": "2026-12-02T09:43:25.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Former India cricketer weighs in on India's chances to reach WTC final after NZ Test series draw",
+    "desc": "The Indian team’s chances to reach the WTC (World Test Championship) 2025-27 final took a major hit as they drew the recently concluded Test series against New Zealand. Taking on the Black Caps across two...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-weighs-in-on-india-s-chances-to-reach-wtc-final-after-nz-test-series-draw-2026-12-02-1060907",
+    "time": "2026-12-02T08:34:16.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Ravichandran Ashwin reflects on omissions of Ravindra Jadeja and Mohammed Siraj after NZ Test series",
+    "desc": "The Test series between India and New Zealand ended in a draw. Both the test matches yielded no results; it is interesting to note that India took on New Zealand in the second Test in...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/ravichandran-ashwin-reflects-on-omissions-of-ravindra-jadeja-and-mohammed-siraj-after-nz-test-series-2026-12-02-1060900",
+    "time": "2026-12-02T07:40:53.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Bangladesh name squad for upcoming T20I series against South Africa",
+    "desc": "In a major development, the BCB (Bangladesh Cricket Board) has revealed the T20I squad for the upcoming series against South Africa. After the ongoing ODI series concludes, Bangladesh and South Africa will meet in three...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/bangladesh-name-squad-for-upcoming-t20i-series-against-south-africa-2026-12-02-1060892",
+    "time": "2026-12-02T06:46:21.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "WTC updated points table after India draw second Test against New Zealand in Christchurch",
+    "desc": "The second Test of the ongoing series between India and New Zealand resulted in a draw. After four days of gruelling play, rain played spoilsport on the fifth day, and the game was washed out...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/wtc-updated-points-table-after-india-draw-second-test-against-new-zealand-in-christchurch-2026-12-02-1060887",
+    "time": "2026-12-02T05:32:20.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Akash Deep opens up on his injury, recalls struggling with concussion before being substituted in Christchurch",
     "desc": "The second Test of the series between India and New Zealand resulted in a draw. It is interesting to note that the Indian team had a target of 418 runs to chase down in the...",
     "img": "",
@@ -16,77 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/can-india-still-qualify-for-the-wtc-2025-27-final-despite-second-test-draw-against-nz-check-details-2026-12-01-1060812",
     "time": "2026-12-01T05:49:24.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Shubman Gill gives his take as second Test against New Zealand ends in a draw after weather disruption",
-    "desc": "The second Test of the series between India and New Zealand resulted in a draw. After four days of gruelling play at Hagley Oval in Christchurch, the game ended up being a no result as...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/shubman-gill-gives-his-take-as-second-test-against-new-zealand-ends-in-a-draw-after-weather-disruption-2026-12-01-1060807",
-    "time": "2026-12-01T04:52:08.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Is Xabi Alonso's job at Chelsea FC in danger after subpar results? Paul Merson weighs in",
-    "desc": "The ongoing Premier League 2026-27 season has been a roller coaster ride so far for Chelsea FC. Under new head coach Xabi Alonso, while Chelsea hoped for a good start to the season, the side...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/is-xabi-alonso-s-job-at-chelsea-fc-in-danger-after-subpar-results-paul-merson-weighs-in-2026-12-01-1060805",
-    "time": "2026-12-01T04:00:07.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Rain plays spoilsport on Day 5 as second Test between India and New Zealand ends in a draw",
-    "desc": "The second Test between India and New Zealand ended in a draw as rain played spoilsport on the final day of the clash in Christchurch. The teams met at Hagley Oval for the clash, and...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/rain-plays-spoilsport-on-day-5-as-second-test-between-india-and-new-zealand-ends-in-a-draw-2026-12-01-1060801",
-    "time": "2026-12-01T03:19:25.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Former India cricketer gives his take on Marco Jansen's sudden IPL retirement",
-    "desc": "Star South Africa all-rounder Marco Jansen recently came forward and shocked world cricket after he announced his retirement from the IPL (Indian Premier League). It is worth noting that Jansen was a part of Punjab...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-gives-his-take-on-marco-jansen-s-sudden-ipl-retirement-2026-12-01-1060797",
-    "time": "2026-12-01T02:12:05.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Will Ben Stokes be a bad idea for Chennai Super Kings ahead of IPL 2027? Former cricketer opines",
-    "desc": "The IPL (Indian Premier League) 2027 mini auction is looming; the marquee event is slated for December 16th in Goa, and the 10 teams will look to put in a strong bid and secure the...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/will-ben-stokes-be-a-bad-idea-for-chennai-super-kings-ahead-of-ipl-2027-former-cricket-opines-2026-12-01-1060793",
-    "time": "2026-12-01T01:04:03.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Jhye Richardson reflects on his memories of the sandpaper gate incident amid recent controversy",
-    "desc": "The sandpaper gate incident surrounded Australia Cricket, which has followed the team for almost a decade now. The recent comments of former batter Usman Khawaja, where he claimed that all of the players were involved...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/jhye-richardson-reflects-on-his-memories-of-the-sandpaper-gate-incident-amid-recent-controversy-2026-12-01-1060792",
-    "time": "2026-12-01T00:10:01.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "How will weather in Christchurch fare as India eye record chase?",
-    "desc": "India’s pursuit of a historic 418-run target in the Christchurch Test could be disrupted by rain on Day 5, with showers forecast at Hagley Oval on Wednesday. The visitors require another 303 runs to win,...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/ind-vs-nz-2nd-test-day-5-weather-report-how-will-weather-in-christchurch-fare-as-india-eye-record-chase-2026-11-30-1060775",
-    "time": "2026-11-30T14:16:51.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Aaron Mehta, 15-year-old F4 driver, secures double podium in Indian Championship at Buddh circuit",
-    "desc": "Indian-origin racing prodigy Aaron Mehta, 15, delivered another standout performance in the 2026 F4 Indian Championship, securing a double podium, including a race victory, at the Buddh International Circuit over the weekend. Racing for Kolkata...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/other/aaron-mehta-15-year-old-f4-driver-secures-double-podium-in-indian-championship-at-buddh-circuit-2026-11-30-1060771",
-    "time": "2026-11-30T13:22:50.000Z"
   }
 ];
