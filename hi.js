@@ -1,6 +1,15 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Jonathan Trott set to replace Phil Simmons as Bangladesh head coach after South Africa tour",
+    "desc": "Bangladesh are preparing for a change in leadership within their coaching staff, with former England batter Jonathan Trott expected to take charge of the national men’s team from January 1. The Bangladesh Cricket Board (BCB)...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/jonathan-trott-set-to-replace-phil-simmons-as-bangladesh-head-coach-after-south-africa-tour-2026-12-04-1061088",
+    "time": "2026-12-04T14:20:53.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Sanju Samson dropped as India announce ODI, T20I squads for Sri Lanka series; Shreyas loses ODI vice-captaincy",
     "desc": "India have announced ODI and T20I squads for the upcoming series against Sri Lanka. Interestingly, star opener Sanju Samson has been dropped from the shortest format, with Prabhsimran Singh replacing him. BCCI hasn’t explained the...",
     "img": "",
@@ -79,14 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/lamine-yamal-ruled-out-for-2026-with-injury-barcelona-winger-to-miss-crucial-ucl-tie-vs-manchester-city-2026-12-04-1061046",
     "time": "2026-12-04T06:51:43.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Ben Stokes believes sandpaper saga entering 'dangerous territory', warns of its consequences",
-    "desc": "Former England captain Ben Stokes has expressed concern over the growing impact of Australia’s renewed ball-tampering controversy. He warned that the dispute risks harming individuals who were not responsible for the events that triggered the...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/ben-stokes-believes-sandpaper-saga-entering-dangerous-territory-warns-of-its-consequences-2026-12-04-1061042",
-    "time": "2026-12-04T06:09:26.000Z"
   }
 ];
