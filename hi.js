@@ -1,92 +1,92 @@
 const newsData_hi = [
   {
     "cat": "Sports",
-    "title": "Mitchell Marsh stars as Australia register consolation victory against England in Canberra",
-    "desc": "Australia and England took on each other in the fifth and final T20I of their series; the two sides met at the Manuka Oval, Canberra, on December 2nd, and it was Australia who came out...",
+    "title": "Ben Stokes, Trent Boult, Shimron Hetmyer among 282 players available for IPL auction 2027, check top sets",
+    "desc": "The Indian Premier League (IPL) on December 3 announced the list of 282 players set to go under the hammer at the upcoming auction, scheduled to take place in Goa on December 16. The list...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/mitchell-marsh-stars-as-australia-register-consolation-victory-against-england-in-canberra-2026-12-02-1060930",
-    "time": "2026-12-02T13:10:47.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/ben-stokes-trent-boult-shimron-hetmyer-among-282-players-available-for-ipl-auction-2027-check-top-sets-2026-12-03-1061016",
+    "time": "2026-12-03T15:45:11.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Ajinkya Rahane backs star India batter to bat up the order after New Zealand Tests",
-    "desc": "There were several talking points from the recently concluded Test series between India and New Zealand. The two sides met across two Test matches, and the series ended up being a draw due to both...",
+    "title": "Mayank Yadav likely to miss Sri Lanka series as BCCI monitors injury concerns",
+    "desc": "India fast bowler Mayank Yadav is unlikely to feature in the upcoming white-ball assignment against Sri Lanka. During his recent appearance for Delhi in the Syed Mushtaq Ali Trophy, the pacer reportedly developed complications that...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/ajinkya-rahane-backs-star-india-batter-to-bat-up-the-order-after-new-zealand-tests-2026-12-02-1060923",
-    "time": "2026-12-02T11:48:34.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/mayank-yadav-likely-to-miss-sri-lanka-series-as-bcci-monitors-injury-concerns-2026-12-03-1061013",
+    "time": "2026-12-03T15:17:36.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Mitchell Marsh joins elite list, smashes exceptional ton against England in the fifth T20I",
-    "desc": "Australia and England continued the ongoing T20I series between them. The two sides met at the Manuka Oval, Canberra, on December 2nd, and the game began with Australia coming in to bat first after winning...",
+    "title": "Neymar welcomes Vaibhav Sooryavanshi to Puma family, youngster plans to collab with Brazil great",
+    "desc": "Teenage batting sensation Vaibhav Sooryavanshi has secured a multi-year partnership with global sportswear brand PUMA. The 15-year-old Indian cricketer will represent the company across footwear, apparel and accessories while featuring in its advertising campaigns and...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/mitchell-marsh-joins-elite-list-smashes-exceptional-ton-against-england-in-the-fifth-t20i-2026-12-02-1060915",
-    "time": "2026-12-02T10:40:02.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/neymar-welcomes-vaibhav-sooryavanshi-to-puma-family-youngster-plans-to-collab-with-brazil-great-2026-12-03-1061007",
+    "time": "2026-12-03T14:29:07.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Shubman Gill, Jasprit Bumrah suffer losses as ICC reveal Test player rankings after NZ series",
-    "desc": "The ICC (International Cricket Council) took centre stage and revealed the updated player rankings, and the likes of Shubman Gill and Jasprit Bumrah sustained losses. It is worth noting that the Indian team drew their...",
+    "title": "International cricket or franchise leagues? Ryan Rickelton says players must decide their priorities",
+    "desc": "South Africa keeper-batter Ryan Rickelton believes cricketers must make a choice between building successful international careers and pursuing lucrative opportunities in franchise cricket as an increasingly packed schedule takes a toll on players’ mental well-being....",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/shubman-gill-jasprit-bumrah-suffer-losses-as-icc-reveal-test-player-rankings-after-nz-series-2026-12-02-1060911",
-    "time": "2026-12-02T09:43:25.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/international-cricket-or-franchise-leagues-ryan-rickelton-says-players-must-decide-their-priorities-2026-12-03-1061000",
+    "time": "2026-12-03T12:25:15.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Former India cricketer weighs in on India's chances to reach WTC final after NZ Test series draw",
-    "desc": "The Indian team’s chances to reach the WTC (World Test Championship) 2025-27 final took a major hit as they drew the recently concluded Test series against New Zealand. Taking on the Black Caps across two...",
+    "title": "Wanindu Hasaranga returns as Sri Lanka announce ODI, T20I squads for India tour",
+    "desc": "Sri Lanka have brought Wanindu Hasaranga back into their ODI plans for the upcoming tour of India. Sonal Dinusha, who impressed in the recent Test series against India, has been called for the ODI series...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-weighs-in-on-india-s-chances-to-reach-wtc-final-after-nz-test-series-draw-2026-12-02-1060907",
-    "time": "2026-12-02T08:34:16.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/wanindu-hasaranga-returns-as-sri-lanka-announce-odi-t20i-squads-for-india-tour-2026-12-03-1060990",
+    "time": "2026-12-03T11:04:56.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Ravichandran Ashwin reflects on omissions of Ravindra Jadeja and Mohammed Siraj after NZ Test series",
-    "desc": "The Test series between India and New Zealand ended in a draw. Both the test matches yielded no results; it is interesting to note that India took on New Zealand in the second Test in...",
+    "title": "Mauricio Pochettino makes worst Manchester United start in 105 years as club sink deeper into relegation",
+    "desc": "Manchester United’s difficult Premier League campaign has taken another damaging turn, with Mauricio Pochettino becoming the first manager in 105 years to lose his opening three league matches in charge of the club. In the...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/ravichandran-ashwin-reflects-on-omissions-of-ravindra-jadeja-and-mohammed-siraj-after-nz-test-series-2026-12-02-1060900",
-    "time": "2026-12-02T07:40:53.000Z"
+    "url": "https://www.indiatvnews.com/sports/football/mauricio-pochettino-makes-worst-manchester-united-start-in-105-years-as-club-sink-deeper-into-relegation-2026-12-03-1060987",
+    "time": "2026-12-03T10:47:56.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Bangladesh name squad for upcoming T20I series against South Africa",
-    "desc": "In a major development, the BCB (Bangladesh Cricket Board) has revealed the T20I squad for the upcoming series against South Africa. After the ongoing ODI series concludes, Bangladesh and South Africa will meet in three...",
+    "title": "Gagan Narang to be elected new IOA president after rivals withdraw nominations",
+    "desc": "Olympic bronze medallist Gagan Narang is set to take charge as the next President of the Indian Olympic Association (IOA). He emerged as the only candidate for the position ahead of the December 5 elections....",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/bangladesh-name-squad-for-upcoming-t20i-series-against-south-africa-2026-12-02-1060892",
-    "time": "2026-12-02T06:46:21.000Z"
+    "url": "https://www.indiatvnews.com/sports/other/gagan-narang-to-be-elected-new-ioa-president-after-rivals-withdraw-nominations-2026-12-03-1060978",
+    "time": "2026-12-03T09:26:19.000Z"
   },
   {
     "cat": "Sports",
-    "title": "WTC updated points table after India draw second Test against New Zealand in Christchurch",
-    "desc": "The second Test of the ongoing series between India and New Zealand resulted in a draw. After four days of gruelling play, rain played spoilsport on the fifth day, and the game was washed out...",
+    "title": "Bhuvneshwar Kumar's place in India T20I squad not certain for Sri Lanka series: Report",
+    "desc": "Veteran pacer Bhuvneshwar Kumar’s place in India's T20I squad for the upcoming Sri Lanka series is not confirmed. His form is currently under scrutiny following a disappointing return to international cricket during the recent T20I...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/wtc-updated-points-table-after-india-draw-second-test-against-new-zealand-in-christchurch-2026-12-02-1060887",
-    "time": "2026-12-02T05:32:20.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/bhuvneshwar-kumar-s-place-in-india-t20i-squad-not-certain-for-sri-lanka-series-report-2026-12-03-1060974",
+    "time": "2026-12-03T08:20:25.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Akash Deep opens up on his injury, recalls struggling with concussion before being substituted in Christchurch",
-    "desc": "The second Test of the series between India and New Zealand resulted in a draw. It is interesting to note that the Indian team had a target of 418 runs to chase down in the...",
+    "title": "MS Dhoni in Joburg Super Kings dressing room will be amazing; bring him, 100%: Allan Donald",
+    "desc": "SA20 has shown interest in having Indian cricketers in the tournament. So far, Dinesh Karthik has been the only player to represent, having played for Paarl Royals in 2025. Now, with MS Dhoni’s IPL playing...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/akash-deep-opens-up-on-his-injury-recalls-struggling-with-concussion-before-being-substituted-in-christchurch-2026-12-01-1060817",
-    "time": "2026-12-01T06:36:50.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/ms-dhoni-in-joburg-super-kings-dressing-room-will-be-amazing-bring-him-100-allan-donald-2026-12-03-1060968",
+    "time": "2026-12-03T07:19:22.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Can India still qualify for the WTC 2025-27 final despite second Test draw against NZ? Check details",
-    "desc": "The second Test of the series between India and New Zealand resulted in a draw, as India looked to chase down a target of 418 runs. Due to rain playing spoilsport on the final day,...",
+    "title": "Why there's no Pakistan in inaugural Women's Champions Trophy in India?",
+    "desc": "Pakistan will not feature in the inaugural edition of the ICC Women’s Champions Trophy 2027, starting January 14. They failed to qualify for the tournament, which was decided via the women’s T20I rankings. India, Australia,...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/can-india-still-qualify-for-the-wtc-2025-27-final-despite-second-test-draw-against-nz-check-details-2026-12-01-1060812",
-    "time": "2026-12-01T05:49:24.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/why-there-s-no-pakistan-in-inaugural-women-s-champions-trophy-in-india-2026-12-03-1060964",
+    "time": "2026-12-03T06:38:33.000Z"
   }
 ];
