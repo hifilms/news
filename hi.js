@@ -1,6 +1,51 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "India vs South Africa women's Test to feature DRS for first time in country's history",
+    "desc": "The upcoming women’s Test between India and South Africa will break new ground in South African cricket, as the Decision Review System (DRS) is set to make its debut in a women’s Test on December...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/india-vs-south-africa-women-s-test-to-feature-drs-for-first-time-in-country-s-history-2026-12-05-1061120",
+    "time": "2026-12-05T04:47:34.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Suryakumar Yadav becomes third Indian after Virat Kohli, Rohit Sharma to achieve historic feat",
+    "desc": "Former India captain Suryakumar Yadav added another significant achievement to his stunning career. During Mumbai’s Syed Mushtaq Ali Trophy fixture against Rajasthan in Nagpur, the flamboyant batter became only the third Indian cricketer after Virat...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/suryakumar-yadav-becomes-third-indian-after-virat-kohli-rohit-sharma-to-achieve-historic-feat-2026-12-05-1061114",
+    "time": "2026-12-05T03:13:41.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Lhuan-dre Pretorius becomes youngest to score century in all three formats, Stubbs breaks Miller's record",
+    "desc": "South Africa youngsters Lhuan-dre Pretorius and Tristan Stubbs rewrote the record books during the second ODI against Bangladesh at St George's Park in Gqeberha. The hosts were put in trouble early on in the match...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/lhuan-dre-pretorius-becomes-youngest-to-score-century-in-all-three-formats-stubbs-breaks-miller-s-record-2026-12-05-1061111",
+    "time": "2026-12-05T02:32:29.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Pakistan fail to stage Quaid-e-Azam Trophy final due to hazardous smog in Lahore, new venue announced",
+    "desc": "The Quaid-e-Azam Trophy Silver League final between Abbottabad and Peshawar Whites was abandoned at Lahore’s Gaddafi Stadium after hazardous smog conditions severely disrupted play over the opening two days. The Pakistan Cricket Board (PCB) is...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/pakistan-fail-to-stage-quaid-e-azam-trophy-final-due-to-hazardous-smog-in-lahore-new-venue-announced-2026-12-05-1061106",
+    "time": "2026-12-05T01:24:54.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "ICC suspends Bangladesh spinner over illegal bowling action, marks third suspension for 29-year-old",
+    "desc": "The International Cricket Council (ICC) on Friday suspended Aliss Al Islam from international cricket after the off-spinner was found guilty of illegal bowling action. He has been barred effective immediately and the suspension will continue...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/icc-suspends-bangladesh-spinner-over-illegal-bowling-action-marks-third-suspension-for-29-year-old-2026-12-05-1061103",
+    "time": "2026-12-05T00:54:39.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Jonathan Trott set to replace Phil Simmons as Bangladesh head coach after South Africa tour",
     "desc": "Bangladesh are preparing for a change in leadership within their coaching staff, with former England batter Jonathan Trott expected to take charge of the national men’s team from January 1. The Bangladesh Cricket Board (BCB)...",
     "img": "",
@@ -43,50 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/jitesh-sharma-powers-baroda-into-smat-final-with-stunning-17-ball-fifty-against-vidarbha-2026-12-04-1061069",
     "time": "2026-12-04T11:03:11.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Andhra reach maiden SMAT final, beat Punjab after Rasheed, Hebbar's blitz; to face Baroda in summit clash",
-    "desc": "Andhra reach maiden Syed Mushtaq Ali Trophy (SMAT) final after beating Punjab by five wickets at Vidarbha Cricket Association Ground in Nagpur. Chasing 204 runs, opener Sheikh Rasheed and Ashwin Hebbar stole the show with...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/andhra-reach-maiden-smat-final-beat-punjab-after-rasheed-hebbar-s-blitz-to-face-baroda-in-summit-clash-2026-12-04-1061061",
-    "time": "2026-12-04T10:03:17.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Lhuan-dre Pretorius earns South Africa Test call-up for England series, Matthew Breetzke dropped",
-    "desc": "South Africa have turned to young wicketkeeper-batter Lhuan-dre Pretorius to strengthen their batting options for the upcoming Test series against England. He replaced Matthew Breetzke in the team, who lost his place following an underwhelming...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/lhuan-dre-pretorius-earns-south-africa-test-call-up-for-england-series-matthew-breetzke-dropped-2026-12-04-1061059",
-    "time": "2026-12-04T09:32:56.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Ben Stokes defends Marco Jansen's decision to turn down IPL deal, insists Test cricket will remain No. 1",
-    "desc": "Former England captain Ben Stokes has supported cricketers who decline lucrative franchise contracts to protect their international careers. He argued that the increasing demands of modern cricket make such decisions necessary. The all-rounder made the comments...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/ben-stokes-defends-marco-jansen-s-decision-to-turn-down-ipl-deal-insists-test-cricket-will-remain-no-1-2026-12-04-1061055",
-    "time": "2026-12-04T08:27:22.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Don't think Virat Kohli should have retired from Tests: Travis Head ahead of Border-Gavaskar Trophy",
-    "desc": "Australian opener Travis Head expects India to pose a formidable challenge in the upcoming Border-Gavaskar Trophy, starting January 21 in Nagpur. The flamboyant batter believes that the Shubman Gill-led side will start the five-match Test...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/don-t-think-virat-kohli-should-have-retired-from-tests-travis-head-ahead-of-border-gavaskar-trophy-2026-12-04-1061051",
-    "time": "2026-12-04T07:45:46.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Lamine Yamal ruled out for 2026 with injury, Barcelona winger to miss crucial UCL tie vs Manchester City",
-    "desc": "Barcelona have suffered a major setback ahead of a demanding run of fixtures as their star winger Lamine Yamal has been ruled out for the rest of the 2026 season after sustaining a hamstring injury...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/lamine-yamal-ruled-out-for-2026-with-injury-barcelona-winger-to-miss-crucial-ucl-tie-vs-manchester-city-2026-12-04-1061046",
-    "time": "2026-12-04T06:51:43.000Z"
   }
 ];
