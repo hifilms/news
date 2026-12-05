@@ -1,6 +1,33 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Wasim Jaffer gives his take on India’s recent Test series against New Zealand",
+    "desc": "The Indian team recently brought the Test series against New Zealand to a conclusion. Both tests of the series produced no result, as India and New Zealand shook hands in the first test, and the...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/wasim-jaffer-gives-his-take-on-india-s-recent-test-series-against-new-zealand-2026-12-05-1061183",
+    "time": "2026-12-05T18:27:27.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Former India cricketer weighs in on Sanju Samson's exclusion from the squad ahead of SL series",
+    "desc": "The Indian team is all set to take on Sri Lanka; the two sides are slated to take on each other across three ODIs and three T20I matches. The series is set to begin with...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-weighs-in-on-sanju-samson-s-exclusion-from-the-squad-ahead-of-sl-series-2026-12-05-1061178",
+    "time": "2026-12-05T17:32:10.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Vinod Kambli hospitalised in Thane as health concerns continue to rise",
+    "desc": "In a major development, former India cricketer Vinod Kambli has been rushed to the Jupiter Hospital in Thane after his health deteriorated on December 3rd. His wife, Andrew Hewitt, came forward and revealed that he...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/vinod-kambli-hospitalised-in-thane-as-health-concerns-continue-to-rise-2026-12-05-1061169",
+    "time": "2026-12-05T15:22:42.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Manchester United fans stop team bus midway; protests erupt outside Carrington ahead of Coventry clash",
     "desc": "Manchester United continue to hit new lows as the Premier League season continues. With the 20-time league champions set to take on Coventry City in the league on December 5th, the fans have started to...",
     "img": "",
@@ -61,32 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/graeme-smith-backs-sa20-s-long-term-future-reveals-plans-for-women-s-franchise-competition-2026-12-05-1061136",
     "time": "2026-12-05T08:18:05.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Jack Clayton set for Australia Test debut against New Zealand, Cameron Green returns to bowling",
-    "desc": "Australia are preparing to hand Queensland batter Jack Clayton his first Test cap when they take on New Zealand in the opening Trans-Tasman clash in Perth on December 9. Head coach Andrew McDonald confirmed on...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/jack-clayton-set-for-australia-test-debut-against-new-zealand-cameron-green-returns-to-bowling-2026-12-05-1061129",
-    "time": "2026-12-05T07:18:17.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Atharva Taide breaks Ishan Kishan's record with historic Syed Mushtaq Ali Trophy campaign",
-    "desc": "Vidarbha skipper Atharva Taide has delivered a record-breaking campaign in the Syed Mushtaq Ali Trophy 2026. With a 65-run knock against Baroda in their final league game, the 26-year-old became the highest-scoring captain in a...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/atharva-taide-breaks-ishan-kishan-s-record-with-historic-syed-mushtaq-ali-trophy-campaign-2026-12-05-1061125",
-    "time": "2026-12-05T06:05:06.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "India vs South Africa women's Test to feature DRS for first time in country's history",
-    "desc": "The upcoming women’s Test between India and South Africa will break new ground in South African cricket, as the Decision Review System (DRS) is set to make its debut in a women’s Test on December...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/india-vs-south-africa-women-s-test-to-feature-drs-for-first-time-in-country-s-history-2026-12-05-1061120",
-    "time": "2026-12-05T04:47:34.000Z"
   }
 ];
