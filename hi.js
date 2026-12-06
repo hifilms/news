@@ -1,6 +1,15 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Wasim Jaffer gives his take on the IPL 2027 mini-auction, backs veteran all-rounder to go big",
+    "desc": "The IPL (Indian Premier League) 2027 fever is reaching an all-time high; ahead of the 20th edition of the tournament, the IPL 2027 mini-auction will catch all the limelight. The marquee event is all set...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/wasim-jaffer-gives-his-take-on-the-ipl-2027-mini-auction-backs-veteran-all-rounder-to-go-big-2026-12-06-1061245",
+    "time": "2026-12-06T15:22:36.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Rasikh Dar propels Baroda to their third SMAT title with a dominant seven-wicket victory against Andhra",
     "desc": "The SMAT (Syed Mushtaq Ali Trophy) final saw Baroda take on Andhra. The two sides met at the Vidarbha Cricket Association Stadium, Jamtha, Nagpur on December 6th, and it was Baroda who came out on...",
     "img": "",
@@ -79,14 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-weighs-in-on-sanju-samson-s-exclusion-from-the-squad-ahead-of-sl-series-2026-12-05-1061178",
     "time": "2026-12-05T17:32:10.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Vinod Kambli hospitalised in Thane as health concerns continue to rise",
-    "desc": "In a major development, former India cricketer Vinod Kambli has been rushed to the Jupiter Hospital in Thane after his health deteriorated on December 3rd. His wife, Andrew Hewitt, came forward and revealed that he...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/vinod-kambli-hospitalised-in-thane-as-health-concerns-continue-to-rise-2026-12-05-1061169",
-    "time": "2026-12-05T15:22:42.000Z"
   }
 ];
