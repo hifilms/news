@@ -1,5 +1,347 @@
 const newsData_en = [
   {
+    "cat": "Entertainment",
+    "title": "Sharib Hashmi's wife Nasreen recalls 8-year cancer battle",
+    "desc": "Sharib Hashmi's wife Nasreen, diagnosed with oral cancer in 2018 as 'The Family Man' began shooting, has faced six relapses in eight years. Speaking to Barkha Dutt for Mojo Story, she said, \"Happiness isn't optional, it's needed in life,\" adding she never shed a tear. Sharib called the coincidence God's way of keeping him humble.",
+    "img": "https://static.toiimg.com/photo/msid-136516244,imgsize-266935.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/the-family-man-actor-sharib-hashmis-wife-nasreen-recalls-8-year-cancer-battle-never-cried-once/articleshow/136516214.cms",
+    "time": "2026-12-07T05:43:26.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Which celebrities are attending the 2026 Abu Dhabi Grand Prix?",
+    "desc": "The 2026 Abu Dhabi Grand Prix took place on December 6, attracting a large audience and numerous celebrities. Kim Kardashian attended with her children to support Lewis Hamilton, while other stars like Matt Damon and Neymar were also present. Max Verstappen won the race for the fifth time, after beating Oscar Piastri in a thrilling finish.",
+    "img": "https://static.toiimg.com/photo/msid-136515714,imgsize-339043.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/2026-abu-dhabi-grand-prix-from-matt-damon-to-ranveer-singh-here-are-all-the-celebrities-who-attended-the-racing-event/articleshow/136515608.cms",
+    "time": "2026-12-07T05:18:33.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Rs 58 crore lost to cyber breaches! Razorpay's IPO papers reveal red flags",
+    "desc": "Razorpay reported losses of nearly Rs 58 crore from two significant cyber breaches that occurred previously. The Reserve Bank of India raised compliance concerns regarding KYC checks and merchant onboarding practices. A security breach at Razorpay's Malaysian subsidiary resulted in unauthorized fund diversion totaling Rs 509.22 million. Additionally, a cyberattack in May 2022 led to manipulated transaction statuses, incurring further losses.",
+    "img": "https://static.toiimg.com/photo/msid-136515502,imgsize-73848.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/rs-58-crore-lost-to-cyber-breaches-razorpays-ipo-papers-reveal-red-flags/articleshow/136515279.cms",
+    "time": "2026-12-07T05:15:54.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Mrunal recalls changing in a car, doing make-up before auditions",
+    "desc": "Nearly 15 years into her career, Mrunal Thakur recalls her tough outsider days in Bollywood, when she waited in cars, changed and did her own make-up before auditions. Advising newcomers, she says, \"The only connection you need is with the camera,\" urging them to create opportunities, stay disciplined and be laser-focused.",
+    "img": "https://static.toiimg.com/photo/msid-136515631,imgsize-381967.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mrunal-thakur-recalls-changing-in-a-car-and-doing-her-own-make-up-before-auditions-times-have-changed/articleshow/136515613.cms",
+    "time": "2026-12-07T05:13:22.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Letitia Wright says she wants to ‘desperately’ reveal her scene partner on 'Doomsday,' but she cannot",
+    "desc": "Doomsday' but cannot disclose her scene partner. She emphasized the strict secrecy surrounding the film, which enhances its appeal. Speculations from fans include the possibility of Halle Berry making an appearance as Storm. The movie features around 40 confirmed characters, including major superheroes from the MCU. Robert Downey Jr. will return as Dr. Doom, adding intrigue to the storyline.",
+    "img": "https://static.toiimg.com/photo/msid-136515565,imgsize-24094.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/letitia-wright-says-that-she-cannot-spoil-who-her-scene-partner-is-in-avengers-doomsday-my-childhood-dreams-have-come-alive-as-fans-speculate-who-it-may-be/articleshow/136515532.cms",
+    "time": "2026-12-07T05:09:46.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Amitabh Bachchan called Rajesh Pillai after watching 'Traffic'",
+    "desc": "After the premiere of 'Traffic', Rajesh Pillai's talent was acknowledged by Amitabh Bachchan, prompting an invite to Mumbai. Although he had a deep-seated fear of flying, Pillai realized the career-shaping potential of this moment. Asif Ali recounted Pillai's emotional battle with this travel choice. Ultimately, he opted for a road trip from Kerala to Mumbai, which saw 'Traffic' evolve into a notable Malayalam thriller that inspired various adaptations.",
+    "img": "https://static.toiimg.com/photo/msid-136515549,imgsize-330520.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/did-you-know-amitabh-bachchan-called-rajesh-pillai-after-watching-traffic-asif-ali-recalls-how-the-director-broke-down-over-his-fear-of-flying/articleshow/136515520.cms",
+    "time": "2026-12-07T05:09:17.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Patient who got trapped in a lift at Chirayinkeezhu Taluk Hospital in Keralam dies a day later",
+    "desc": "Hospital authorities and District Medical Officer say the malfunctioning lift got stuck for around 10 minutes, and ruled out the incident as the cause of death of the patient. The deceased’s relatives say that the lift got stuck for about 20 to 30 minutes",
+    "img": "https://via.placeholder.com/600x400?text=News",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/cities/Thiruvananthapuram/patient-who-got-trapped-in-a-lift-at-chirayinkeezhu-taluk-hospital-in-keralam-dies-a-day-later/article71784447.ece",
+    "time": "2026-12-07T04:57:20.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "KATSEYE member Lara Raj apologises after calling Bharatnatyam a type of 'Bollywood dance'",
+    "desc": "After describing Bharatanatyam as merely a Bollywood dance, Lara Raj of KATSEYE faced a wave of criticism. The misunderstood remarks during a Vogue interview sparked outrage among cultural enthusiasts, leading her to apologize for the mislabeling. Acknowledging her error, she committed to being more discerning in her future conversations about cultural heritage, aiming to honor the significance of traditional art forms and avoid similar misunderstandings.",
+    "img": "https://static.toiimg.com/photo/msid-136515085,imgsize-40522.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/katseyes-lara-raj-issues-apology-after-facing-backlash-for-calling-traditional-form-bharatnatyam-a-bollywood-dance-says-i-am-learning-how-to-be-better-and-more-thoughtful-in-interviews/articleshow/136514954.cms",
+    "time": "2026-12-07T04:42:37.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Global stocks turn cautious as AI fears grow; Fed rate decision and Nvidia filing in focus",
+    "desc": "Asian markets are experiencing a downward trend amid rising concerns about the stability of the AI sector and its potential impact on investors. Nvidia is under scrutiny as it prepares for its 10-Q filing and a critical testimony before Congress. Meanwhile, central banks, including the Federal Reserve, are expected to discuss interest rate hikes this week, contributing to the US dollar's strength and Bitcoin's rebound from previous losses.",
+    "img": "https://static.toiimg.com/photo/msid-136514646,imgsize-147950.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/international-business/global-stocks-turn-cautious-as-ai-fears-grow-fed-rate-decision-and-nvidia-filing-in-focus/articleshow/136514607.cms",
+    "time": "2026-12-07T04:26:16.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Union Bank, IDFC First eye cheaper dollar funding as RBI hedging facility nears expiry",
+    "desc": "Union Bank of India and IDFC First Bank are preparing to capitalize on lower borrowing costs in the US dollar bond market. Both banks plan to issue different types of debt as the Reserve Bank of India's discounted hedging facility ends on December 31. Union Bank aims for a bond sale size of $500 million while IDFC First Bank considers raising between $250 million and $400 million.",
+    "img": "https://static.toiimg.com/photo/msid-136514575,imgsize-113966.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/union-bank-idfc-first-eye-cheaper-dollar-funding-as-rbi-hedging-facility-nears-expiry/articleshow/136514202.cms",
+    "time": "2026-12-07T04:17:30.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Robert Downey Jr agrees with fan’s praise for wife Susan Downey; exchange goes viral",
+    "desc": "Doomsday' premiere held in Rome. A fan's compliment to Susan about her elegant appearance drew an enthusiastic endorsement from Robert, reflecting their strong bond. The couple met while filming 'Gothika', got engaged in 2003, and tied the knot on August 27, 2005, building a solid foundation over the years.",
+    "img": "https://static.toiimg.com/photo/msid-136514502,imgsize-270325.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/avengers-doomsday-premiere-event-in-rome-robert-downey-jr-had-the-sweetest-reaction-when-a-fan-complimented-his-wife/articleshow/136514411.cms",
+    "time": "2026-12-07T04:15:30.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "'Sacrificing a bit too much': Ex-RCB captain 'surprised' by Marco Jansen's IPL exit",
+    "desc": "Marco Jansen surprised many by withdrawing from the IPL to focus on his international career. Faf du Plessis respected this decision, highlighting the challenges players face with a busy cricket calendar. The IPL's long format can lead to significant time away from family, influencing player choices. Du Plessis mentioned that not all players receive high payments in the IPL, leading to attractive alternatives.",
+    "img": "https://static.toiimg.com/photo/msid-136514370,imgsize-92944.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/sacrificing-a-bit-too-much-ex-rcb-captain-surprised-by-marco-jansens-ipl-exit/articleshow/136514293.cms",
+    "time": "2026-12-07T04:07:28.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Sabarimala pilgrimage season in Keralam sees judicial interventions of unprecedented scale",
+    "desc": "Division Bench of the Kerala High Court has intervened in a host of issues during the season; the run-up period to the season witnessed the Bench consisting of Justice Raja Vijayaraghavan and Justice K.V. Jayakumar issuing as many as 21 orders on pilgrim facilitation schemes",
+    "img": "https://th-i.thgim.com/public/incoming/r938by/article71784326.ece/alternates/LANDSCAPE_1200/80693_28_11_2026_19_46_8_1_SABARIMALA.JPG",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrimage-season-in-keralam-sees-judicial-interventions-of-unprecedented-scale/article71783769.ece",
+    "time": "2026-12-07T03:28:51.000Z"
+  },
+  {
+    "cat": "World",
+    "title": "F-16 crashed in West Asia after ‘incorrect targeting’ by another U.S. aircraft, military says",
+    "desc": "Chief Pentagon spokesman Sean Parnell said on social media that the Pentagon was no longer going to use the term “friendly fire.”; “Going forward, the Department will use ‘Incorrect Targeting’ to describe the engagement of U.S. or allied forces by friendly units,” he said",
+    "img": "https://th-i.thgim.com/public/incoming/8v8iqz/article71785001.ece/alternates/LANDSCAPE_1200/Pentagon_69980.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece",
+    "time": "2026-12-07T03:24:52.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "In 1977, Clint Eastwood and his son saw the Count Basie Orchestra; now Kyle Eastwood is thriving as a musician",
+    "desc": "Kyle Eastwood, son of Clint Eastwood, chose music over acting influenced by jazz at a young age. He attended a transformative concert of Count Basie Orchestra in 1977 that sparked his musical journey. While he has worked on music scores for several of his father's films, he fully dedicates himself to music. Eastwood's family comprises eight children, with many involved in the film industry.",
+    "img": "https://static.toiimg.com/photo/msid-136513523,imgsize-48268.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-1977-clint-eastwood-took-his-nine-year-old-son-to-see-the-count-basie-orchestra-kyle-chose-music-over-directing-contributed-to-seven-of-his-fathers-films-and-has-now-performed-their-scores-in-madrid/articleshow/136513463.cms",
+    "time": "2026-12-07T03:14:08.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'Survivor': Nivin Pauly backs Liju Krishna after acquittal in rape case",
+    "desc": "Nivin Pauly has openly backed director Liju Krishna after the court's recent ruling that acquitted him of rape charges, citing a lack of evidence. The court acknowledged Liju as a survivor in this case. Music composer Kailas Menon has also expressed solidarity, demanding an apology from Geetu Mohandas. Liju, who has consistently refuted the allegations as a personal vendetta, was arrested following a complaint filed in 2022.",
+    "img": "https://static.toiimg.com/photo/msid-136513352,imgsize-342904.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/survivor-nivin-pauly-backs-liju-krishna-after-acquittal-in-rape-case-kailas-menon-calls-for-geetu-mohandas-apology/articleshow/136513306.cms",
+    "time": "2026-12-07T03:02:25.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Meghalaya is paying farmers to keep trees standing, as the world watches",
+    "desc": "The more trees farmers chop down, the lower the quality of their soil and the less food it produces, forcing them to fell yet more trees. But these trying circumstances have made Meghalaya an ideal laboratory for testing how to stop deforestation, both in the Northeast and across the world",
+    "img": "https://th-i.thgim.com/public/sci-tech/science/odbkow/article71783163.ece/alternates/LANDSCAPE_1200/Meghalaya_Abode_of_the_Clouds_India_Nature_in_Laitmawsiang_Landscape.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/sci-tech/energy-and-environment/meghalaya-is-paying-farmers-to-keep-trees-standing-as-the-world-watches/article71783218.ece",
+    "time": "2026-12-07T02:59:32.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Film earns Rs 8.55 crore on day 32",
+    "desc": "Ranbir Kapoor's 'Ramayana' earned Rs 8.55 crore on Sunday, taking its total to Rs 1,072.45 crore. A month after its Diwali release, the mythological drama out-earned Salman Khan's 'Maatrubhumi' (Rs 7.75 crore), while Shraddha Kapoor's 'Eetha' collected Rs 13 crore. The two-part film's sequel is slated for Diwali 2028.",
+    "img": "https://static.toiimg.com/photo/msid-136513051,imgsize-186241.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-box-office-collection-day-32-ranbir-kapoor-and-yash-starrer-refuses-to-slow-down-crosses-rs-1072-crore-amid-fresh-releases/articleshow/136513035.cms",
+    "time": "2026-12-07T02:48:05.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Brent, WTI crude rise as traders weigh supply recovery against Middle East risks",
+    "desc": "Oil prices saw a slight upward trend despite ongoing concerns regarding the US economy and the gradual improvement in oil supplies. Brent crude prices climbed to $91.96, while WTI crude reached $83.42 amid rising job losses in the US. The International Energy Agency forecasts a global surplus in oil markets later this year, though recovering Middle Eastern exports could outpace demand.",
+    "img": "https://static.toiimg.com/photo/msid-136512643,imgsize-81052.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/international-business/brent-wti-crude-rise-slightly-as-traders-weigh-supply-recovery-against-middle-east-risks/articleshow/136512583.cms",
+    "time": "2026-12-07T02:22:50.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'Megasandesam' actor Rajashri Nair reacts to death hoax",
+    "desc": "Rajashri Nair took to social media with a reassuring video, putting to rest false reports about her supposed death, which arose after a mix-up with fellow actress Rajashree's passing. She expressed her appreciation for the support from friends and colleagues, confirming she is alive, well, and enjoying life in Hyderabad. Nair's latest project, the Telugu family drama Sarikothaga, premiered in August 2026, showcasing her continued dedication to acting.",
+    "img": "https://static.toiimg.com/photo/msid-136512649,imgsize-209605.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/i-am-absolutely-fine-megasandesam-actor-rajashri-nair-reacts-to-death-hoax-mistaken-identity-causes-confusion-online/articleshow/136512631.cms",
+    "time": "2026-12-07T02:21:31.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'Mayan",
+    "desc": "Jayasurya's latest film, 'Mayan - Beyond The Shadows', is making waves at the box office, having surpassed an impressive Rs 35 crores in global earnings. On its fourth day, the thriller achieved a boost in domestic collections, raking in Rs 5 crores. Meanwhile, Kalidas Jayaram's 'Many Many Happy Returns' is facing challenges, with a total of only Rs 49 lakhs.",
+    "img": "https://static.toiimg.com/photo/msid-136512123,imgsize-292425.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/mayan-beyond-the-shadows-vs-many-many-happy-returns-box-office-collection-day-4-jayasuryas-film-crosses-rs-35-cr-worldwide-kalidas-jayarams-movie-collects-rs-55-lakh/articleshow/136512106.cms",
+    "time": "2026-12-07T01:43:25.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Krunal Pandya joins Rohit, Dhoni in elite list after Baroda's historic triumph",
+    "desc": "Krunal Pandya played a crucial role in Baroda's victory in the Syed Mushtaq Ali Trophy final. The team secured a seven-wicket win against Andhra, marking their third title in the tournament. Pandya's contribution, along with Rasikh Salam Dar, helped steer the innings after early wickets. With this win, Pandya now has seven T20 final victories, tying with Shivam Dube.",
+    "img": "https://static.toiimg.com/photo/msid-136511987,imgsize-115200.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/krunal-pandya-joins-rohit-sharma-ms-dhoni-in-elite-list-after-barodas-historic-triumph/articleshow/136511973.cms",
+    "time": "2026-12-07T01:27:27.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "GTA 6 frenzy gets India Inc into the game",
+    "desc": "The recent release of Grand Theft Auto 6 has created significant excitement among consumers and brands in India. Companies like Nestlé and Swiggy actively joined the conversation through social media and campaigns. The gaming phenomenon attracted attention from high-profile figures, including politicians. Many businesses declared short holidays for employees, showcasing the event's impact. This marks a cultural moment where gaming influences broader consumer behavior and marketing strategies.",
+    "img": "https://static.toiimg.com/photo/msid-136511954,imgsize-201352.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/gta-6-frenzy-gets-india-inc-into-the-game/articleshow/136511946.cms",
+    "time": "2026-12-07T01:24:09.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "‘Our strategy is to maximise Sanofi’s India growth story’",
+    "desc": "Sanofi India aims to maximize growth through local manufacturing and expanding access to innovative products. The company plans to introduce new therapies, including a high-dose version of Soliqua next year. Its diabetes portfolio is experiencing steady growth, particularly in the public sector. Additionally, insulin remains the leading treatment for diabetes in India amidst competition. Sanofi India is committed to its comprehensive market strategy rather than only high-value medicines.",
+    "img": "https://static.toiimg.com/photo/msid-136511939,imgsize-44304.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/our-strategy-is-to-maximise-sanofis-india-growth-story/articleshow/136511910.cms",
+    "time": "2026-12-07T01:15:32.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Film earns Rs 13 crore on Day 3",
+    "desc": "Shraddha Kapoor's 'Eetha' earned Rs 13 crore on Day 3, up 33.3 per cent from Day 2, taking its India net total to Rs 28.90 crore and worldwide gross to Rs 39.90 crore. Leading Salman Khan's 'Maatrubhumi' after the first weekend, the Laxman Utekar film was reportedly made on a Rs 65 crore budget.",
+    "img": "https://static.toiimg.com/photo/msid-136511937,imgsize-228222.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-3-shraddha-kapoor-starrer-inches-closer-to-rs-30-crore-after-the-opening-weekend/articleshow/136511931.cms",
+    "time": "2026-12-07T01:14:24.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'Avengers: Doomsday' to break 'Endgame' and 'Spider-Man: Brand New Day' pre-booking records",
+    "desc": "Doomsday is set to release in theatres worldwide in ten days. Advance ticket bookings have reached a gross of Rs 122.41 crore, indicating high demand. The film's English version leads in bookings with significant uptake in Hindi and Tamil as well. Major cities like NCR, Mumbai, and Bengaluru have shown the highest ticket sales. New shows are being added to accommodate the rising demand for this eagerly anticipated release.",
+    "img": "https://static.toiimg.com/photo/msid-136511892,imgsize-311841.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-advance-booking-mcu-film-closes-in-on-breaking-avengers-endgame-and-spider-man-brand-new-day-pre-booking-records/articleshow/136511786.cms",
+    "time": "2026-12-07T01:06:40.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Lewis Hamilton makes room for Kim Kardashian and her kids before the Abu Dhabi Grand Prix",
+    "desc": "Lewis Hamilton made precious memories at the Abu Dhabi Grand Prix with Kim Kardashian and her children. They spent time together in the Ferrari pit garage ahead of the race, with Hamilton engaging with the children by lifting them into his race car. Kardashian has consistently cheered for Hamilton this season, showcasing their growing bond as they navigate the excitement of the Grand Prix events together.",
+    "img": "https://static.toiimg.com/photo/msid-136511861,imgsize-97361.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/lewis-hamilton-brings-kim-kardashian-and-her-kids-into-the-ferrari-garage-before-the-abu-dhabi-grand-prix-inside-the-family-day-at-yas-marina-circuit/articleshow/136511832.cms",
+    "time": "2026-12-07T01:05:02.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Companies urged to protect customer data from quantum computers",
+    "desc": "India's cybersecurity agency CERT-In has urged businesses to enhance their systems protecting sensitive data and records. The agency highlighted the risks of attackers using a tactic known as 'harvest now, decrypt later' to exploit encrypted information. Firms are advised to prioritize upgrades for customer portals and infrastructure linked to digital certificates. Similar calls for accelerated upgrades have been made by the US National Security Agency.",
+    "img": "https://static.toiimg.com/photo/msid-136511831,imgsize-110306.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/companies-urged-to-protect-customer-data-from-quantum-computers/articleshow/136511805.cms",
+    "time": "2026-12-07T01:01:07.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'Train' vs 'O.M Operation Mole' BO",
+    "desc": "On its third day, Vijay Sethupathi and Mysskin's film 'Train' has garnered a net of Rs 2.13 crore, showing a slight downturn. With total earnings hitting Rs 6.28 crore for the opening weekend, it now hopes for stronger weekday revenue. Meanwhile, 'O.M Operation Mole', featuring Mammootty and Dhanush, has surpassed Rs 135 crore globally, significantly outstripping 'Train' and indicating a distinct disparity in audience response for both films.",
+    "img": "https://static.toiimg.com/photo/msid-136511823,imgsize-293541.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/train-vs-o-m-operation-mole-box-office-collection-vijay-sethupathis-film-earns-rs-6-28-cr-in-3-days-mammootty-dhanush-starrer-crosses-rs-135-cr-worldwide/articleshow/136511817.cms",
+    "time": "2026-12-07T00:59:50.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "18 years after Yusuf Pathan, Rasikh Salam Dar scripts rare T20 final feat",
+    "desc": "Rasikh Salam Dar played a crucial role in Baroda's victory in the Syed Mushtaq Ali Trophy final. He scored an unbeaten 67 runs while also taking two important wickets during the match. Baroda bowled out Andhra for 150 runs, requiring a steady chase for the title. Dar's partnership with Krunal Pandya added to the team's success as they reached their target effectively.",
+    "img": "https://static.toiimg.com/photo/msid-136511797,imgsize-146730.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/18-years-after-yusuf-pathan-rasikh-salam-dar-scripts-rare-t20-final-feat-in-smat/articleshow/136511780.cms",
+    "time": "2026-12-07T00:56:24.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Machine SIMs drive 67% of mobile connection growth",
+    "desc": "India added 40.3 lakh machine-to-machine mobile connections in October 2026 while consumer connections increased by 19.6 lakh. Machine SIMs represented 67.3% of the net mobile connections added during this month. The M2M base grew significantly, accounting for 5 crore out of the 7.5 crore total connections added over the year. Bharti Airtel led the market with 91 million M2M connections, capturing a substantial market share.",
+    "img": "https://static.toiimg.com/photo/msid-136511654,imgsize-102226.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/machine-sims-drive-67-of-mobile-connection-growth/articleshow/136511623.cms",
+    "time": "2026-12-07T00:52:10.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Salman's Maatrubhumi earns Rs 21.50 crore net",
+    "desc": "May War Rest in Peace' earned Rs 7.75 crore net in India on Day 3, taking its total to Rs 21.50 crore and worldwide gross to Rs 34.80 crore. Shraddha Kapoor's 'Eetha' leads with Rs 28.90 crore net and Rs 39.90 crore worldwide, though 'Maatrubhumi' earned more overseas on Day 3.",
+    "img": "https://static.toiimg.com/photo/msid-136511673,imgsize-303880.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-may-war-rest-in-peace-box-office-collection-day-3-salman-khans-war-drama-crosses-rs-20-crore-in-india/articleshow/136511666.cms",
+    "time": "2026-12-07T00:39:07.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'AOT' BO day 17: Dulquer Salmaan film recovered its budget?",
+    "desc": "Dulquer Salmaan's 'Aakasamlo Oka Tara' continues to impress at the box office as it enters its third weekend. The film has achieved an impressive Rs 55.25 crore in domestic gross earnings, while worldwide collections have soared to Rs 75 crore, comfortably exceeding its Rs 60 crore production budget. With Rs 33.",
+    "img": "https://static.toiimg.com/photo/msid-136511656,imgsize-292533.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/aakasamlo-oka-tara-box-office-collection-day-17-has-dulquer-salmaan-satvika-veeravalli-and-shruthi-haasans-film-recovered-its-budget/articleshow/136511648.cms",
+    "time": "2026-12-07T00:34:58.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "'BCCI has to sit down with Gautam Gambhir': Zaheer Abbas",
+    "desc": "Zaheer Abbas also spoke about the respect Sunil Gavaskar enjoys in Pakistan. He recalled sharing a dressing room with the Indian batting great during a World XI tour in 1971, when India and Pakistan were at war. He said cricket brought players from the two countries together despite the political tensions.",
+    "img": "https://static.toiimg.com/photo/msid-136505294,imgsize-33905.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-has-to-sit-down-with-gautam-gambhir-pakistan-legend-zaheer-abbas-says-gavaskar-is-still-respected-in-pakistan/articleshow/136505019.cms",
+    "time": "2026-12-07T00:30:00.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "How far will RBI go? Banks divided on future rate action",
+    "desc": "RBI's recent repo rate increase has sparked divergent forecasts regarding future monetary policy adjustments. Economists predict terminal rates may range from 6% to 6.5% in upcoming months. While some banks foresee additional rate hikes, others advocate for a pause in further increases. Inflation projections and economic conditions will significantly influence any forthcoming rate decisions. Ongoing discussions highlight the uncertainty surrounding India's economic growth and inflation management strategies.",
+    "img": "https://static.toiimg.com/photo/msid-136511601,imgsize-74216.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/how-far-will-rbi-go-banks-divided-on-future-rate-action/articleshow/136511586.cms",
+    "time": "2026-12-07T00:18:11.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Wall Street goes 23/5: What US stock market's new trading hours mean for investors",
+    "desc": "From Monday onwards, Wall Street will offer trading for US stocks for 23 hours every day. This new schedule aims to provide global investors more opportunities for trading American equities. However, there are concerns regarding the impact on liquidity and risks associated with longer trading hours. Institutional investors are currently assessing the commercial viability of participating in this extended trading schedule.",
+    "img": "https://static.toiimg.com/photo/msid-136511575,imgsize-101508.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-goes-23/5-what-us-stock-markets-new-trading-hours-mean-for-investors/articleshow/136511560.cms",
+    "time": "2026-12-07T00:13:14.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'Vrushakarma' vs 'Alias Rukmini' BO day 3",
+    "desc": "Naga Chaitanya's 'Vrushakarma' continued to perform well, achieving a total domestic collection of Rs 27.35 cr net. The fantasy adventure film recorded 6,72,379 ticket sales on its third day, showing increased interest. In contrast, 'Alias Rukmini' reached Rs 7.95 cr net in its opening weekend, trailing significantly behind. Both films saw contributions from various regions, with Andhra Pradesh and Telangana leading in earnings.",
+    "img": "https://static.toiimg.com/photo/msid-136511552,imgsize-519625.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vrushakarma-vs-alias-rukmini-box-office-collection-day-3-naga-chaitanyas-film-dominates-with-rs-42-cr-worldwide-nithiins-movie-earns-rs-12-22-cr/articleshow/136511548.cms",
+    "time": "2026-12-07T00:06:25.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Auditor raises doubts over SpiceJet’s financial health",
+    "desc": "SpiceJet reported a loss of Rs 697.6 crore for Q4 FY 2026, compared to a profit in the previous year. The auditor raised concerns about the company's ability to continue as a going concern. As of March 31, 2026, SpiceJet had negative retained earnings and net worth. The company is attempting to raise up to Rs 5,500 crore to stabilize operations.",
+    "img": "https://static.toiimg.com/photo/msid-136511524,imgsize-148584.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/auditor-raises-doubts-over-spicejets-financial-health/articleshow/136511509.cms",
+    "time": "2026-12-07T00:02:32.000Z"
+  },
+  {
     "cat": "Politics",
     "title": "Report",
     "desc": "Canadian Prime Minister Mark Carney is likely to attend a rally with Prime Minister Narendra Modi in Toronto next week. This event is expected to draw tens of thousands of attendees as Modi visits Canada for the first time in over a decade. Carney's office confirmed his potential participation amid criticism from Sikh separatists planning protests. Trade negotiations between India and Canada could significantly improve bilateral relations and economic ties.",
@@ -18,17 +360,8 @@ const newsData_en = [
     "time": "2026-12-06T23:02:51.000Z"
   },
   {
-    "cat": "World",
-    "title": "F-16 crashed in West Asia after ‘incorrect targeting’ by another U.S. aircraft, military says",
-    "desc": "Chief Pentagon spokesman Sean Parnell said on social media that the Pentagon was no longer going to use the term “friendly fire.”; “Going forward, the Department will use ‘Incorrect Targeting’ to describe the engagement of U.S. or allied forces by friendly units,” he said",
-    "img": "https://th-i.thgim.com/public/incoming/8v8iqz/article71785001.ece/alternates/LANDSCAPE_1200/Pentagon_69980.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece",
-    "time": "2026-12-06T22:45:50.000Z"
-  },
-  {
     "cat": "Politics",
-    "title": "TMC moves to bar Kirti Azad, MP sues Mohua Moitra",
+    "title": "TMC moves to bar Kirti Azad; MP sues Mohua Moitra",
     "desc": "Trinamool Congress has started disqualification proceedings against MP Kirti Azad for his vote against party directions. Azad has filed defamation cases against Mahua Moitra following her remarks about his actions. The party, led by Mamata Banerjee, is categorizing Azad and others as traitors in their historical narrative. Abhishek Banerjee has also urged the Lok Sabha Speaker for disqualification under anti-defection law.",
     "img": "https://static.toiimg.com/photo/msid-136511284,imgsize-145118.cms",
     "src": "indiatimes.com",
@@ -46,12 +379,30 @@ const newsData_en = [
   },
   {
     "cat": "Politics",
+    "title": "‘India has all the ingredients to become a global Sustainable Aviation Fuel player’: Julie Kitcher",
+    "desc": "‘By 2050, we’d like to see sustainable aviation fuel account for 60%-70% of global aviation fuel usage. It’s very ambitious, but it’s time now to move from commitment to action,’ said Julie Kitcher, Airbus’s Chief Sustainability and Communications Officer",
+    "img": "https://th-i.thgim.com/public/incoming/gea6f8/article71784996.ece/alternates/LANDSCAPE_1200/GYWtATGWcAAC4mL.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/india-has-all-the-ingredients-to-become-a-global-sustainable-aviation-fuel-player-julie-kitcher/article71783727.ece",
+    "time": "2026-12-06T22:02:01.000Z"
+  },
+  {
+    "cat": "Politics",
     "title": "NCP(SP), RJD won’t be part of INDIA bloc strategy meets on winter session",
     "desc": "NCP(SP) and RJD will exclude themselves from INDIA bloc strategy meetings after their support for the delimitation bill. TMC MP Derek O’Brien stated the unity of the opposition has been compromised by this decision. Congress is reconsidering its alliance with these parties in Maharashtra and Bihar respectively. A collective decision regarding RJD will be reached through discussions among opposition members.",
     "img": "https://static.toiimg.com/photo/msid-136509460,imgsize-984677.cms",
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/india/ncpsp-rjd-wont-be-part-of-india-bloc-strategy-meets-on-winter-session/articleshow/136509438.cms",
     "time": "2026-12-06T21:58:23.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Is the Manchester United machine beyond repair?",
+    "desc": "The Red Devils must have understood ‘hard work beats talent when talent does not work hard’ the hard way. What is the point of bringing in big-money signings and having multiple internationals if they cannot even show the verve to dig the team out of a hole?",
+    "img": "https://th-i.thgim.com/public/incoming/eujk1v/article71784846.ece/alternates/LANDSCAPE_1200/GettyImages-2308427729.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/sport/football/is-the-manchester-united-machine-beyond-repair/article71784841.ece",
+    "time": "2026-12-06T19:37:21.000Z"
   },
   {
     "cat": "Politics",
@@ -63,13 +414,13 @@ const newsData_en = [
     "time": "2026-12-06T19:19:39.000Z"
   },
   {
-    "cat": "Entertainment",
-    "title": "Madhuri Dixit's husband Dr Nene says they come from humble beginnings, worked hard",
-    "desc": "Madhuri Dixit and Dr Shriram Nene's son Ryan Nene, co-founded a startup named Interlatent. After being accepted into Y Combinator's Winter 2027 batch, he announced this achievement on X. Madhuri expressed pride and happiness regarding her son's accomplishments and their journey. Dr Shriram Nene shared their parenting values and how they led their children away from Bollywood.",
-    "img": "https://static.toiimg.com/photo/msid-136508557,imgsize-267132.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/madhuri-dixits-husband-dr-sriram-nene-reacts-to-user-saying-they-insulated-their-kids-from-bollywood-as-son-ryans-startup-gets-selected-by-y-combinator-we-came-from-humble-means-and-worked-hard/articleshow/136508400.cms",
-    "time": "2026-12-06T19:18:49.000Z"
+    "cat": "Politics",
+    "title": "Excise department maps suspected drug activity zones across Ernakulam",
+    "desc": "Hotspots identified on the basis of intelligence gathered from all 15 Excise ranges in the Ernakulam division; locations identified in the Mattancherry range include popular tourist spots such as Fort Kochi beach, Veli Ground and Chellanam beach",
+    "img": "https://th-i.thgim.com/public/incoming/4nctdi/article71784457.ece/alternates/LANDSCAPE_1200/ki07_drugs.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/kerala/excise-identifies-around-160-drug-hotspots-in-ernakulam/article71783444.ece",
+    "time": "2026-12-06T19:16:15.000Z"
   },
   {
     "cat": "Politics",
@@ -126,15 +477,6 @@ const newsData_en = [
     "time": "2026-12-06T17:54:28.000Z"
   },
   {
-    "cat": "Entertainment",
-    "title": "Ranveer hugs Rashmika, bonds with J Balvin at Abu Dhabi F1 Grand Prix 2026",
-    "desc": "Ranveer Singh participated in the 2026 Formula 1 Abu Dhabi Grand Prix weekend at Yas Marina Circuit. He met actress Rashmika Mandanna and Colombian singer J Balvin during the event. Both meetings were shared on Visit Abu Dhabi's official Instagram account through several videos. Ranveer is currently busy with his upcoming film 'Pralay', after gaining success from 'Dhurandhar'.",
-    "img": "https://static.toiimg.com/photo/msid-136506954,imgsize-336678.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ranveer-singh-hugs-rashmika-mandanna-bonds-with-j-balvin-at-abu-dhabi-f1-grand-prix-2026-videos-inside/articleshow/136506626.cms",
-    "time": "2026-12-06T17:52:09.000Z"
-  },
-  {
     "cat": "Politics",
     "title": "Tamil Nadu govt. revises building rules for self-certification",
     "desc": "The G.O. also prescribes buffer distances from waterbodies, inclusive of setbacks. Buildings must maintain a one-metre buffer from channels less than one metre wide, three metres from wider channels and lakes, and 15 metres from rivers",
@@ -144,15 +486,6 @@ const newsData_en = [
     "time": "2026-12-06T17:51:24.000Z"
   },
   {
-    "cat": "Entertainment",
-    "title": "Amitabh Bachchan stopped Rajinikanth, Chiranjeevi from joining politics",
-    "desc": "Amitabh Bachchan's brief political career was marked by his massive electoral victory and subsequent controversies. He frequently advised friends Chiranjeevi and Rajinikanth against pursuing politics due to his negative experiences. Chiranjeevi later expressed regrets over his political journey, while Rajinikanth remained hesitant to join politics until deciding against it in 2020. Pawan Kalyan, however, successfully entered politics and became Deputy Chief Minister of Andhra Pradesh.",
-    "img": "https://static.toiimg.com/photo/msid-136505607,imgsize-282460.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchan-stopped-rajinikanth-chiranjeevi-from-joining-politics-never-listened-to-him-now-regret-it/articleshow/136503649.cms",
-    "time": "2026-12-06T17:07:08.000Z"
-  },
-  {
     "cat": "Sports",
     "title": "Man City bosses accused of misleading panel over £900m in 958-page report",
     "desc": "The Premier League’s 958-page ruling against Manchester City has laid bare the alleged financial arrangements behind more than £900 million in disguised funding, while naming senior club officials accused of misleading investigators. However, the commission found no direct evidence that owner Sheikh Mansour knew of the scheme. City reject the findings, insisting the newly published report strengthens their ongoing appeal.",
@@ -160,33 +493,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/900m-sham-payments-laid-bare-premier-league-publishes-full-958-page-manchester-city-ruling-over-114-breaches-club-responds/articleshow/136503341.cms",
     "time": "2026-12-06T16:34:06.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "RTC buses under scrutiny for road accidents",
-    "desc": "According to National Crime Records Bureau assessments, buses—comprising both State-run RTC fleets and private carriers— rank fourth among motor vehicle categories involved in road crashes nationwide; Andhra Pradesh logged 1,629 bus accidents between 2020 and 2024",
-    "img": "https://th-i.thgim.com/public/incoming/1ig9vy/article71784633.ece/alternates/LANDSCAPE_1200/VSP07_RTC%202.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/andhra-pradesh/rtc-buses-role-in-road-mishap-under-scrutiny/article71784335.ece",
-    "time": "2026-12-06T16:21:44.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Delimitation law will freeze share of reserved seats, says Rahul Gandhi",
-    "desc": "Mr. Gandhi says, “Modi-Shah’s new delimitation law will determine seats for SCs and STs based on the 2011 census and this share cannot increase till 2051”; “That is why this law was rushed through before the actual 2027 figures could come in”",
-    "img": "https://th-i.thgim.com/public/incoming/ufp6t0/article71784621.ece/alternates/LANDSCAPE_1200/PTI12_06_2026_RPT044B.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/delimitation-law-will-freeze-share-of-reserved-seats-says-rahul-gandhi/article71784333.ece",
-    "time": "2026-12-06T16:19:06.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "On Nitin Nabin’s visit to Ayodhya, Congress renews questions on Ram Temple donation theft",
-    "desc": "Why were only junior employees named in the case? Would the BJP apologise to the people?, Congress general secretary Jairam Ramesh asks, citing land deals, a stalled hearing, and the government’s contradictory stance on the SIT investigation",
-    "img": "https://th-i.thgim.com/public/incoming/7pn8ey/article71784487.ece/alternates/LANDSCAPE_1200/PTI12_06_2026_000339B.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/uttar-pradesh/on-nitin-nabins-visit-to-ayodhya-congress-renews-questions-on-ram-temple-donation-theft/article71784211.ece",
-    "time": "2026-12-06T16:15:37.000Z"
   },
   {
     "cat": "Politics",
@@ -205,15 +511,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/sports/racing/top-stories/max-verstappen-scripts-history-with-abu-dhabi-gp-win-surpasses-lewis-hamiltons-yas-marina-record/articleshow/136504201.cms",
     "time": "2026-12-06T16:04:33.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Patient who got trapped in a lift at Chirayinkeezhu Taluk Hospital in Keralam dies a day later",
-    "desc": "Hospital authorities and District Medical Officer say the malfunctioning lift got stuck for around 10 minutes, and ruled out the incident as the cause of death of the patient. The deceased’s relatives say that the lift got stuck for about 20 to 30 minutes",
-    "img": "https://via.placeholder.com/600x400?text=News",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/cities/Thiruvananthapuram/patient-who-got-trapped-in-a-lift-at-chirayinkeezhu-taluk-hospital-in-keralam-dies-a-day-later/article71784447.ece",
-    "time": "2026-12-06T16:03:07.000Z"
   },
   {
     "cat": "Business",
@@ -279,15 +576,6 @@ const newsData_en = [
     "time": "2026-12-06T14:44:40.000Z"
   },
   {
-    "cat": "Entertainment",
-    "title": "Prakash Raj reacts to eggs being thrown at him in Telangana",
-    "desc": "Actor Prakash Raj's vehicle was targeted by Bharatiya Janata Yuva Morcha workers in Telangana's Kothagudem. This occurred after he spoke at a seminar on parliamentary functioning and youth employment. In response to the attack, Raj used social media to express his views on the incident. Police have confirmed that action is being taken against those responsible for the protest.",
-    "img": "https://static.toiimg.com/photo/msid-136502793,imgsize-173968.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/prakash-raj-reacts-after-his-car-is-allegedly-pelted-with-eggs-in-telangana-ill-buy-onions-and-chillies-make-an-omelette-for-breakfast/articleshow/136502597.cms",
-    "time": "2026-12-06T14:44:33.000Z"
-  },
-  {
     "cat": "Sports",
     "title": "'Axe should have fallen on Abhishek': Former cricketer questions Samson's omission",
     "desc": "India's T20I squad set to face Sri Lanka has ignited a debate over its opening lineup. Aakash Chopra voiced his disappointment over Sanju Samson’s absence while selecting Vaibhav Sooryavanshi, suggesting that it would have been more logical to drop Abhishek Sharma due to his lack of form. The addition of Sooryavanshi raises questions on the opening combination.",
@@ -295,15 +583,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/axe-should-have-fallen-on-abhishek-former-cricketer-questions-sanju-samsons-omission-from-india-squad/articleshow/136502471.cms",
     "time": "2026-12-06T14:37:39.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Javed Akhtar says Aamir Khan is more script-savvy than Shah Rukh Khan and Salman Khan",
-    "desc": "In a recent interview, Javed Akhtar asserted that Aamir Khan has a more refined understanding of scripts than his contemporaries, Shah Rukh Khan and Salman Khan. Although he chose not to comment on their financial knowledge, Akhtar lauded Aamir's impressive range of role choices. The conversation also delved into the upcoming films from all three actors, which promise to explore significant and captivating themes.",
-    "img": "https://static.toiimg.com/photo/msid-136502371,imgsize-243451.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-says-aamir-khan-is-more-script-savvy-than-shah-rukh-khan-and-salman-khan-ask-a-chartered-accountant-who-is-financially-more-savvy-out-of-the-three/articleshow/136502244.cms",
-    "time": "2026-12-06T14:25:40.000Z"
   },
   {
     "cat": "Business",
@@ -324,15 +603,6 @@ const newsData_en = [
     "time": "2026-12-06T14:05:40.000Z"
   },
   {
-    "cat": "Entertainment",
-    "title": "R Madhavan says 'Dhurandhar' team was nervous and absolutely unsure",
-    "desc": "Marking a year since 'Dhurandhar's' release, R Madhavan expresses heartfelt thanks to both the cast and viewers. The film, helmed by Aditya Dhar, turned into a significant box-office hit despite sparse promotional activity. Madhavan, playing Ajay Sanyal, was inspired by intelligence officer Ajit Doval, contributing to both films earning over Rs 3,000 crore worldwide. The duo will grace theaters again on March 19, 2027.",
-    "img": "https://static.toiimg.com/photo/msid-136501770,imgsize-214444.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/r-madhavan-says-dhurandhar-team-was-nervous-and-absolutely-unsure-thanks-the-audience-for-the-love-as-the-ranveer-singh-starrer-clocks-in-one-year-one-of-the-most-unforgettable-years-of-my-life/articleshow/136501739.cms",
-    "time": "2026-12-06T13:53:12.000Z"
-  },
-  {
     "cat": "Sports",
     "title": "Elon Musk brands Lewis Hamilton a ‘hypocrite’ after F1 star’s trillionaire jab",
     "desc": "Lewis Hamilton sparked a war of words with Elon Musk after questioning how extreme wealth can coexist with children facing hunger and limited access to education. Following a visit to the Rafah border crossing, the Ferrari driver urged the world's richest to do more, prompting Musk to brand him a hypocrite. The exchange reignited debate over wealth, philanthropy and personal responsibility.",
@@ -342,33 +612,6 @@ const newsData_en = [
     "time": "2026-12-06T13:41:49.000Z"
   },
   {
-    "cat": "Entertainment",
-    "title": "Eggs thrown at Prakash Raj's Car: BJYM workers allegedly pelted it",
-    "desc": "Prakash Raj's car was allegedly pelted with eggs by BJYM workers in Kothagudem, Telangana, who also raised \"go back\" slogans. Responding sarcastically, the actor said he would make an omelette and invited the attackers to a debate on December 26. Police have detained some workers and plan to register a case.",
-    "img": "https://static.toiimg.com/photo/msid-136501489,imgsize-370583.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/will-make-an-omelette-prakash-raj-reacts-after-eggs-thrown-at-his-car-go-back-slogans-raised-in-telangana/articleshow/136501435.cms",
-    "time": "2026-12-06T13:35:29.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Avinash and Aditi discuss intimacy coordinators",
-    "desc": "Avinash Tiwary recalled that co-star Aditi Rao Hydari's hands turned blue when he held them during an intense scene in 'O Saathi Re', leaving him extra cautious. Both actors backed intimacy coordinators, with Avinash crediting Imtiaz Ali for filling that role. The Netflix series released December 4.",
-    "img": "https://static.toiimg.com/photo/msid-136501370,imgsize-271231.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/her-hands-went-blue-avinash-tiwary-recalls-intense-scene-with-aditi-rao-hydari-in-o-saathi-re/articleshow/136501349.cms",
-    "time": "2026-12-06T13:30:02.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Sharvari and Sunny come together again at Udaipur bash",
-    "desc": "Sharvari and ex-boyfriend Sunny Kaushal posed together, both in black, at producer Amritpal Bindra's 007-themed Udaipur birthday bash, attended by Shah Rukh Khan and Katrina Kaif. Sharvari had confirmed their breakup on 'Koffee With Karan 9', saying friendships remain, and addressed Vedang Raina dating rumours.",
-    "img": "https://static.toiimg.com/photo/msid-136501285,imgsize-249877.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sharvari-and-sunny-kaushal-come-together-again-at-udaipur-bash-months-after-officially-parting-ways/articleshow/136501229.cms",
-    "time": "2026-12-06T13:24:56.000Z"
-  },
-  {
     "cat": "Business",
     "title": "India-US trade pact: Goyal sees early deal, says recent talks with US team went well",
     "desc": "India's commerce minister Piyush Goyal expressed confidence in finalizing the first part of a trade agreement with the US. Recent discussions between Indian and US officials were described as positive and constructive. Goyal also mentioned ongoing negotiations for a free trade agreement with Canada, aiming for a fair deal. Furthermore, he assured that India's farmers and dairy sector interests remain protected in these discussions.",
@@ -376,24 +619,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-trade-pact-goyal-sees-finalisation-soon-says-recent-talks-with-us-team-went-well/articleshow/136500582.cms",
     "time": "2026-12-06T13:06:37.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Kamal Haasan’s ‘Uttama Villain’ issue resurfaces after 10 years",
-    "desc": "Kamal Haasan’s movie ‘Uttama Villain’ resulted in substantial financial setbacks for producer Lingusamy nearly a decade ago. He has since lodged a complaint with the Tamil film industry association, highlighting unresolved monetary disputes. Lingusamy estimates his losses at around Rs 30 crore and notes that while Kamal initially offered support to recover, he has not delivered. This ongoing issue may compel Kamal to resolve matters before embarking on new projects.",
-    "img": "https://static.toiimg.com/photo/msid-136499830,imgsize-156485.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/kamal-haasans-uttama-villain-issue-resurfaces-after-10-years-lingusamy-reportedly-files-complaint-against-sandiyar-actor/articleshow/136499826.cms",
-    "time": "2026-12-06T12:20:10.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Vinod Kambli admitted to hospital, undergoing robotic therapy",
-    "desc": "Vinod Kambli has been admitted to a hospital for robotic therapy due to a neurological condition. He is experiencing discomfort related to a prior diagnosis of a blood clot in his brain. While undergoing treatment, Kambli is reported to be responding well and is comfortable in the hospital. His close friend highlighted positive lifestyle changes made by Kambli in recent years.",
-    "img": "https://static.toiimg.com/photo/msid-136499959,imgsize-45611.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/blood-clot-in-brain-vinod-kambli-admitted-to-hospital-undergoing-robotic-therapy/articleshow/136499884.cms",
-    "time": "2026-12-06T12:16:09.000Z"
   },
   {
     "cat": "Business",
@@ -406,111 +631,12 @@ const newsData_en = [
   },
   {
     "cat": "Sports",
-    "title": "China’s £1.2bn stadium now lies in ruins",
-    "desc": "Once envisioned as a 100,000-seat footballing landmark, Guangzhou Evergrande’s lotus-shaped stadium became a symbol of China’s property crisis and football’s financial excesses. As Evergrande’s debts spiralled, construction stalled and Guangzhou FC eventually folded. Now undergoing a scaled-back redevelopment, the stadium represents a sobering reminder of how corporate ambition can build sporting empires, and destroy them.",
-    "img": "https://static.toiimg.com/photo/msid-136499367,imgsize-341030.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/built-to-surpass-wembley-and-camp-nou-chinas-1-2-billion-100000-seat-lotus-stadium-lies-abandoned-in-ruins-and-club-it-was-built-for-no-longer-exists/articleshow/136498680.cms",
-    "time": "2026-12-06T11:55:25.000Z"
-  },
-  {
-    "cat": "Sports",
     "title": "'I feel helpless': Ricky Ponting on why Sandpapergate may never end",
     "desc": "The controversy has resurfaced after fresh revelations in Usman Khawaja's book and an open letter from Cameron Bancroft published in The West Australian. Khawaja has claimed that every player was aware of the ball tampering, while Bancroft's letter shared further details about the incident during Australia's 2018 tour of South Africa.",
     "img": "https://static.toiimg.com/photo/msid-136499103,imgsize-37775.cms",
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/sports/cricket/news/i-feel-helpless-ricky-ponting-on-why-sandpapergate-may-never-end/articleshow/136498960.cms",
     "time": "2026-12-06T11:40:04.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Samantha Ruth Prabhu shares adorable glimpse of 17-day-old son Dev",
-    "desc": "Samantha Ruth Prabhu recently took to Instagram to share a heartwarming moment with her newborn son, Dev. Overflowing with love, she illustrated how he has quickly become the focal point of her life. In her post, Samantha also shared insights into her unique postpartum recovery journey, emphasizing its personal nature. Since welcoming Dev on November 19, 2026, she is blissfully embracing motherhood while preparing for her acting comeback.",
-    "img": "https://static.toiimg.com/photo/msid-136498842,imgsize-105590.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/samantha-ruth-prabhu-shares-adorable-glimpse-of-17-day-old-son-dev-says-he-already-has-me-in-chokehold/articleshow/136498829.cms",
-    "time": "2026-12-06T11:28:17.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Deepa Malik receives TOISA 2026 Special Recognition for her contribution to para-sports in India",
-    "desc": "Deepa Malik was honored at the Times of India Sports Awards 2026 for her significant contributions. She made history as India's first woman Paralympic medallist at the 2016 Rio Paralympics. After her athletic achievements, she took on leadership roles to improve para-sports opportunities. Her work has led to increased recognition and medals for Indian para-athletes in international competitions.",
-    "img": "https://static.toiimg.com/photo/msid-136498562,imgsize-73619.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/toisa/deepa-malik-receives-toisa-2026-special-recognition-for-her-contribution-to-para-sports-in-india/articleshow/136479907.cms",
-    "time": "2026-12-06T11:11:09.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "'Singham' actor Prakash Raj’s car allegedly targeted with EGGS",
-    "desc": "In Kothagudem, actor Prakash Raj faced an alarming situation when a group of protesters hurled eggs at his vehicle as he was leaving a seminar organized by the All India Lawyers Union. The police acted swiftly to protect him, escorting him out of the area while detaining several protestors. This incident is reportedly linked to Raj's recent comments on India's delimitation exercise.",
-    "img": "https://static.toiimg.com/photo/msid-136497670,imgsize-103528.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/singham-actor-prakash-rajs-car-allegedly-targeted-with-eggs-in-telanganas-kothagudem-after-ailu-seminar-actor-escorted-safely-by-police-watch-video/articleshow/136497668.cms",
-    "time": "2026-12-06T10:45:26.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Maharashtra FDA suspends five Mumbai eateries",
-    "desc": "Maharashtra's FDA, led by Tukaram Mundhe, suspended licences of five Mumbai restaurants, including Malaika Arora's Scarlett House Cafe and Karan Johar's Neuma. Inspectors reportedly found rats, cockroaches, worms in clogged drains, reused frying oil and unsafe storage, prompting immediate suspension over hygiene and public health concerns.",
-    "img": "https://static.toiimg.com/photo/msid-136497991,imgsize-167692.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/fda-suspends-licences-of-karan-johars-neuma-malaika-aroras-scarlett-house-cafe-over-rats-cockroaches-worms/articleshow/136497945.cms",
-    "time": "2026-12-06T10:39:02.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "‘Vrushakarma’ director Kartik Dandu confirms AI use in Naga Chaitanya starrer",
-    "desc": "Kartik Dandu has confirmed the use of AI in his film 'Vrushakarma', which stars Naga Chaitanya. The director stated that certain shots, particularly those in the interval sequence, were generated using AI technology. Naga Chaitanya supported this decision, highlighting the importance of time and resources in production. They considered AI a practical solution rather than a mere trend. The film also features Meenakshi Chaudhary and Sparsh Shrivastava, among others.",
-    "img": "https://static.toiimg.com/photo/msid-136497753,imgsize-113369.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vrushakarma-director-kartik-dandu-confirms-ai-generated-shots-in-interval-sequence-naga-chaitanya-reveals-they-saved-rs-2-3-crore-in-vfx-costs/articleshow/136497748.cms",
-    "time": "2026-12-06T10:21:38.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Sjoerd Marijne and Santiago Nieva share TOISA 2026 Coach of the Year award",
-    "desc": "Two coaches who delivered medals for India across hockey and boxing, Sjoerd Marijne and Santiago Nieva, shared the Coach of the Year award at the ninth edition of the Times of India Sports Awards (TOISA) 2026, held in Dehradun, Uttarakhand.",
-    "img": "https://static.toiimg.com/photo/msid-136497731,imgsize-69698.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/toisa/sjoerd-marijne-and-santiago-nieva-share-toisa-2026-coach-of-the-year-award/articleshow/136367018.cms",
-    "time": "2026-12-06T10:17:37.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "BFI, PCI honoured as TOISA 2026 Federations of the Year",
-    "desc": "The Boxing Federation of India (BFI) and the Paralympic Committee of India (PCI) were honoured as Federations of the Year at the ninth edition of the Times of India Sports Awards (TOISA) 2026, held in Dehradun on Sunday. Uttarakhand Chief Minister Pushkar Singh Dhami was the chief guest at the event.",
-    "img": "https://static.toiimg.com/photo/msid-136497573,imgsize-91629.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/toisa/bfi-pci-honoured-as-toisa-2026-federations-of-the-year/articleshow/136497470.cms",
-    "time": "2026-12-06T10:08:47.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "When Anirudh’s father revealed how the 'Jailer 2' composer trained himself",
-    "desc": "Anirudh Ravichander, a celebrated playback singer, rose to fame despite no formal singing training. His father, Ravichander Raghavendra, highlighted his son’s journey, emphasizing growth through relentless practice and commitment. Anirudh's unique blend of high energy and emotional delivery resonates deeply with listeners. His breakout hit, 'Why This Kolaveri Di', skyrocketed in popularity and currently, he’s involved in several key projects, further establishing his stature in the music realm.",
-    "img": "https://static.toiimg.com/photo/msid-136497365,imgsize-131520.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/when-anirudh-ravichanders-father-revealed-how-the-jailer-2-composer-trained-himself-to-become-a-popular-singer/articleshow/136497343.cms",
-    "time": "2026-12-06T09:53:43.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'Good for India, not good for the sport': Satwik-Chirag oppose BWF's Thomas Cup overhaul",
-    "desc": "Indian doubles stars Satwiksairaj Rankireddy and Chirag Shetty have questioned the BWF's decision to shorten Thomas and Uber Cup ties and introduce a 15-point scoring system. Speaking at TOISA in Dehradun, the former world No. 1 pair explained how the changes could affect team depth, camaraderie and player workload, joining a growing chorus of opposition from leading badminton nations ahead of the team championships scheduled for 2028 in New Delhi.",
-    "img": "https://static.toiimg.com/photo/msid-136497327,imgsize-49587.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/toisa/exclusive-good-for-india-not-good-for-the-sport-satwik-chirag-oppose-bwfs-thomas-cup-overhaul/articleshow/136497241.cms",
-    "time": "2026-12-06T09:52:25.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Tanushree Dutta warns of legal action over sabotage claims",
-    "desc": "Tanushree Dutta has bravely revealed that she has endured years of professional harassment and sabotage. Now, she is taking a stand by pursuing legal action against the perpetrators. As she sets off on a new career path, she is building independent connections outside the film industry. Tanushree urges her supporters to report any further acts of targeting against her, highlighting the importance of standing together against such injustices.",
-    "img": "https://static.toiimg.com/photo/msid-136497326,imgsize-52032.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tanushree-dutta-alleges-years-of-professional-sabotage-and-harassment-warns-of-strict-legal-action-and-vows-to-rebuild-her-career/articleshow/136497267.cms",
-    "time": "2026-12-06T09:52:13.000Z"
   },
   {
     "cat": "Sports",
@@ -520,15 +646,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/sports/toisa/toisa-2026-gulveer-singh-lovlina-borgohain-and-nishad-kumar-win-top-honours-sehwag-laxman-chhetri-celebrated/articleshow/136497057.cms",
     "time": "2026-12-06T09:43:59.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
-    "desc": "Next week, the US Federal Reserve will announce its anticipated interest rate decision, which is likely to sway market dynamics significantly. Analysts are paying particular attention to foreign investment trends and crude oil valuations as they gauge overall market sentiment. Notably, foreign portfolio investors have ramped up their stakes in Indian stocks throughout December, following a strong showing in November.",
-    "img": "https://static.toiimg.com/photo/msid-136497218,imgsize-93426.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/dalal-street-outlook-feds-rate-decision-fii-flows-and-crude-oil-prices-to-shape-stock-market-this-week/articleshow/136497079.cms",
-    "time": "2026-12-06T09:43:53.000Z"
   },
   {
     "cat": "Sports",
@@ -541,57 +658,12 @@ const newsData_en = [
   },
   {
     "cat": "Entertainment",
-    "title": "Dhanush's 'D56' gets cinematographer change",
-    "desc": "Dhanush's upcoming flick 'D56' has undergone a significant shift in its technical team due to conflicting schedules. Cinematographer Dinesh Purushothaman has stepped away from the project, paving the way for Om Prakash. Dinesh’s previous commitment conflicted with 'D56's' shooting timelines. Directed by Tamilarasan Pachamuthu, this film promises a thrilling commercial action narrative, and fans are eager to see how the partnership with the new cinematographer unfolds.",
-    "img": "https://static.toiimg.com/photo/msid-136496508,imgsize-273578.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/dhanushs-d56-gets-cinematographer-change-om-prakash-replaces-lubber-pandhu-fame-dinesh-purushothaman-in-tamilarasan-pachamuthus-directorial/articleshow/136496502.cms",
-    "time": "2026-12-06T09:03:39.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "'Maatrubhumi' box office collection day 3 (LIVE)",
-    "desc": "In its opening weekend, Salman Khan's 'Maatrubhumi' amassed Rs 15.88 crore in India, starting strong at Rs 6.75 crore. However, the film failed to build on its momentum, garnering only Rs 2.13 crore by Sunday afternoon. This lackluster performance contrasts sharply with the success of Shraddha Kapoor's 'Eetha', putting pressure on 'Maatrubhumi' to retain viewer interest as it heads into its first weekday.",
-    "img": "https://static.toiimg.com/photo/msid-136496495,imgsize-346529.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collection-day-3-live-salman-khans-film-expected-to-see-growth-on-sunday-after-a-flat-day-2-shraddha-kapoors-eetha-leads-by-a-small-margin/articleshow/136496407.cms",
-    "time": "2026-12-06T08:48:55.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "FPIs pump Rs 12,733 crore into Indian stocks in first four days of December",
-    "desc": "In a surprising turn of events, foreign investors are ramping up their stakes in Indian equities, reversing the trend of significant withdrawals seen earlier this year. During December, these investors injected about Rs 12,733 crore into the market within just four trading days, signaling a growing confidence in India's economic prospects. However, the outlook for foreign investments in Indian debt markets appears bleak as they continue to dwindle.",
-    "img": "https://static.toiimg.com/photo/msid-136496215,imgsize-20050.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/fpis-pump-rs-12733-crore-into-indian-stocks-in-first-four-days-of-december/articleshow/136496109.cms",
-    "time": "2026-12-06T08:26:55.000Z"
-  },
-  {
-    "cat": "Entertainment",
     "title": "'Eetha' box office collection day 3 (LIVE)",
     "desc": "The box office performance of Shraddha Kapoor's 'Eetha' is on the rise, having earned Rs 9.50 crore on Saturday, edging out Salman Khan's static 'Maatrubhumi'. On day 3, Sunday, both the films are expected to see growth as 'Eetha' continues to beat 'Maatrubhumi' with a small margin.",
     "img": "https://static.toiimg.com/photo/msid-136496244,imgsize-384384.cms",
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-3-live-shraddha-kapoors-film-continues-to-lead-over-salman-khans-maatrubhumi-after-impressive-54-5-jump-on-day-2/articleshow/136496105.cms",
     "time": "2026-12-06T08:26:29.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Asmita Dey wins Emerging Sportsperson of the Year award at TOISA 2026",
-    "desc": "Asmita Dey has been honoured with the Emerging Sportsperson of the Year award in recognition of her outstanding feats in judo. She made headlines for securing the gold medal in the women's -48kg division at the 2026 Commonwealth Games held in Glasgow. Similarly, young athletes like Anahat Singh and Tanvi Sharma showcased their talents across various sports.",
-    "img": "https://static.toiimg.com/photo/msid-136495561,imgsize-431239.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/toisa/asmita-deys-historic-cwg-gold-earns-her-emerging-sportsperson-award-at-toisa-2026/articleshow/136381417.cms",
-    "time": "2026-12-06T07:35:41.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "From take-off to shutdown: 11 Indian airlines that failed to stay airborne in 10 years",
-    "desc": "India's aviation market has seen the exit of at least 11 airlines over the past decade. Many of these airlines were regional carriers that could not maintain operations. Budget carrier SpiceJet is the latest to suspend its services, following the path of Jet Airways and Go Air. Financial difficulties and operational challenges were common reasons for these closures.",
-    "img": "https://static.toiimg.com/photo/msid-136495444,imgsize-2028443.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/from-take-off-to-shutdown-11-indian-airlines-that-failed-to-stay-airborne-in-10-years/articleshow/136495236.cms",
-    "time": "2026-12-06T07:28:06.000Z"
   },
   {
     "cat": "World",
@@ -601,24 +673,6 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/news/international/what-are-the-debates-surrounding-nidal-hasans-execution-explained/article71577926.ece",
     "time": "2026-12-06T07:15:35.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Seven companies set to raise nearly Rs 6,000 crore next week",
-    "desc": "This week, the IPO market buzzes with activity as seven companies, including InCred Holdings and Veritas Finance, prepare to launch their offerings, aiming to raise an impressive Rs 6,000 crore. Scheduled between December 7 and 10, these offerings will allow companies from various sectors to boost their capital and assist with debt repayment, setting the stage for enhanced growth and development.",
-    "img": "https://static.toiimg.com/photo/msid-136495213,imgsize-50660.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/ipo-calendar-heats-up-seven-companies-set-to-raise-nearly-rs-6000-crore-next-week/articleshow/136495128.cms",
-    "time": "2026-12-06T07:12:50.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "SpiceJet posts Rs 705 crore loss in March quarter; auditor flags survival concerns",
-    "desc": "In FY26, SpiceJet has incurred a staggering standalone annual loss of Rs 1,842.76 crore, prompting serious concerns for its future viability. This deepening deficit stems from a combination of operational challenges, such as grounded aircraft, skyrocketing fuel costs, and a notable drop in operational revenue over the March quarter compared to the previous year. Flight operations have faced considerable interruptions, leading the airline to suspend scheduled flights.",
-    "img": "https://static.toiimg.com/photo/msid-136495003,imgsize-129540.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/turbulence-for-spicejet-airline-posts-rs-705-crore-march-quarter-loss-auditor-flags-survival-concerns/articleshow/136494957.cms",
-    "time": "2026-12-06T06:51:42.000Z"
   },
   {
     "cat": "Entertainment",
@@ -648,15 +702,6 @@ const newsData_en = [
     "time": "2026-12-06T05:06:36.000Z"
   },
   {
-    "cat": "Sports",
-    "title": "'Apologise or resign': Javed Akhtar's blunt message to Gambhir over Gavaskar row",
-    "desc": "Javed Akhtar has taken a strong stance in favor of Sunil Gavaskar during the ongoing debate triggered by Gautam Gambhir's remarks about past cricketers. Akhtar praised Gavaskar's impact and leadership in cricket history. With backlash mounting against Gambhir's views, particularly from ex-players who have chosen to remain quiet, Akhtar insists Gambhir must either apologize or step down from his position of authority.",
-    "img": "https://static.toiimg.com/photo/msid-136493393,imgsize-61404.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/apologise-or-resign-javed-akhtars-blunt-message-to-gautam-gambhir-over-sunil-gavaskar-row/articleshow/136493364.cms",
-    "time": "2026-12-06T04:49:35.000Z"
-  },
-  {
     "cat": "World",
     "title": "People’s Party and Vox",
     "desc": "The right-wing alliance of PP and Vox together has 186 seats, which gives them an absolute majority in the 350-seat Congress of Deputies; Sanchez’s exit comes despite hiking the minimum wage, implementing a rational immigration policy, and delivering one of the fastest rates of economic growth in Europe",
@@ -684,51 +729,6 @@ const newsData_en = [
     "time": "2026-12-05T23:29:55.000Z"
   },
   {
-    "cat": "Business",
-    "title": "Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems",
-    "desc": "OpenAI and Anthropic have discovered weaknesses in encryption systems through their advanced AI models, raising security concerns. These vulnerabilities could potentially affect online services such as banking and private messaging. The companies have reported their findings to the US government while collaborating on responsible disclosure. Although the findings are not an immediate threat, authorities emphasize the need for stronger encryption standards.",
-    "img": "https://static.toiimg.com/photo/msid-136491409,imgsize-35782.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms",
-    "time": "2026-12-05T23:23:58.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "‘Talking to UK chancellor to fix Scotch issue’: Sitharaman",
-    "desc": "FM Sitharaman recently held talks with UK Chancellor John Healey regarding tariff issues on bulk Scotch whisky. The current import tariff stands at 150% due to a tariff code exclusion in the trade deal. Companies have attempted to exploit tariff loopholes by reclassifying imports, which has led to enforcement actions. The Scotch Whisky Association has raised concerns about this situation with British lawmakers.",
-    "img": "https://static.toiimg.com/photo/msid-136489320,imgsize-141484.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/talking-to-uk-chancellor-to-fix-scotch-issue-sitharaman/articleshow/136489304.cms",
-    "time": "2026-12-05T21:24:29.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Parsi elders, business leaders should help resolve Tata dispute: Nirmala Sitharaman",
-    "desc": "Finance minister Nirmala Sitharaman insists on resolving the Tata group dispute without public confrontation. Elders from the Parsi community and corporate leaders are encouraged to mediate the situation. Addressing inflation, Sitharaman highlights the government's and RBI's collaborative efforts to maintain economic stability. She emphasizes the importance of local reform processes for enhancing the ease of doing business.",
-    "img": "https://static.toiimg.com/photo/msid-136489270,imgsize-1099958.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/parsi-elders-business-leaders-should-help-resolve-tata-dispute-fm-nirmala-sitharaman/articleshow/136489245.cms",
-    "time": "2026-12-05T21:01:46.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "As PM Modi heads to Canada, its minister says trade deal with India very close",
-    "desc": "Trade negotiations between Canada and India have progressed significantly, with optimism for finalization in the near future. Prime Minister Modi's upcoming visit to Canada emphasizes the importance of this trade deal. Both nations aim to address tariffs and facilitate trade in various sectors, including aerospace and agriculture. Collaboration on visas for skilled workers remains a discussion point within the trade talks.",
-    "img": "https://static.toiimg.com/photo/msid-136489147,imgsize-75380.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/with-us-we-were-close-to-deal-but-had-to-walk-away-with-india-energy-is-different-canadian-trade-minister-maninder-sidhu/articleshow/136488742.cms",
-    "time": "2026-12-05T19:17:44.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "SpiceJet’s vacant slots may not cool airfares",
-    "desc": "SpiceJet has temporarily allocated its flights and slots to other airlines but may not reduce high airfares. Airlines are facing steep operational costs primarily due to rising jet fuel prices amid global tensions. The peak winter travel season is approaching, yet airlines are unable to fill seats at lower fares. There has been a noticeable decline in domestic air travel as people opt for shorter road or rail trips.",
-    "img": "https://static.toiimg.com/photo/msid-136488630,imgsize-160502.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/spicejets-vacant-slots-may-not-cool-airfares/articleshow/136488558.cms",
-    "time": "2026-12-05T18:55:56.000Z"
-  },
-  {
     "cat": "Sports",
     "title": "Andhra eyes maiden title, Baroda hopes to end long wait",
     "desc": "The summit clash pits two unbeaten sides in the Super League stage; the southern side has found different match-winners while the central outfit has been served well by the batting trio of Shivalik, Shashwat and Jitesh",
@@ -745,24 +745,6 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
     "time": "2026-12-05T17:04:58.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Why Noel Tata's Zoroastrian faith is under question",
-    "desc": "Tata Trusts have addressed accusations questioning the eligibility of Noel Tata due to his religious beliefs. Former trustee Mehli Mistry underlines the necessity of following the stipulations outlined in the trust deed, which requires trustees to practice the Parsi Zoroastrian faith. The trusts contend that the discussions should concentrate exclusively on Mistry's departure as a trustee, while the Deputy Charity Commissioner remains undecided on these complex eligibility issues.",
-    "img": "https://static.toiimg.com/photo/msid-136479652,imgsize-51986.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/tata-trusts-dispute-why-noel-tatas-zoroastrian-faith-is-under-question-by-mehli-mistry/articleshow/136478560.cms",
-    "time": "2026-12-05T11:58:15.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Band, baaja, bill: How someone else's big fat wedding is giving your wallet main-character trauma",
-    "desc": "As India ushers in a vibrant wedding season, expectations soar with approximately 52 lakh weddings on the horizon. This boom is poised to drive up prices for essential goods and services such as food and transportation, creating ripples across various sectors. While this presents economic opportunities, it also casts a shadow on household budgets, stressing the financial implications of celebratory gatherings in contemporary society.",
-    "img": "https://static.toiimg.com/photo/msid-136477757,imgsize-323874.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/band-baaja-bill-how-someone-elses-big-fat-wedding-is-giving-your-wallet-main-character-trauma/articleshow/136477190.cms",
-    "time": "2026-12-05T10:48:45.000Z"
   },
   {
     "cat": "Entertainment",
@@ -898,5 +880,23 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/sport/gagan-narangs-unopposed-rise-to-indian-olympic-association-chief-and-the-exit-of-pt-usha-explained/article71776344.ece",
     "time": "2026-12-04T08:17:53.000Z"
+  },
+  {
+    "cat": "Tech",
+    "title": "Vivo Watch GT2",
+    "desc": "The smartwatch market has plenty of options, but finding one that balances premium design, useful health features and dependable battery life can be difficult. The Vivo Watch GT 2, the first smartwatch from the Chinese maker, attempts to get these fundamentals right",
+    "img": "https://th-i.thgim.com/public/sci-tech/technology/gadgets/pbyjj4/article71776157.ece/alternates/LANDSCAPE_1200/GT2.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/sci-tech/technology/gadgets/vivo-watch-gt2-great-combo-of-crucial-features-and-battery-life/article71776039.ece",
+    "time": "2026-12-04T06:56:02.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "the pen that refused to yield",
+    "desc": "In his centenary year, Rahi’s voice endures as a fearless reminder that our truest home is built not from the walls of sect or script, but from the tenderness of human kinship; he challenged communalism, caste hierarchies, and linguistic divides through his novels, films, and essays",
+    "img": "https://th-i.thgim.com/public/news/national/lllu2w/article71774469.ece/alternates/LANDSCAPE_1200/MV5BMGM3NDQyMzUtOThlNS00NDU4LWJiYTEtNWE4YTVlMmY1ZjM2XkEyXkFqcGc._V1_.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/entertainment/rahi-masoom-reza-at-100-the-pen-that-refused-to-yield/article71773111.ece",
+    "time": "2026-12-04T04:08:45.000Z"
   }
 ];

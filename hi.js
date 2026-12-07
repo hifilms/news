@@ -1,6 +1,15 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "BCCI names star all-rounder as replacement for injured Vaishnavi Sharma ahead of SA ODIs; Check details",
+    "desc": "The BCCI (Board of Control for Cricket in India) announced a major change to the India women’s squad as the side gears up for its upcoming ODI series against South Africa. The two sides will...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/bcci-name-star-all-rounder-as-replacement-for-injured-vaishnavi-sharma-ahead-of-sa-odis-check-details-2026-12-07-1061265",
+    "time": "2026-12-07T05:30:59.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Wasim Jaffer gives his take on the IPL 2027 mini-auction, backs veteran all-rounder to go big",
     "desc": "The IPL (Indian Premier League) 2027 fever is reaching an all-time high; ahead of the 20th edition of the tournament, the IPL 2027 mini-auction will catch all the limelight. The marquee event is all set...",
     "img": "",
@@ -79,14 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/wasim-jaffer-gives-his-take-on-india-s-recent-test-series-against-new-zealand-2026-12-05-1061183",
     "time": "2026-12-05T18:27:27.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Former India cricketer weighs in on Sanju Samson's exclusion from the squad ahead of SL series",
-    "desc": "The Indian team is all set to take on Sri Lanka; the two sides are slated to take on each other across three ODIs and three T20I matches. The series is set to begin with...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-weighs-in-on-sanju-samson-s-exclusion-from-the-squad-ahead-of-sl-series-2026-12-05-1061178",
-    "time": "2026-12-05T17:32:10.000Z"
   }
 ];
