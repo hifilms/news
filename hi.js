@@ -1,6 +1,24 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Pat Cummins admits Australia failed to stand up for Smith, Warner and Bancroft during Sandpapergate",
+    "desc": "Pat Cummins has admitted Australia failed to provide adequate support to Cameron Bancroft, David Warner and Steve Smith during the fallout from the 2018 ball-tampering scandal. He noted that the other members of the team...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/pat-cummins-admits-australia-failed-to-stand-up-for-smith-warner-and-bancroft-during-sandpapergate-2026-12-08-1061352",
+    "time": "2026-12-08T06:45:31.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "England legend Heather Knight announces retirement from professional cricket after WBBL stint",
+    "desc": "Former England cricketer Heather Knight has announced her retirement from professional cricket after the final of the Women’s Big Bash League (WBBL). She represented Sydney Thunder in the latest season and after the summit clash,...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/england-legend-heather-knight-announces-retirement-from-professional-cricket-after-wbbl-stint-2026-12-08-1061348",
+    "time": "2026-12-08T06:15:52.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Ravichandran Ashwin backs star all-rounder to impress for India in the long term ahead of SL series",
     "desc": "The BCCI (Board of Control for Cricket in India) recently came forward and revealed the squads for the upcoming ODI and T20I series between India and Sri Lanka. The two sides will be taking on...",
     "img": "",
@@ -70,23 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/bcci-name-star-all-rounder-as-replacement-for-injured-vaishnavi-sharma-ahead-of-sa-odis-check-details-2026-12-07-1061265",
     "time": "2026-12-07T05:30:59.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Wasim Jaffer gives his take on the IPL 2027 mini-auction, backs veteran all-rounder to go big",
-    "desc": "The IPL (Indian Premier League) 2027 fever is reaching an all-time high; ahead of the 20th edition of the tournament, the IPL 2027 mini-auction will catch all the limelight. The marquee event is all set...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/wasim-jaffer-gives-his-take-on-the-ipl-2027-mini-auction-backs-veteran-all-rounder-to-go-big-2026-12-06-1061245",
-    "time": "2026-12-06T15:22:36.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Rasikh Dar propels Baroda to their third SMAT title with a dominant seven-wicket victory against Andhra",
-    "desc": "The SMAT (Syed Mushtaq Ali Trophy) final saw Baroda take on Andhra. The two sides met at the Vidarbha Cricket Association Stadium, Jamtha, Nagpur on December 6th, and it was Baroda who came out on...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/rasikh-dar-propels-baroda-to-their-third-smat-title-with-a-dominant-seven-wicket-victory-against-andhra-2026-12-06-1061243",
-    "time": "2026-12-06T14:51:53.000Z"
   }
 ];
