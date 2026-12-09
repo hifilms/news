@@ -1,6 +1,51 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Kho Kho Federation official booked under POCSO Act after minor player files sexual misconduct complaint",
+    "desc": "The Vadodara police have registered a case against Kho Kho Federation of India (KKFI) general secretary Upkar Singh under the Protection of Children from Sexual Offences (POCSO) Act following allegations of sexual misconduct by a...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/other/kho-kho-federation-official-booked-under-pocso-act-after-minor-player-files-sexual-misconduct-complaint-2026-12-09-1061427",
+    "time": "2026-12-09T08:40:11.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Who is Jack Clayton? Australia's new number 3 scores century vs New Zealand on Test debut",
+    "desc": "Australia handed a maiden Baggy Green to 27-year-old Queensland left-hander Jack Clayton in the opening Test against New Zealand at the Optus Stadium in Perth on Wednesday, December 9. A poor run of form led...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/who-is-jack-clayton-australia-s-new-number-3-scores-century-vs-new-zealand-on-test-debut-2026-12-09-1061425",
+    "time": "2026-12-09T08:19:18.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Suryansh Shedge joins Gujarat Titans at revised fee, Gurnoor Brar officially moves to Punjab Kings",
+    "desc": "Punjab Kings and Gujarat Titans have officially completed the trade featuring Gurnoor Brar and Suryansh Shedge. The 2022 champions have agreed to sign the Mumbai all-rounder Suryansh, who will join the Gujarat franchise with his...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/suryansh-shedge-joins-gujarat-titans-at-revised-fee-gurnoor-brar-officially-moves-to-punjab-kings-2026-12-09-1061421",
+    "time": "2026-12-09T07:45:22.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Slavia Prague embarrass Bayern Munich in Champions League; Barcelona beat Man City, United draw",
+    "desc": "Slavia Prague stunned heavyweight Bayern Munich in an eight-goal Champions League encounter at Allianz Arena. They produced a sensational 3-5 win over the hosts, recording their first away victory in the competition and ending the...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/football/slavia-prague-embarrass-bayern-munich-in-champions-league-barcelona-beat-man-city-united-draw-2026-12-09-1061418",
+    "time": "2026-12-09T07:20:54.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "When and where to watch South Africa vs India women's one-off Test live on TV and stream online?",
+    "desc": "South Africa will host India in a four-day women’s Test at St George’s Park, starting December 9. The match will mark Smriti Mandhana’s first outing as India’s Test captain. On the other hand, South Africa...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/when-and-where-to-watch-south-africa-vs-india-women-s-one-off-test-live-on-tv-and-stream-online-2026-12-09-1061414",
+    "time": "2026-12-09T06:16:57.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "When and where to watch Australia vs New Zealand Test series live in India?",
     "desc": "Australia will play their first Test against New Zealand since the Sandpapergate scandal reopened. On top of that, Australia have handed debuts to two cricketers, with Nathan Lyon dropped and Josh Hazlewood benched. The absence...",
     "img": "",
@@ -43,50 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/football/lionel-messi-opens-up-on-retirement-plans-after-six-very-difficult-months-2026-12-08-1061363",
     "time": "2026-12-08T09:44:51.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Josh Hazlewood dropped as Australia announce playing XI for first Test vs New Zealand, two debutants named",
-    "desc": "Australia have confirmed their playing XI for the first Test against New Zealand, beginning December 9 in Perth. Ace pacer Josh Hazlewood has been dropped, with Scott Boland replacing him. Now, the decision could be...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/josh-hazlewood-dropped-as-australia-announce-playing-xi-for-first-test-vs-new-zealand-two-debutants-named-2026-12-08-1061358",
-    "time": "2026-12-08T08:03:49.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Gukesh finally ends Sindarov's streak in World Chess Championship, says 'still lot of work to do'",
-    "desc": "D Gukesh kept his World Chess Championship defence alive with a crucial victory over Javokhir Sindarov in the 11th game of their 14-game contest. With that, the Uzbek now holds the lead to 6-5, with...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/gukesh-finally-ends-sindarov-s-streak-in-world-chess-championship-says-still-lot-of-work-to-do-2026-12-08-1061356",
-    "time": "2026-12-08T07:40:41.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Pat Cummins admits Australia failed to stand up for Smith, Warner and Bancroft during Sandpapergate",
-    "desc": "Pat Cummins has admitted Australia failed to provide adequate support to Cameron Bancroft, David Warner and Steve Smith during the fallout from the 2018 ball-tampering scandal. He noted that the other members of the team...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/pat-cummins-admits-australia-failed-to-stand-up-for-smith-warner-and-bancroft-during-sandpapergate-2026-12-08-1061352",
-    "time": "2026-12-08T06:45:31.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "England legend Heather Knight announces retirement from professional cricket after WBBL stint",
-    "desc": "Former England cricketer Heather Knight has announced her retirement from professional cricket after the final of the Women’s Big Bash League (WBBL). She represented Sydney Thunder in the latest season and after the summit clash,...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/england-legend-heather-knight-announces-retirement-from-professional-cricket-after-wbbl-stint-2026-12-08-1061348",
-    "time": "2026-12-08T06:15:52.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Ravichandran Ashwin backs star all-rounder to impress for India in the long term ahead of SL series",
-    "desc": "The BCCI (Board of Control for Cricket in India) recently came forward and revealed the squads for the upcoming ODI and T20I series between India and Sri Lanka. The two sides will be taking on...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/ravichandran-ashwin-backs-star-all-rounder-to-impress-for-india-in-the-long-term-ahead-of-sl-series-2026-12-07-1061320",
-    "time": "2026-12-07T13:42:28.000Z"
   }
 ];
