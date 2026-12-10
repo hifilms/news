@@ -1,6 +1,78 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Vaibhav Sooryavanshi set to create history as Bihar name 15-year-old captain for Vijay Hazare Trophy",
+    "desc": "Vaibhav Sooryavanshi has been appointed as Bihar captain for the opening two matches of the Vijay Hazare Trophy. With that, the 15-year-old is set to become the youngest player to lead a team in the...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/vaibhav-sooryavanshi-set-to-create-history-as-bihar-name-15-year-old-captain-for-vijay-hazare-trophy-2026-12-10-1061469",
+    "time": "2026-12-10T02:09:35.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Kylian Mbappe runs riot as Arsenal suffer historic defensive collapse against Real Madrid",
+    "desc": "Arsenal’s defensive resilience suffered a major setback as Kylian Mbappe inspired Real Madrid to a 4-2 victory at the Emirates Stadium in the UEFA Champions League. With the defeat, the Gunners have now extended their...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/football/kylian-mbappe-runs-riot-as-arsenal-suffer-historic-defensive-collapse-against-real-madrid-2026-12-10-1061466",
+    "time": "2026-12-10T01:45:00.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Why Delhi Capitals' late pursuit to trade Yashasvi Jaiswal in jeopardy ahead of IPL auction?",
+    "desc": "After all 10 teams submitted their retention player list to the BCCI, Delhi Capitals entered a conversation with Rajasthan Royals over a potential trade of Yashasvi Jaiswal. The two franchises met last year as well...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/why-delhi-capitals-late-pursuit-to-trade-yashasvi-jaiswal-in-jeopardy-ahead-of-ipl-auction-2026-12-10-1061463",
+    "time": "2026-12-10T01:00:05.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Rohan Bopanna appointed India's new Davis Cup captain as Rohit Rajpal calls quit after seven years",
+    "desc": "Former world No. 1 doubles player Rohan Bopanna is set to take charge of India’s Davis Cup team, with the All India Tennis Association (AITA) choosing the retired tennis star to lead the national side...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/tennis/rohan-bopanna-appointed-india-s-new-davis-cup-captain-as-rohit-rajpal-calls-quit-after-seven-years-2026-12-09-1061454",
+    "time": "2026-12-09T13:47:57.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Pat Cummins heavily booed by Perth crowd amid sandpaper saga fallout; Ricky Ponting, Justin Langer react",
+    "desc": "Australia captain Pat Cummins faced an uncomfortable reception from sections of the Perth Stadium crowd on Wednesday when he came out to bat against New Zealand in the opening Test of the series. The incident...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/pat-cummins-heavily-booed-by-perth-crowd-amid-sandpaper-saga-fallout-ricky-ponting-justin-langer-react-2026-12-09-1061449",
+    "time": "2026-12-09T13:18:46.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Ravi Shastri, Harsha Bhogle and Ashwin react to Gautam Gambhir's 'uncalled-for' comments with sarcastic jibes",
+    "desc": "Former India head coach Ravi Shastri, commentator Harsha Bhogle, and former off-spinner Ravichandran Ashwin have weighed in on the controversy triggered by Indian head coach Gautam Gambhir's recent press conference remarks targeting former players and...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/ravi-shastri-harsha-bhogle-react-to-gautam-gambhir-s-uncalled-for-comments-with-sarcastic-jibes-2026-12-09-1061446",
+    "time": "2026-12-09T12:05:05.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Lakshya Sen stuns World No. 1 Kunlavut Vitidsarn in BWF World Tour Finals, PV Sindhu begins with defeat",
+    "desc": "Lakshya Sen made an impressive start to his BWF World Tour Finals campaign in Hangzhou. He defeated Thailand’s Kunlavut Vitidsarn 10-21, 12-21 in straight games to register a significant opening victory. The Indian men’s singles player overcame...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/other/lakshya-sen-stuns-world-no-1-kunlavut-vitidsarn-in-bwf-world-tour-finals-pv-sindhu-begins-with-defeat-2026-12-09-1061441",
+    "time": "2026-12-09T10:58:49.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Sunil Gavaskar takes subtle dig at Gautam Gambhir, Sandeep Patil slams India's series draw celebration in NZ",
+    "desc": "After the Test series draw against New Zealand, multiple former cricketers such as Sunil Gavaskar, Ravi Shastri, Sanjay Manjrekar, and Aakash Chopra, among others, were extremely vocal about the team strategy. They questioned head coach...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/sunil-gavaskar-takes-subtle-dig-at-gautam-gambhir-sandeep-patil-slams-india-s-series-draw-celebration-in-new-zealand-2026-12-09-1061435",
+    "time": "2026-12-09T10:05:37.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Kho Kho Federation official booked under POCSO Act after minor player files sexual misconduct complaint",
     "desc": "The Vadodara police have registered a case against Kho Kho Federation of India (KKFI) general secretary Upkar Singh under the Protection of Children from Sexual Offences (POCSO) Act following allegations of sexual misconduct by a...",
     "img": "",
@@ -16,77 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/who-is-jack-clayton-australia-s-new-number-3-scores-century-vs-new-zealand-on-test-debut-2026-12-09-1061425",
     "time": "2026-12-09T08:19:18.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Suryansh Shedge joins Gujarat Titans at revised fee, Gurnoor Brar officially moves to Punjab Kings",
-    "desc": "Punjab Kings and Gujarat Titans have officially completed the trade featuring Gurnoor Brar and Suryansh Shedge. The 2022 champions have agreed to sign the Mumbai all-rounder Suryansh, who will join the Gujarat franchise with his...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/suryansh-shedge-joins-gujarat-titans-at-revised-fee-gurnoor-brar-officially-moves-to-punjab-kings-2026-12-09-1061421",
-    "time": "2026-12-09T07:45:22.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Slavia Prague embarrass Bayern Munich in Champions League; Barcelona beat Man City, United draw",
-    "desc": "Slavia Prague stunned heavyweight Bayern Munich in an eight-goal Champions League encounter at Allianz Arena. They produced a sensational 3-5 win over the hosts, recording their first away victory in the competition and ending the...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/slavia-prague-embarrass-bayern-munich-in-champions-league-barcelona-beat-man-city-united-draw-2026-12-09-1061418",
-    "time": "2026-12-09T07:20:54.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "When and where to watch South Africa vs India women's one-off Test live on TV and stream online?",
-    "desc": "South Africa will host India in a four-day women’s Test at St George’s Park, starting December 9. The match will mark Smriti Mandhana’s first outing as India’s Test captain. On the other hand, South Africa...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/when-and-where-to-watch-south-africa-vs-india-women-s-one-off-test-live-on-tv-and-stream-online-2026-12-09-1061414",
-    "time": "2026-12-09T06:16:57.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "When and where to watch Australia vs New Zealand Test series live in India?",
-    "desc": "Australia will play their first Test against New Zealand since the Sandpapergate scandal reopened. On top of that, Australia have handed debuts to two cricketers, with Nathan Lyon dropped and Josh Hazlewood benched. The absence...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/when-and-where-to-watch-australia-vs-new-zealand-test-series-live-in-india-2026-12-08-1061387",
-    "time": "2026-12-08T14:16:08.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Yashasvi Jaiswal unsure about future at Rajasthan Royals, waiting for answer on possible trade",
-    "desc": "Yashasvi Jaiswal is still waiting for an update from Rajasthan Royals over a potential trade. In the last few months, the Mumbai batter has been linked with Kolkata Knight Riders and Lucknow Super Giants, but...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/yashasvi-jaiswal-unsure-about-future-at-rajasthan-royals-waiting-for-answer-on-possible-trade-2026-12-08-1061377",
-    "time": "2026-12-08T12:26:27.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Aaryavir Sehwag earns maiden senior call-up, to play Vijay Hazare Trophy; Rishabh Pant to lead",
-    "desc": "After an impressive showing in the U19 Asia Cup, Aaryavir Sehwag has earned his maiden call-up to Delhi’s squad for the 2026-27 Vijay Hazare Trophy. The 19-year-old finished as the leading run-scorer of the continental...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/aaryavir-sehwag-earns-maiden-senior-call-up-to-play-vijay-hazare-trophy-rishabh-pant-to-lead-2026-12-08-1061375",
-    "time": "2026-12-08T11:33:25.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Zimbabwe appoint Courtney Walsh as head coach until T20 World Cup 2028, Dave Houghton to serve women's team",
-    "desc": "Zimbabwe Cricket has appointed two former cricketers, Courtney Walsh and Dave Houghton, as men’s and women’s head coaches, respectively. The appointments were confirmed by the board on Monday, December 7, with Walsh being handed a...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/zimbabwe-appoint-courtney-walsh-as-head-coach-until-t20-world-cup-2028-dave-houghton-to-serve-women-s-team-2026-12-08-1061369",
-    "time": "2026-12-08T10:30:32.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Lionel Messi opens up on retirement plans after 'six very difficult months'",
-    "desc": "Star footballer Lionel Messi already announced his retirement from international football earlier in the year. He is now considering his club career, but no decisions have been made. The 39-year-old is currently assessing his future...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/lionel-messi-opens-up-on-retirement-plans-after-six-very-difficult-months-2026-12-08-1061363",
-    "time": "2026-12-08T09:44:51.000Z"
   }
 ];
