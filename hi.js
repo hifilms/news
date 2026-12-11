@@ -1,6 +1,51 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Aurelien Tchouameni reveals reason behind joining Real Madrid, opens up on potential Liverpool offer",
+    "desc": "Real Madrid performed exceptionally well as the side took on Arsenal FC in the ongoing Champions League season. The two sides met at the Emirates Stadium in London for the clash on December 10th, and...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/football/aurelien-tchouameni-reveals-reason-behind-joining-real-madrid-opens-up-on-potential-liverpool-offer-2026-12-11-1061590",
+    "time": "2026-12-11T08:38:21.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Ravichandran Ashwin questions Delhi Capitals' management over release of star batter ahead of IPL 2027",
+    "desc": "The stage is set for the IPL (Indian Premier League) 2027 mini auction; the marquee event is all set to be held on December 16th in Goa. The 10 franchises will look to get the...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/ravichandran-ashwin-questions-delhi-capitals-management-over-release-of-star-batter-ahead-of-ipl-2027-2026-12-11-1061586",
+    "time": "2026-12-11T07:37:14.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Andoni Iraola provides injury update on Virgil van Dijk after side's loss to FC Porto",
+    "desc": "The Champions League 2026/27 season’s group stage is approaching its latter stages. With the teams looking to book their berth in the knockout stages of the tournament, Liverpool FC hit a roadblock. The side took...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/football/andoni-iraola-provides-injury-update-on-virgil-van-dijk-after-side-s-loss-to-fc-porto-2026-12-11-1061578",
+    "time": "2026-12-11T06:35:14.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Emilio Gay suffers injury scare during warm-up game against CSA Invitational XI ahead of Test series",
+    "desc": "In a major blow for England cricket, the side’s star opener Emilio Gay recently sustained an injury to his left hand while fielding during the second day of their sole warm-up fixture ahead of next...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/emilio-gay-suffers-injury-scares-during-warm-up-game-against-csa-invitational-xi-ahead-of-test-series-2026-12-11-1061574",
+    "time": "2026-12-11T05:49:50.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "'Could get a double-digit contract': Aakash Chopra expects star pacer to go big in IPL 2027 mini-auction",
+    "desc": "The stage is set for the IPL (Indian Premier League) 2027 mini-auction; the marquee event is slated to be held on December 16th in Goa, and all 10 franchises will look to get the best...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/could-get-a-double-digit-contract-aakash-chopra-expects-star-pacer-to-go-big-in-ipl-2027-mini-auction-2026-12-10-1061551",
+    "time": "2026-12-10T18:18:42.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Harmanpreet Kaur slams maiden Test century, joins elite list with stellar performance against SA-W",
     "desc": "India women and South Africa women continued their ongoing only Test match. The two sides met at the St George's Park, Gqeberha, on December 9th for the clash, and the game saw South Africa come...",
     "img": "",
@@ -43,50 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/football/can-fc-barcelona-go-on-to-win-the-champions-league-after-recent-win-over-man-city-former-striker-opines-2026-12-10-1061530",
     "time": "2026-12-10T12:27:14.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Corey Rocchiccioli weighs in after his maiden Test wicket, reflects on his emotions at debut",
-    "desc": "Day 2 of the ongoing first Test between Australia and New Zealand ended with New Zealand fighting back. The two sides met at the Optus Stadium in Perth for the clash from December 9th, and...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/corey-rocchiccioli-weighs-in-after-his-maiden-test-wicket-reflects-on-his-emotions-at-debut-2026-12-10-1061524",
-    "time": "2026-12-10T11:22:51.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'Came to build': Jose Mourinho reveals real reason behind joining Real Madrid",
-    "desc": "Real Madrid are enjoying a brilliant run of form; the 15-time Champions League winners put forth an exceptional performance as they dominated Arsenal FC in the ongoing Champions League group stage. It is interesting to...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/came-to-build-jose-mourinho-reveals-real-reason-behind-joining-real-madrid-2026-12-10-1061519",
-    "time": "2026-12-10T10:31:14.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Mitchell Starc becomes first bowler to register mammoth feat in WTC history",
-    "desc": "Mitchell Starc added another remarkable achievement to his international career on Wednesday, as he became the first bowler to take 250 wickets in the history of the World Test Championship. The Australian left-arm pacer reached...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/mitchell-starc-becomes-first-bowler-to-register-mammoth-feat-in-wtc-history-2026-12-10-1061512",
-    "time": "2026-12-10T09:40:35.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Matt Henry ruled out of ongoing Test vs Australia? New Zealand offer major update on Day 2",
-    "desc": "New Zealand have suffered an injury concern in the ongoing first Test against Australia as pacer Matt Henry has been diagnosed with a disc injury. However, the team management remains optimistic about his chances of...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/matt-henry-ruled-out-of-ongoing-test-vs-australia-new-zealand-offer-major-update-on-day-2-2026-12-10-1061504",
-    "time": "2026-12-10T08:11:45.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Rashid Khan questions Afghanistan's Test cricket future, urges ICC to provide WTC pathway",
-    "desc": "Afghanistan leg-spinner Rashid Khan has called on the International Cricket Council (ICC) to give greater significance to Test cricket played by nations outside the World Test Championship (WTC). The spinner expressed disappointment over Afghanistan’s limited...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/rashid-khan-questions-afghanistan-s-test-cricket-future-urges-icc-to-provide-wtc-pathway-2026-12-10-1061496",
-    "time": "2026-12-10T06:51:50.000Z"
   }
 ];
