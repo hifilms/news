@@ -1,6 +1,60 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Neeraj Chopra returns to training, begins preparations for Olympics qualifier, World Athletics Championship",
+    "desc": "Two-time Olympic medallist Neeraj Chopra has resumed training in South Africa after recovering from an ankle injury that disrupted his 2026 campaign. He has already shifted his attention to the upcoming 2027 season, where he...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/other/neeraj-chopra-returns-to-training-begins-preparations-for-olympics-qualifier-world-athletics-championship-2026-12-12-1061646",
+    "time": "2026-12-12T02:05:32.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Australia captain Mitchell Marsh invites MS Dhoni to BBL's historic Chennai opener",
+    "desc": "Defending Big Bash League (BBL) champion Perth Scorchers will take on Melbourne Renegades at the MA Chidambaram Stadium on Saturday in a landmark fixture that will take Australia’s premier domestic T20 tournament beyond the country’s...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/australia-captain-mitchell-marsh-invites-ms-dhoni-to-bbl-s-historic-chennai-opener-2026-12-12-1061644",
+    "time": "2026-12-12T01:28:31.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Former India cricketer reflects on star batter's absence in Rajasthan Royals' squad ahead of IPL 2027",
+    "desc": "The IPL (Indian Premier League) 2027 mini auction is all set to be held in Goa on December 16th. The marquee event will see the 10 franchises battle it out to bring home the best...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-reflects-on-star-batter-s-absence-in-rajasthan-royals-squad-ahead-of-ipl-2027-2026-12-11-1061626",
+    "time": "2026-12-11T13:45:45.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Lakshya Sen defeats world champion Alex Lanier, secures semi-final spot at BWF World Tour Finals 2026",
+    "desc": "Lakshya Sen has continued his brilliant run of form and made his way to the semi-finals of the BWF World Tour Finals 2026. The star shuttler took on world champion Alex Lanier in the group...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/other/lakshya-sen-defeats-world-champion-alex-lanier-secures-semi-final-spot-at-bwf-world-tour-finals-2026-2026-12-11-1061616",
+    "time": "2026-12-11T12:17:09.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "India women script history, register highest-ever innings total in South Africa in only Test",
+    "desc": "India women put forth a marvellous performance as they took on South Africa women in the only Test of the ongoing multi-format series. The two sides met at St George's Park, Gqeberha from December 9th,...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/india-women-script-history-register-highest-ever-innings-total-in-south-africa-in-only-test-2026-12-11-1061609",
+    "time": "2026-12-11T11:12:18.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Nathan Lyon weighs in on upcoming Border-Gavaskar Trophy 2027, opens up difficulty of the tour",
+    "desc": "The stage is set for the upcoming 2027 Border-Gavaskar Trophy. India will be taking on Australia across five Test matches, with the first Test slated to begin from January 21st in Nagpur. The two sides...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/nathan-lyon-weighs-in-on-upcoming-border-gavaskar-trophy-2027-opens-up-difficulty-of-the-tour-2026-12-11-1061599",
+    "time": "2026-12-11T09:57:01.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Aurelien Tchouameni reveals reason behind joining Real Madrid, opens up on potential Liverpool offer",
     "desc": "Real Madrid performed exceptionally well as the side took on Arsenal FC in the ongoing Champions League season. The two sides met at the Emirates Stadium in London for the clash on December 10th, and...",
     "img": "",
@@ -34,59 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/emilio-gay-suffers-injury-scares-during-warm-up-game-against-csa-invitational-xi-ahead-of-test-series-2026-12-11-1061574",
     "time": "2026-12-11T05:49:50.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'Could get a double-digit contract': Aakash Chopra expects star pacer to go big in IPL 2027 mini-auction",
-    "desc": "The stage is set for the IPL (Indian Premier League) 2027 mini-auction; the marquee event is slated to be held on December 16th in Goa, and all 10 franchises will look to get the best...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/could-get-a-double-digit-contract-aakash-chopra-expects-star-pacer-to-go-big-in-ipl-2027-mini-auction-2026-12-10-1061551",
-    "time": "2026-12-10T18:18:42.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Harmanpreet Kaur slams maiden Test century, joins elite list with stellar performance against SA-W",
-    "desc": "India women and South Africa women continued their ongoing only Test match. The two sides met at the St George's Park, Gqeberha, on December 9th for the clash, and the game saw South Africa come...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/harmanpreet-kaur-slams-maiden-test-century-joins-elite-list-with-stellar-performance-against-sa-w-2026-12-10-1061549",
-    "time": "2026-12-10T17:22:33.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'In a very good place': Kuldeep Yadav reflects on his preparation for upcoming Border-Gavaskar Trophy 2027",
-    "desc": "The stage is set for the upcoming edition of the BGT (Border-Gavaskar Trophy) 2027. India and Australia are all set to take on each other across five Test matches, with the first Test starting from...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/in-a-very-good-place-kuldeep-yadav-reflects-on-his-preparation-for-upcoming-border-gavaskar-trophy-2027-2026-12-10-1061545",
-    "time": "2026-12-10T15:40:11.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "WFI suspends Vinesh Phogat for six months as comeback plans take major hit",
-    "desc": "In a major development, star Indian wrestler Vinesh Phogat has been handed a six-month suspension by the WFI (Wrestling Federation of India) as her hopes of making a comeback on the biggest stage take a...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/other/wfi-suspends-vinesh-phogat-for-six-months-as-comeback-plans-take-major-hit-2026-12-10-1061541",
-    "time": "2026-12-10T14:34:02.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "'Like-for-like replacement': Former India cricketer backs Shai Hope to attract huge sum at IPL 2027 auction",
-    "desc": "The stage is set for the IPL 2027 mini-auction; the 10 franchises will be looking to get the best players in their squad ahead of the 20th edition of the IPL, and some of the...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-backs-shai-hope-to-attract-huge-sum-at-ipl-2027-auction-2026-12-10-1061537",
-    "time": "2026-12-10T13:43:17.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Can FC Barcelona go on to win the Champions League after recent win over Man City? Former striker opines",
-    "desc": "The ongoing Champions League 2026/27 campaign is approaching its latter stages. Some of the biggest teams in world football are performing brilliantly, whereas some are suffering in the wrong end of the standings. With just...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/can-fc-barcelona-go-on-to-win-the-champions-league-after-recent-win-over-man-city-former-striker-opines-2026-12-10-1061530",
-    "time": "2026-12-10T12:27:14.000Z"
   }
 ];
