@@ -1,92 +1,92 @@
 const newsData_hi = [
   {
     "cat": "Sports",
-    "title": "Neeraj Chopra returns to training, begins preparations for Olympics qualifier, World Athletics Championship",
-    "desc": "Two-time Olympic medallist Neeraj Chopra has resumed training in South Africa after recovering from an ankle injury that disrupted his 2026 campaign. He has already shifted his attention to the upcoming 2027 season, where he...",
+    "title": "India vs Sri Lanka, 1st ODI pitch report, how will surface in Visakhapatnam play?",
+    "desc": "India and Sri Lanka are all set to take on each other in the first of three ODIs. The two sides will meet at the ACA-VDCA Stadium in Visakhapatnam on December 13th. Both sides will...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/other/neeraj-chopra-returns-to-training-begins-preparations-for-olympics-qualifier-world-athletics-championship-2026-12-12-1061646",
-    "time": "2026-12-12T02:05:32.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/india-vs-sri-lanka-1st-odi-pitch-report-how-will-surface-in-visakhapatnam-play-2026-12-12-1061703",
+    "time": "2026-12-12T17:36:04.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Australia captain Mitchell Marsh invites MS Dhoni to BBL's historic Chennai opener",
-    "desc": "Defending Big Bash League (BBL) champion Perth Scorchers will take on Melbourne Renegades at the MA Chidambaram Stadium on Saturday in a landmark fixture that will take Australia’s premier domestic T20 tournament beyond the country’s...",
+    "title": "Former India cricketer gives his take on India's middle order after Shreyas Iyer gets dropped ahead of SL ODIs",
+    "desc": "India and Sri Lanka are all set to take on each other in a multi-format series. The two sides will take on each other across three ODIs and three T20I matches; with the first ODI...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/australia-captain-mitchell-marsh-invites-ms-dhoni-to-bbl-s-historic-chennai-opener-2026-12-12-1061644",
-    "time": "2026-12-12T01:28:31.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-gives-his-take-on-india-s-middle-order-after-shreyas-iyer-gets-dropped-ahead-of-sl-odis-2026-12-12-1061700",
+    "time": "2026-12-12T17:04:13.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Former India cricketer reflects on star batter's absence in Rajasthan Royals' squad ahead of IPL 2027",
-    "desc": "The IPL (Indian Premier League) 2027 mini auction is all set to be held in Goa on December 16th. The marquee event will see the 10 franchises battle it out to bring home the best...",
+    "title": "Mauricio Pochettino reveals Manchester United's transfer strategy ahead of winter transfer window",
+    "desc": "Manchester United are all set to take on Crystal Palace in their next Premier League clash. The two sides will take on each other at Selhurst Park on December 14th, and both sides will look...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-reflects-on-star-batter-s-absence-in-rajasthan-royals-squad-ahead-of-ipl-2027-2026-12-11-1061626",
-    "time": "2026-12-11T13:45:45.000Z"
+    "url": "https://www.indiatvnews.com/sports/football/mauricio-pochettino-reveals-manchester-united-s-transfer-strategy-ahead-of-winter-transfer-window-2026-12-12-1061695",
+    "time": "2026-12-12T16:26:50.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Lakshya Sen defeats world champion Alex Lanier, secures semi-final spot at BWF World Tour Finals 2026",
-    "desc": "Lakshya Sen has continued his brilliant run of form and made his way to the semi-finals of the BWF World Tour Finals 2026. The star shuttler took on world champion Alex Lanier in the group...",
+    "title": "Can Shai Hope trigger a bidding battle at the IPL 2027 mini auction? Former cricketer opines",
+    "desc": "The stage is set for the IPL (Indian Premier League) 2027 mini auction; the marquee event is all set to be held on December 16th in Goa; the 10 franchises will look to put in...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/other/lakshya-sen-defeats-world-champion-alex-lanier-secures-semi-final-spot-at-bwf-world-tour-finals-2026-2026-12-11-1061616",
-    "time": "2026-12-11T12:17:09.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/can-shai-hope-trigger-a-bidding-battle-at-the-ipl-2027-mini-auction-former-cricketer-opines-2026-12-12-1061691",
+    "time": "2026-12-12T15:11:56.000Z"
   },
   {
     "cat": "Sports",
-    "title": "India women script history, register highest-ever innings total in South Africa in only Test",
-    "desc": "India women put forth a marvellous performance as they took on South Africa women in the only Test of the ongoing multi-format series. The two sides met at St George's Park, Gqeberha from December 9th,...",
+    "title": "Shubman Gill comes to Rohit Sharma's defence as India gear up for Sri Lanka series",
+    "desc": "India and Sri Lanka are all set to take on each other in a multi-format series; the two sides are slated to take on each other across three ODIs and three T20I matches. The first...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/india-women-script-history-register-highest-ever-innings-total-in-south-africa-in-only-test-2026-12-11-1061609",
-    "time": "2026-12-11T11:12:18.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/shubman-gill-comes-to-rohit-sharma-s-defence-as-india-gear-up-for-sri-lanka-series-2026-12-12-1061686",
+    "time": "2026-12-12T14:00:27.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Nathan Lyon weighs in on upcoming Border-Gavaskar Trophy 2027, opens up difficulty of the tour",
-    "desc": "The stage is set for the upcoming 2027 Border-Gavaskar Trophy. India will be taking on Australia across five Test matches, with the first Test slated to begin from January 21st in Nagpur. The two sides...",
+    "title": "Shreyas Iyer dropped, Ishan Kishan to bat at number four ahead of first SL ODI",
+    "desc": "The stage is set for the upcoming multi-format series between India and Sri Lanka. The two sides will meet across three ODIs and three T20Is, with the series kicking off with the ODI leg, and...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/nathan-lyon-weighs-in-on-upcoming-border-gavaskar-trophy-2027-opens-up-difficulty-of-the-tour-2026-12-11-1061599",
-    "time": "2026-12-11T09:57:01.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/shreyas-iyer-dropped-ishan-kishan-to-bat-at-number-four-ahead-of-first-sl-odi-2026-12-12-1061682",
+    "time": "2026-12-12T12:50:34.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Aurelien Tchouameni reveals reason behind joining Real Madrid, opens up on potential Liverpool offer",
-    "desc": "Real Madrid performed exceptionally well as the side took on Arsenal FC in the ongoing Champions League season. The two sides met at the Emirates Stadium in London for the clash on December 10th, and...",
+    "title": "Lungi Ngidi ruled out of first Test against England due to illness, Dane Paterson gets added as cover",
+    "desc": "In a major blow for CSA (Cricket South Africa), star pacer Lungi Ngidi has been ruled out of the upcoming first Test against England. It is interesting to note that England and South Africa are...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/aurelien-tchouameni-reveals-reason-behind-joining-real-madrid-opens-up-on-potential-liverpool-offer-2026-12-11-1061590",
-    "time": "2026-12-11T08:38:21.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/lungi-ngidi-ruled-out-of-first-test-against-england-due-to-illness-dane-paterson-gets-added-as-cover-2026-12-12-1061675",
+    "time": "2026-12-12T11:43:09.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Ravichandran Ashwin questions Delhi Capitals' management over release of star batter ahead of IPL 2027",
-    "desc": "The stage is set for the IPL (Indian Premier League) 2027 mini auction; the marquee event is all set to be held on December 16th in Goa. The 10 franchises will look to get the...",
+    "title": "Where to watch Melbourne vs Perth BBL 2026-27 opener in Chennai live on TV and stream online in India?",
+    "desc": "The Big Bash League will make its maiden appearance in India on Saturday as Melbourne Renegades host defending champions Perth Scorchers at the MA Chidambaram Stadium in Chennai. The opening fixture of the 2026-27 season...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/ravichandran-ashwin-questions-delhi-capitals-management-over-release-of-star-batter-ahead-of-ipl-2027-2026-12-11-1061586",
-    "time": "2026-12-11T07:37:14.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/where-to-watch-melbourne-vs-perth-bbl-2026-27-opener-in-chennai-live-on-tv-and-stream-online-in-india-2026-12-12-1061669",
+    "time": "2026-12-12T07:43:50.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Andoni Iraola provides injury update on Virgil van Dijk after side's loss to FC Porto",
-    "desc": "The Champions League 2026/27 season’s group stage is approaching its latter stages. With the teams looking to book their berth in the knockout stages of the tournament, Liverpool FC hit a roadblock. The side took...",
+    "title": "Virat Kohli eyes multiple records against Sri Lanka as countdown to 100 international centuries continues",
+    "desc": "Star India batter Virat Kohli will have several significant milestones within reach when India face Sri Lanka in their three-match ODI series, starting December 13 in Visakhapatnam. Currently, the 38-year-old is tied with legendary cricketer...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/andoni-iraola-provides-injury-update-on-virgil-van-dijk-after-side-s-loss-to-fc-porto-2026-12-11-1061578",
-    "time": "2026-12-11T06:35:14.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/virat-kohli-eyes-multiple-records-against-sri-lanka-as-countdown-to-100-international-centuries-continues-2026-12-12-1061664",
+    "time": "2026-12-12T06:36:29.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Emilio Gay suffers injury scare during warm-up game against CSA Invitational XI ahead of Test series",
-    "desc": "In a major blow for England cricket, the side’s star opener Emilio Gay recently sustained an injury to his left hand while fielding during the second day of their sole warm-up fixture ahead of next...",
+    "title": "Australia spinner Corey Rocchiccioli, who replaced Nathan Lyon, suffers injury scare; taken for scans",
+    "desc": "Australia’s bowling resources can face another concern ahead of the second Test against New Zealand after debutant spinner Corey Rocchiccioli was sent for medical scans following an injury to his right index finger at Perth...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/emilio-gay-suffers-injury-scares-during-warm-up-game-against-csa-invitational-xi-ahead-of-test-series-2026-12-11-1061574",
-    "time": "2026-12-11T05:49:50.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/australia-spinner-corey-rocchiccioli-who-replaced-nathan-lyon-suffers-injury-scare-taken-for-scans-2026-12-12-1061658",
+    "time": "2026-12-12T05:08:18.000Z"
   }
 ];
