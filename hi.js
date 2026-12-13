@@ -1,6 +1,15 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "When and where to watch India vs Sri Lanka, 1st ODI on TV for free and stream online?",
+    "desc": "The stage is set for the first ODI of the upcoming series between India and Sri Lanka. The two sides are slated to meet at the ACA-VDCA Stadium in Visakhapatnam on December 13th. Both sides...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/when-and-where-to-watch-india-vs-sri-lanka-1st-odi-on-tv-for-free-and-stream-online-2026-12-12-1061705",
+    "time": "2026-12-12T18:25:32.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "India vs Sri Lanka, 1st ODI pitch report, how will surface in Visakhapatnam play?",
     "desc": "India and Sri Lanka are all set to take on each other in the first of three ODIs. The two sides will meet at the ACA-VDCA Stadium in Visakhapatnam on December 13th. Both sides will...",
     "img": "",
@@ -79,14 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/virat-kohli-eyes-multiple-records-against-sri-lanka-as-countdown-to-100-international-centuries-continues-2026-12-12-1061664",
     "time": "2026-12-12T06:36:29.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Australia spinner Corey Rocchiccioli, who replaced Nathan Lyon, suffers injury scare; taken for scans",
-    "desc": "Australia’s bowling resources can face another concern ahead of the second Test against New Zealand after debutant spinner Corey Rocchiccioli was sent for medical scans following an injury to his right index finger at Perth...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/australia-spinner-corey-rocchiccioli-who-replaced-nathan-lyon-suffers-injury-scare-taken-for-scans-2026-12-12-1061658",
-    "time": "2026-12-12T05:08:18.000Z"
   }
 ];
