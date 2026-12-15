@@ -1,92 +1,92 @@
 const newsData_hi = [
   {
     "cat": "Sports",
-    "title": "Sanjay Manjrekar demands stricter punishment for Gautam Gambhir after NZ presser controversy",
-    "desc": "Former India cricketer Sanjay Manjrekar has come forward and asked for a stricter punishment for team India head coach Gautam Gambhir. It is worth noting that Gambhir has been in the limelight for his recent...",
+    "title": "Former India cricketer questions India's bowling attack after first ODI defeat against SL",
+    "desc": "India and Sri Lanka kicked off their multi-format series by taking on each other in the first ODI of the series. The two sides met in the first ODI of the series at the ACA-VDCA...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/sanjay-manjrekar-demands-stricter-punishment-for-gautam-gambhir-after-nz-presser-controversy-2026-12-14-1061850",
-    "time": "2026-12-14T13:16:40.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/former-india-cricketer-questions-india-s-bowling-attack-after-first-odi-defeat-against-sl-2026-12-15-1061960",
+    "time": "2026-12-15T15:09:50.000Z"
   },
   {
     "cat": "Sports",
-    "title": "BCCI breaks silence on new media rules following controversy surrounding Gautam Gambhir",
-    "desc": "The BCCI (Board of Control for Cricket in India) recently came forward and issued a 20-point media guideline after the recent controversial press conference done by head coach Gautam Gambhir. The head coach came forward...",
+    "title": "Praful Patel to return as AIFF president after Kalyan Chaubey's withdrawal from candidature",
+    "desc": "In a major development, former Union Minister Praful Patel is all set to make his return as the AIFF (All India Football Federation) president, as he remained the lone candidate for the role. The development...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/bcci-breaks-silence-on-new-media-rules-following-controversy-surrounding-gautam-gambhir-2026-12-14-1061842",
-    "time": "2026-12-14T11:42:48.000Z"
+    "url": "https://www.indiatvnews.com/sports/football/praful-patel-to-return-as-aiff-president-after-kalyan-chaubey-s-withdrawal-from-candidature-2026-12-15-1061955",
+    "time": "2026-12-15T13:52:28.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Vaibhav Sooryavanshi smashes 41-ball century against Tamil Nadu in Vijay Hazare Trophy opener",
-    "desc": "Star India batter Vaibhav Sooryavanshi has continued his red-hot form and smacked a 41-ball century against Tamil Nadu in the opening clash of the VHT (Vijay Hazare Trophy) 2026-27; it is interesting to note that...",
+    "title": "Mohammed Kaif questions Shubman Gill's captaincy credentials after first ODI defeat against Sri Lanka",
+    "desc": "The Indian team succumbed to a loss in the first ODI of the ongoing series against Sri Lanka. The two sides met at the ACA-VDCA Stadium in Vizag on December 13th, and it was Sri...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/vaibhav-sooryavanshi-smashes-41-ball-century-against-tamil-nadu-in-vijay-hazare-trophy-opener-2026-12-14-1061837",
-    "time": "2026-12-14T11:21:03.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/mohammed-kaif-questions-shubman-gill-s-captaincy-credentials-after-first-odi-defeat-against-sri-lanka-2026-12-15-1061943",
+    "time": "2026-12-15T12:02:40.000Z"
   },
   {
     "cat": "Sports",
-    "title": "KL Rahul replaces Axar Patel as Delhi Capitals captain ahead of IPL 2027",
-    "desc": "In a major development, IPL (Indian Premier League) franchise Delhi Capitals has come forward and named star India batter KL Rahul as their new captain for the IPL 2027 season. KL Rahul will be replacing...",
+    "title": "Marcus Stoinis ruled out of BBL 16 ahead of Melbourne Stars' season opener",
+    "desc": "In a major blow to the BBL (Big Bash League) franchise Melbourne Stars, the side’s star all-rounder Marcus Stoinis has been ruled out for the entire tournament ahead of the team's season opener. A further...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/kl-rahul-named-delhi-capitals-captain-ahead-of-ipl-2027-replaces-axar-patel-in-the-role-2026-12-14-1061828",
-    "time": "2026-12-14T10:04:15.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/marcus-stoinis-ruled-out-of-bbl-16-ahead-of-melbourne-stars-season-opener-2026-12-15-1061941",
+    "time": "2026-12-15T11:21:36.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Ajinkya Rahane backs India bowlers despite subpar show in first ODI against Sri Lanka",
-    "desc": "The Indian team succumbed to a hefty loss in the first ODI of the ongoing series against Sri Lanka. The two sides met at the ACA-VDCA Stadium in Visakhapatnam on December 13th, and it was...",
+    "title": "Jonathan Trott officially takes charge as Bangladesh head coach after Phil Simmons' exit",
+    "desc": "The BCB (Bangladesh Cricket Board) has come forward and announced that Jonathan Trott has officially taken over as the head coach of Bangladesh men’s cricket team after the exit of Phil Simmons. It is worth...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/ajinkya-rahane-backs-india-bowlers-despite-subpar-show-in-first-odi-against-sri-lanka-2026-12-14-1061824",
-    "time": "2026-12-14T09:46:18.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/jonathan-trott-officially-takes-charge-as-bangladesh-head-coach-after-phil-simmons-exit-2026-12-15-1061932",
+    "time": "2026-12-15T10:31:32.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Jake Fraser-McGurk pulls out of IPL 2027 mini auction",
-    "desc": "In the ever-increasing list of players pulling out of the upcoming IPL (Indian Premier League) 2027, Australian batter Jake Fraser-McGurk has joined the list. After the retirement of Marco Jansen and Mitchell Marsh from the...",
+    "title": "Kwena Maphaka targets greater consistency in upcoming SA20 season with Durban's Super Giants",
+    "desc": "South African fast bowler Kwena Maphaka is looking to establish himself as a reliable option in pressure situations as he prepares to represent Durban’s Super Giants in the upcoming SA20 season. The left-arm pacer believes...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/jake-fraser-mcgurk-pulls-out-of-ipl-2027-mini-auction-2026-12-14-1061816",
-    "time": "2026-12-14T08:33:55.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/kwena-maphaka-targets-greater-consistency-in-upcoming-sa20-season-with-durban-s-super-giants-2026-12-15-1061926",
+    "time": "2026-12-15T09:38:29.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Mauricio Pochettino reacts as things go from bad to worse for Manchester United after eight losses",
-    "desc": "Manchester United’s Premier League campaign continues to take a hit as the side recently lost their bottom-of-the-table clash against Crystal Palace. It is worth noting that Manchester United took on Palace at Selhurst Park on...",
+    "title": "Afghanistan Cricket Board threatens to withhold NOCs for The Hundred over ECB's APL decision",
+    "desc": "The Afghanistan Cricket Board (ACB) has warned that it could prevent its players from participating in The Hundred if the England and Wales Cricket Board (ECB) continues to deny English cricketers permission to feature in...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/football/mauricio-pochettino-reacts-as-things-go-from-bad-to-worse-for-manchester-united-after-eight-losses-2026-12-14-1061809",
-    "time": "2026-12-14T07:36:48.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/afghanistan-cricket-board-threatens-to-withhold-nocs-for-the-hundred-over-ecb-s-apl-decision-2026-12-15-1061922",
+    "time": "2026-12-15T08:42:24.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Vaibhav Sooryavanshi scripts history, becomes youngest captain in List A cricket history",
-    "desc": "In a major moment for star India youngster Vaibhav Sooryavanshi, the 15-year-old has once again scripted history, becoming the youngest captain in List A cricket history. It is interesting to note that Vaibhav achieved the...",
+    "title": "BCCI secretary Devajit Saikia questions professionalism of Mitchell Marsh, Marco Jansen after IPL withdrawals",
+    "desc": "BCCI secretary Devajit Saikia has criticised Mitchell Marsh and Marco Jansen for pulling out of their Indian Premier League commitments after the retention deadline. He accused the overseas players of failing to honour existing agreements...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/vaibhav-sooryavanshi-scripts-history-becomes-youngest-captain-in-list-a-cricket-history-2026-12-14-1061802",
-    "time": "2026-12-14T06:27:42.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/bcci-secretary-devajit-saikia-questions-professionalism-of-mitchell-marsh-marco-jansen-after-ipl-withdrawals-2026-12-15-1061910",
+    "time": "2026-12-15T07:20:49.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Kusal Mendis points out where Sri Lanka excelled after first ODI win over India",
-    "desc": "The first ODI of the ongoing series between India and Sri Lanka saw the two sides meet at the ACA-VDCA Stadium in Visakhapatnam on December 13th. The clash saw India come in to bat first...",
+    "title": "Australia planning to bench captain Pat Cummins for second Test vs New Zealand in Adelaide",
+    "desc": "Australia could make a significant change to their bowling combination for the second Test against New Zealand in Adelaide. Captain Pat Cummins can potentially be rested for the match following a demanding opening Test in...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/kusal-mendis-points-out-where-sri-lanka-excelled-after-first-odi-win-over-india-2026-12-14-1061798",
-    "time": "2026-12-14T05:51:27.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/australia-planning-to-bench-captain-pat-cummins-for-second-test-vs-new-zealand-in-adelaide-2026-12-15-1061895",
+    "time": "2026-12-15T05:15:37.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Virat Kohli and Rohit Sharma's historic streak ends as Sri Lanka crush India in first ODI",
-    "desc": "Despite centuries from both Rohit Sharma and Virat Kohli, Sri Lanka registered a historic six-wicket victory over India in the opening ODI in Visakhapatnam. The visitors chased down a target of 341 with 47 deliveries...",
+    "title": "PSL's Multan Sultans offer Harry Brook whopping Rs 92 crore for multi-year deal, ECB rejects proposal",
+    "desc": "Pakistan Super League franchise Multan Sultans have offered Harry Brook a whopping multi-year contract worth $10 million (over Rs 92 crore). However, the England and Wales Cricket Board rejected his request to explore a potential...",
     "img": "",
     "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/virat-kohli-and-rohit-sharma-s-historic-streak-ends-as-sri-lanka-crush-india-in-first-odi-2026-12-13-1061775",
-    "time": "2026-12-13T18:15:14.000Z"
+    "url": "https://www.indiatvnews.com/sports/cricket/psl-s-multan-sultans-offer-harry-brook-whopping-rs-92-crore-for-multi-year-deal-ecb-rejects-proposal-2026-12-15-1061890",
+    "time": "2026-12-15T03:55:39.000Z"
   }
 ];
