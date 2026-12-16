@@ -1,111 +1,588 @@
 const newsData_en = [
   {
     "cat": "Politics",
-    "title": "Hyderabad may take a hit as water supply from Singur, Manjeera reservoirs halt likely from January first week",
-    "desc": "Hyderabad Water Board MD discusses with officials ways to conserve available water, cut down wastage, plug leaks, map alternative sources, use grey water from STPs for landscaping, construction and other works which do not need potable water",
-    "img": "https://th-i.thgim.com/public/incoming/hxwq4t/article71821161.ece/alternates/LANDSCAPE_1200/_DSC5950.JPG",
+    "title": "Punjab Congress leader shot dead in Chandigarh, puts Punjab, Chandigarh’s poor law and order in spotlight",
+    "desc": "The ruling Aam Aadmi Party (AAP) government has already come under heavy fire from the Opposition parties over the poor law and order and gangsterism issues ahead of the Assembly election in Punjab, which is just a few months away",
+    "img": "https://th-i.thgim.com/public/news/national/14vy9v/article71822499.ece/alternates/LANDSCAPE_1200/kamal%20kishore.jpeg",
     "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/cities/Hyderabad/water-supply-from-singur-manjeera-reservoirs-may-halt-from-january-first-week-hyderabad-water-board-md/article71819818.ece",
-    "time": "2026-12-16T07:59:33.000Z"
+    "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece",
+    "time": "2026-12-16T18:53:12.000Z"
   },
   {
-    "cat": "Sports",
-    "title": "'Stokes is an option for us to lead KKR': Doeschate drops captaincy hint",
-    "desc": "KKR Head of Cricket Ryan ten Doeschate has hinted that Ben Stokes could captain the team in IPL 2027 after signing him for ₹14 crore. He confirmed Stokes' fitness and availability for the full season. Meanwhile, Mumbai Indians made auction history by buying Matheesha Pathirana for ₹28 crore, although the Sri Lankan will receive only ₹18 crore under BCCI rules.",
-    "img": "https://static.toiimg.com/photo/msid-136782266,imgsize-40986.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ben-stokes-is-an-option-for-us-to-lead-kkr-head-of-cricket-ryan-ten-doeschate-drops-captaincy-hint-after-rs-14-crore-signing/articleshow/136781916.cms",
-    "time": "2026-12-16T07:50:12.000Z"
+    "cat": "Politics",
+    "title": "Karnataka seeks fair allocation of water to drought-prone areas under river linking projects",
+    "desc": "Karnataka has made a fervent plea to the Centre to ensure a fair allocation of water to drought-prone regions under the proposed river-linking projects as Karnataka has the largest extent of drought-prone land in the country next only to Rajasthan",
+    "img": "https://th-i.thgim.com/public/incoming/v5rs9j/article71824382.ece/alternates/LANDSCAPE_1200/TH07-KDR-PointiGKTGKP79E.3.jpg.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/karnataka/karnataka-seeksfair-allocation-of-water-to-drought-prone-areas-under-river-linking-projects/article71824109.ece",
+    "time": "2026-12-16T18:05:25.000Z"
   },
   {
-    "cat": "Sports",
-    "title": "Pathirana's Rs 28 deal reshapes the list",
-    "desc": "Pathirana’s Rs 28 crore deal with Mumbai Indians set a new IPL auction record in 2027, moving him past Rishabh Pant, whose Rs 27 crore price tag came when Lucknow Super Giants signed him. Shreyas Iyer ranked third at Rs 26.75 crore after Punjab Kings bought him in 2025. Cameron Green and Mitchell Starc followed, while Pathirana had previously joined Kolkata for Rs 18 crore in 2026.",
-    "img": "https://static.toiimg.com/photo/msid-136782118,imgsize-676400.cms",
+    "cat": "Politics",
+    "title": "Parliament panel not for legalising cryptocurrencies but wants government to take measures to protect investors",
+    "desc": "A parliamentary finance committee has rejected legalising virtual digital assets, citing regulatory concerns and the need to strengthen India’s mechanisms. It plans to urge protections for existing investors and examine requiring offshore platforms serving Indians to establish physical presence. The draft report highlights gaps in asset recovery, including Rs 14,000 crore attached, seized or frozen across 360 cybercrime cases. It also notes only Rs 1.",
+    "img": "https://static.toiimg.com/photo/msid-136799850,imgsize-212404.cms",
     "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/top-10-highest-bids-in-ipl-auction-history-matheesha-pathiranas-rs-28-crore-deal-reshapes-the-list/articleshow/136781904.cms",
-    "time": "2026-12-16T07:48:40.000Z"
+    "url": "https://timesofindia.indiatimes.com/india/parliament-panel-not-for-legalising-cryptocurrencies-but-wants-government-to-take-measures-to-protect-investors/articleshow/136798927.cms",
+    "time": "2026-12-16T17:58:51.000Z"
   },
   {
     "cat": "Entertainment",
-    "title": "Akshay Kumar's 'Samuk' promo to play in theatres with 'Avengers'",
-    "desc": "Doomsday. The film arrives in cinemas on December 17, with paid previews a day earlier. Directed by Kanishk Varma, Samuk stars Rukmini Maitra and an ensemble cast, using practical techniques to tell a story about an extraterrestrial threat. It is slated for worldwide release on May 28, 2027, and could signal Kumar’s comeback.",
-    "img": "https://static.toiimg.com/photo/msid-136781939,imgsize-214870.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-and-vipul-amrutlal-shahs-samuk-first-look-promo-to-play-in-theatres-with-avengers-doomsday-reports/articleshow/136781871.cms",
-    "time": "2026-12-16T07:41:47.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Full list of sold and unsold players for all teams",
-    "desc": "Kolkata Knight Riders (KKR) made one of the biggest moves of the auction by signing former England Test captain Ben Stokes for Rs 14 crore. Sunrisers Hyderabad and Chennai Super Kings also strengthened their squads by picking Shimron Hetmyer and Nathan Smith respectively.",
-    "img": "https://static.toiimg.com/photo/msid-136781886,imgsize-40986.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-auction-2027-full-list-of-sold-and-unsold-players-for-all-teams/articleshow/136781606.cms",
-    "time": "2026-12-16T07:39:02.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "'Has security cover become a status symbol?' SC asks as Abhishek Banerjee challenges Z+ security downgrade",
-    "desc": "The Supreme Court said politician security had become a status symbol while hearing Abhishek Banerjee’s plea. The bench sought details of the December 12 convoy attack for West Bengal’s counsel and suggested Banerjee approach the Calcutta High Court, allowing the matter to return to the Supreme Court if needed. He challenged his protection’s reduction from Z-plus to X, citing threats and alleging BJP supporters attacked his convoy near Joka.",
-    "img": "https://static.toiimg.com/photo/msid-136781794,imgsize-122939.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/india/has-security-cover-become-a-status-symbol-sc-asks-as-abhishek-banerjee-challenges-z-security-downgrade/articleshow/136781618.cms",
-    "time": "2026-12-16T07:35:45.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "CRPF withdraws order seeking caste details of Republic Day medal nominees",
-    "desc": "A fresh directive was issued to cancel the earlier message from December 12; the latest communication removes the requirement for caste details of jawans and officers, a move that attracted considerable attention and controversy on social media and elsewhere, officials told",
-    "img": "https://th-i.thgim.com/public/news/national/jnrdgb/article71821547.ece/alternates/LANDSCAPE_1200/crpf.jpg",
+    "title": "IFFK 2026",
+    "desc": "Norwegian-Kurdish director Halkawt Mustafa’s war drama No Paradise If You Are Killed by a Woman, screened in the World Cinema section at the 31st IFFK, follows sniper Vian in war-torn Mosul as she searches for her sister, Helin, amid ISIS atrocities",
+    "img": "https://th-i.thgim.com/public/incoming/bqf796/article71823205.ece/alternates/LANDSCAPE_1200/NO%20PARADISE%20IF%20YOU%20ARE%20KILLED%20BY%20A%20WOMAN.jpg",
     "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/crpf-withdraws-order-seeking-caste-details-of-republic-day-medal-nominees/article71821504.ece",
-    "time": "2026-12-16T07:34:29.000Z"
+    "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-no-paradise-if-you-are-killed-by-a-woman-movie-review/article71823012.ece",
+    "time": "2026-12-16T17:55:22.000Z"
   },
   {
     "cat": "Politics",
-    "title": "Tribal unrest in Chhattisgarh over State Govt.’s ‘indifference’ poses a growing challenge for BJP",
-    "desc": "What worries the BJP is that the anger which spilled onto the streets of Nava Raipur on Tuesday (December 15, 2026) afternoon is concentrated in the belt where its gains were thinnest in the 2023 election",
-    "img": "https://th-i.thgim.com/public/incoming/8zi6mp/article71821299.ece/alternates/LANDSCAPE_1200/TH15-Shubhomoy-GE3GUG913.3.jpg.jpg",
+    "title": "US-based Cow Group plans investment in crisis-hit SpiceJet, to submit expression of interest by December 18",
+    "desc": "Cow Group plans to submit an expression of interest in SpiceJet by December 18, 2026, founder Laxmi Prasad Palaypu said. The group will also notify India’s aviation ministry and DGCA. Its proposal aims to support SpiceJet’s revival through restructuring. The airline suspended flights until December 31 as its market share fell to 1%. Trading was suspended over missed reports, and the board approved Rs 5,500 crore in fundraising.",
+    "img": "https://static.toiimg.com/photo/msid-136799696,imgsize-63885.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/us-based-cow-group-plans-investment-in-crisis-hit-spicejet-to-submit-expression-of-interest-by-december-18/articleshow/136799622.cms",
+    "time": "2026-12-16T17:48:04.000Z"
+  },
+  {
+    "cat": "World",
+    "title": "World leaders chart own course, expose rifts with Trump at G-20",
+    "desc": "Canada, Brazil and Mexico announce plans for closer cooperation on trade and critical minerals; leaders criticise G-20 agenda for ignoring climate change; Finland seeks safeguards on AI technology; Trump and Xi hold talks over private dinner",
+    "img": "https://th-i.thgim.com/public/incoming/pnxgzd/article71824400.ece/alternates/LANDSCAPE_1200/20261216028L.jpg",
     "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/chhattisgarh/tribal-unrest-in-chhattisgarh-over-state-govts-indifference-poses-a-growing-challenge-for-bjp/article71821245.ece",
-    "time": "2026-12-16T07:19:37.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Why will Pathirana get only Rs 18 cr despite being sold for Rs 28 cr?",
-    "desc": "Matheesha Pathirana was bought by Mumbai Indians for Rs 28 crore at the IPL 2027 auction but will receive only Rs 18 crore due to the BCCI's salary cap for overseas players. The remaining Rs 10 crore will go to the BCCI's player-welfare fund, while MI will still have the entire Rs 28 crore deducted from their auction purse.",
-    "img": "https://static.toiimg.com/photo/msid-136781325,imgsize-65516.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/why-will-matheesha-pathirana-get-only-rs-18-crore-despite-being-sold-for-rs-28-crore-to-mi-in-ipl-2027-auction/articleshow/136781051.cms",
-    "time": "2026-12-16T07:17:36.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Gujarat Titans Team Full Players List",
-    "desc": "Check the Gujarat Titans (GT) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The former IPL champions will look to strengthen their squad ahead of the new season. Follow live updates on the GT team 2027 players list, auction purchases, most expensive players, remaining purse and available squad slots.",
-    "img": "https://static.toiimg.com/photo/msid-136764645,imgsize-105312.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/gt-ipl-squad-2027-gujarat-titans-full-players-list-with-prices-complete-list-of-players-bought-at-ipl-auction-retained-and-released-players/articleshow/136764510.cms",
-    "time": "2026-12-16T07:15:16.000Z"
+    "url": "https://www.thehindu.com/news/international/world-leaders-chart-own-course-expose-rifts-with-trump-at-g-20/article71824411.ece",
+    "time": "2026-12-16T17:45:52.000Z"
   },
   {
     "cat": "Entertainment",
-    "title": "Nicola Coughlan addresses her and her boyfriend Jake Dunn’s 13-year age gap",
-    "desc": "Nicola Coughlan says she values her relationship with Jake Dunn despite comments about their thirteen-year age gap. In an interview, she said the relationship suits her and that she would not change anything. Coughlan described Dunn as someone who shares her humour, while saying dating began during Bridgerton’s popularity. The couple acknowledged their relationship online in February 2025 and attended a BAFTA nominees’ event together in April.",
-    "img": "https://static.toiimg.com/photo/msid-136781020,imgsize-281510.cms",
+    "title": "Actress SLAMS 'Eetha' director over his comments on dispute with Vithabai's family",
+    "desc": "Yashashri Masurkar criticised Laxman Utekar’s remarks about Mangala Bansode’s family dispute over Vithabai’s legacy. She said Bollywood uses underprivileged people’s stories without recognising those who inspire them. She defended the request for employment, arguing compensation could be reasonable given production spending. Masurkar disputed Utekar’s account of the source material and rejected Utekar’s claim that Eetha elevated Tamasha. The Shraddha Kapoor-starrer earned Rs 101.07 crore in India by day thirteen.",
+    "img": "https://static.toiimg.com/photo/msid-136799478,imgsize-635279.cms",
     "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/nicola-coughlan-on-how-her-relationship-with-jake-dunn-is-right-for-her-while-addressing-their-13-year-age-gap-says-i-wouldnt-change-anything/articleshow/136780894.cms",
-    "time": "2026-12-16T07:06:06.000Z"
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/actress-yashashri-masurkar-slams-eetha-director-laxman-utekar-over-his-comments-on-dispute-with-vithabai-narayangaonkar-family-what-would-have-gone-wrong-if-you-had-given-a-little-money-to-them/articleshow/136799369.cms",
+    "time": "2026-12-16T17:40:36.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "'It's a hat-trick': How India sealed trade pacts with EU, Canada and US in four days",
+    "desc": "India announced trade agreements with the European Union, Canada and the United States during Prime Minister Narendra Modi’s December tour. The EU agreement provides tariff reductions for Indian exports, services access and professional mobility, while excluding several sensitive farm products. Canada concluded negotiations on a CEPA targeting higher bilateral trade, broader market access, services cooperation and investment over fifteen years.",
+    "img": "https://static.toiimg.com/photo/msid-136799366,imgsize-1466512.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/its-a-hat-trick-how-india-sealed-trade-pacts-with-eu-canada-and-us-in-four-days/articleshow/136798777.cms",
+    "time": "2026-12-16T17:40:35.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Govt revises green building norms, proposes mandatory ratings from Jan 2028",
+    "desc": "The government proposes mandatory green-building ratings for qualifying new projects from January 1, 2028, linking certification to project approvals and occupancy certificates. The draft would replace 2018 rules and accept ratings from BEE, IGBC, GRIHA, LEED or GEM. Developers would submit provisional ratings with plans and final certificates after construction. It also requires five years of energy reporting, public certificate displays, verification checks and penalties.",
+    "img": "https://static.toiimg.com/photo/msid-136799146,imgsize-165531.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/govt-revises-green-building-norms-proposes-mandatory-ratings-from-jan-2028/articleshow/136799010.cms",
+    "time": "2026-12-16T17:27:03.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "17 bodies recovered from West Bengal coal mine; 40 workers still missing",
+    "desc": "DNA tests to be conducted to ascertain identity of deceased, says official; two persons arrested as Chief Minister says investigation could be handed over to the CBI; altercations take place between security personnel and family members",
+    "img": "https://th-i.thgim.com/public/incoming/4m9lze/article71824352.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000692B.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/west-bengal/17-bodies-recovered-from-west-bengal-coal-mine-40-workers-still-missing/article71824048.ece",
+    "time": "2026-12-16T17:21:48.000Z"
   },
   {
     "cat": "Sports",
-    "title": "Matheesha Pathirana breaks Pant's IPL auction record after stunning bidding war",
-    "desc": "Pathirana set a record with a Rs 28 crore bid at the 2027 mini-auction, as Chennai, Punjab, Mumbai and Delhi competed for him. Chennai withdrew as the price rose. He joined Chennai in 2022, took 19 wickets in its 2023 title-winning season, then claimed 13 in six matches in 2024 to reach 47 wickets in 33 appearances. A rule capped payment at Rs 18 crore, trimming Mumbai’s purse.",
-    "img": "https://static.toiimg.com/photo/msid-136780948,imgsize-52756.cms",
+    "title": "Check full squads of all 10 teams after mini-auction",
+    "desc": "The IPL 2027 mini-auction is over, with all ten franchises completing their squads for the upcoming season. Teams combined retained players, auction-day signings and pre-auction trades to shape their line-ups. Matheesha Pathirana and Cameron Green were among the biggest names attracting attention, while moves involving Hardik Pandya, Rishabh Pant and Arshdeep Singh had already altered team plans. Team-wise lists detail every squad.",
+    "img": "https://static.toiimg.com/photo/msid-136798969,imgsize-61814.cms",
     "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/matheesha-pathirana-breaks-rishabh-pants-ipl-auction-record-after-stunning-bidding-war/articleshow/136780948.cms",
-    "time": "2026-12-16T07:06:01.000Z"
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-2027-full-squads-of-all-10-teams-after-mini-auction-check-retained-players-auction-buys-and-trade-deals/articleshow/136797148.cms",
+    "time": "2026-12-16T17:21:28.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "India-EU FTA signed: What does 'mother of all trade deals' mean for India? 25 FAQs answered",
+    "desc": "The landmark free trade agreement was signed by Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic. How does the free trade agreement with the EU benefit India? Which sectors stand to gain and what does it mean for Indian professionals, farmers and fishermen? Below is a list of 25 FAQs:",
+    "img": "https://static.toiimg.com/photo/msid-136798356,imgsize-653711.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-signed-why-is-mother-of-all-trade-deals-important-for-india-25-faqs-answered/articleshow/136798106.cms",
+    "time": "2026-12-16T17:12:50.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Saif invites Sara and Ibrahim with late comment on her Diwali post amid 'absent father' tag",
+    "desc": "Saif Ali Khan pushed back against claims that he was an absent father, saying his children could always reach him. He recalled inviting Sara and Ibrahim to celebrate Diwali at his home the following year, after Sara shared a festival post with Ibrahim and their mother, Amrita. Ibrahim had said he missed Saif growing up, while Sara emphasized that meaningful moments mattered more than time spent together.",
+    "img": "https://static.toiimg.com/photo/msid-136798219,imgsize-526510.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/saif-ali-khan-invites-sara-ali-khan-and-ibrahim-ali-khan-with-a-late-comment-on-her-diwali-post-amid-absent-father-tag-next-diwali-at-ours-also/articleshow/136798110.cms",
+    "time": "2026-12-16T16:52:32.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Beta launch of new car, 2-wheeler cover brings Bima Sugam to life",
+    "desc": "The launch coincided with the December 15 deadline for all general insurers to offer new private cars and two-wheelers a four-tier motor insurance policy covering third party liability, legal liability to occupants, personal accident and own damage of the vehicle.",
+    "img": "https://th-i.thgim.com/public/business/iyaha2/article71824267.ece/alternates/LANDSCAPE_1200/Bima%20Sugam.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/business/Industry/beta-launch-of-new-car-2-wheeler-cover-brings-bima-sugam-to-life/article71824080.ece",
+    "time": "2026-12-16T16:47:54.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Pathirana, Siddharth fetch record bids; Baker strikes it rich",
+    "desc": "The former becomes the highest-ever buy as MI spends a whopping ₹28 crore while the latter emerges the most expensive uncapped player; Andhra leggie Yeswanth, Bangladesh pacer Nahid and veteran all-rounder Stokes enter the 10-crore club",
+    "img": "https://th-i.thgim.com/public/incoming/kz1r3l/article71824026.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000144B.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/sport/cricket/ipl-mini-auction-pathirana-siddharth-fetch-record-bids-baker-strikes-it-rich/article71824041.ece",
+    "time": "2026-12-16T16:22:01.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Shraddha reacts to 'Eetha' clash with 'Maatrubhumi'; says, there is no particular 'star' at box office",
+    "desc": "Shraddha Kapoor chose Eetha for its role, rather than worrying about how it performed commercially. The film released alongside Salman Khan’s Maatrubhumi, though Kapoor said release timing was outside actors’ control. She valued playing Vithabai Narayangaonkar and praised director Laxman Utekar and all production team members. Kapoor said audiences seek stories, while actors can control only the projects they choose to undertake.",
+    "img": "https://static.toiimg.com/photo/msid-136797279,imgsize-663847.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shraddha-kapoor-reacts-to-eetha-clash-with-salman-khans-maatrubhumi-may-war-rest-in-peace-says-there-is-no-particular-star-at-the-box-office/articleshow/136796619.cms",
+    "time": "2026-12-16T16:16:02.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "SRK to interact with fans",
+    "desc": "Shah Rukh Khan will visit Dubai on December 19 and 20 to promote 'King'. Reports say the Burj Khalifa will showcase the film's Arabic song, and he is expected to meet fans at The Dubai Mall. Directed by Siddharth Anand, 'King' releases worldwide on December 24, 2026.",
+    "img": "https://static.toiimg.com/photo/msid-136797102,imgsize-247614.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-promotions-head-to-dubai-shah-rukh-khan-to-interact-with-fans-burj-khalifa-to-showcase-arabic-song/articleshow/136797069.cms",
+    "time": "2026-12-16T16:08:01.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Harmanpreet's century, bowlers' dominance power India to 80-run win over South Africa",
+    "desc": "India opened its ODI series against South Africa with an 80-run win at Boland Park, posting 286 after Harmanpreet Kaur’s commanding 110. Jemimah Rodrigues contributed 48 and Deepti Sharma made 32 amid late wickets. South Africa managed 206, led by Sune Luus’s 55 and Caitlin Wyngaard’s 44, as Sayali Satghare and Shree Charani claimed three wickets apiece to secure India a 1-0 lead.",
+    "img": "https://static.toiimg.com/photo/msid-136796933,imgsize-56586.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/harmanpreet-kaurs-century-bowlers-dominance-power-india-to-80-run-win-over-south-africa-in-1st-odi/articleshow/136796580.cms",
+    "time": "2026-12-16T16:01:08.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "A.M. Naik, the man who kept L&T independent, dies at 84",
+    "desc": "He steered the company through turbulent times, including hostile takeover attempts by Reliance. Among his landmark decisions was the demerger of the cement business, which was transferred to the Aditya Birla Group, helping avert a takeover threat.",
+    "img": "https://th-i.thgim.com/public/incoming/eetfbx/article71823866.ece/alternates/LANDSCAPE_1200/a-m-naik.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/business/Industry/am-naik-the-man-who-kept-lt-independent-dies-at-84/article71823512.ece",
+    "time": "2026-12-16T15:47:56.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Prasaditya ARC files DRHP for ₹500 cr IPO",
+    "desc": "The proposed IPO will entirely be a fresh issue of equity shares and the company proposes to utilise ₹400 crore, from the fresh issue, towards expansion of assets under management through the acquisition of stressed assets.",
+    "img": "https://th-i.thgim.com/public/incoming/l2qb24/article71824001.ece/alternates/LANDSCAPE_1200/IPO.jpeg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/business/markets/prasaditya-arc-files-drhp-for-500-cr-ipo/article71823971.ece",
+    "time": "2026-12-16T15:45:19.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "India-EU trade deal benefits India, what gets cheaper for you",
+    "desc": "India secures preferential access to European markets across 97% of tariff lines, which represent as much as 99.5% of the total trade value. For Indian consumers, the deal could bring down the cost of imported products such as chocolates, olives, cars priced above Rs 25 lakh, wine, vodka and beer.",
+    "img": "https://static.toiimg.com/photo/msid-136796272,imgsize-563684.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-how-mother-of-all-trade-deals-benefits-india-what-gets-cheaper-for-you-sector-wise-impact-top-10-points/articleshow/136793991.cms",
+    "time": "2026-12-16T15:39:51.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "'Why should projects suffer': SC asks Punjab govt to provide NHAI alternate land for afforestation",
+    "desc": "The Supreme Court directed Punjab to identify government or panchayat land for compensatory afforestation linked to NHAI projects, saying highway construction should proceed even if planting sites are far from roads. NHAI said nine projects, including a route to the international border, were stalled because land was unavailable. The court asked Punjab to file an affidavit before the next hearing on concerns over declining forest cover.",
+    "img": "https://static.toiimg.com/photo/msid-136796343,imgsize-196917.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/why-should-projects-suffer-sc-asks-punjab-govt-to-provide-nhai-alternate-land-for-afforestation/articleshow/136796209.cms",
+    "time": "2026-12-16T15:37:11.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'Love never really fades': Disha Patani on rushing to check on Tiger Shroff after firing incident",
+    "desc": "On Koffee With Karan 9, Disha Patani said Tiger Shroff remained her friend, though they did not speak daily. She said friends should support each other through hardship and noted her affection for his mother, Ayesha, and sister, Krishna. On October 18, 2026, gunfire struck Shroff’s car in Mumbai, injuring his driver and a passerby. Both were out of danger; police had not verified gang claims.",
+    "img": "https://static.toiimg.com/photo/msid-136795871,imgsize-656503.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/disha-patani-on-rushing-to-check-on-tiger-shroff-after-firing-incident-love-never-really-fades/articleshow/136795497.cms",
+    "time": "2026-12-16T15:19:22.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Victims' families to get Rs 20 lakh from Suvendu govt, Rs 77 lakh from Coal India",
+    "desc": "Families of victims will receive compensation, while patients will get state aid and Coal India will cover treatment. Eighteen bodies have been recovered from Chinakuri mine, where rescue teams continue searching for workers. The Army, disaster agencies, police units and Coal India teams are working alongside personnel from Singareni Collieries. Gases, explosions and collapses have slowed rescue efforts, after five workers became ill during operations.",
+    "img": "https://static.toiimg.com/photo/msid-136795438,imgsize-1602525.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/chinakuri-coal-mine-blast-victims-families-to-get-rs-20-lakh-from-suvendu-govt-rs-77-lakh-from-coal-india/articleshow/136795064.cms",
+    "time": "2026-12-16T15:02:08.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Disha confirms being in a relationship with Talwiinder, says it didn't work out due to long distance",
+    "desc": "While Disha Patani and Tiger Shroff never confirmed their reported romance, public appearances and family gatherings kept speculation alive before their reported 2022 split. On Koffee With Karan Season 9, Patani said she and Talwiinder considered dating, but distance stood in the way. She described herself as happily single, spoke about visiting Tiger after the firing incident when Karan Johar asked her about maintaining a good equation with him, despite them being in love in the past",
+    "img": "https://static.toiimg.com/photo/msid-136795374,imgsize-299867.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/disha-patani-confirms-she-and-talwiinder-were-exploring-the-possibility-of-a-relationship-did-not-work-out-due-to-long-distance-talks-about-visiting-ex-tiger-shroff-after-the-gunfire-incident/articleshow/136794977.cms",
+    "time": "2026-12-16T14:59:43.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'I stopped counting': Mrunal Thakur reveals how she handled endless rejections",
+    "desc": "Mrunal Thakur described attending four or five auditions daily and learning to cope with rejection. She stopped counting monthly attempts because missed roles were upsetting, yet continued going when called. Speaking with Madhuri Dixit, she said patience helped her prepare more. She advised newcomers to assess their readiness, preparation and maturity, recalling her father's advice to focus on exams. She was last seen alongside Varun Dhawan and Pooja Hegde.",
+    "img": "https://static.toiimg.com/photo/msid-136795267,imgsize-517055.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/i-stopped-counting-mrunal-thakur-reveals-how-she-handled-endless-rejections/articleshow/136793476.cms",
+    "time": "2026-12-16T14:57:10.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "‘Ramayana’ box office collection before OTT release: Rs 1,096 crore net in India",
+    "desc": "Ramayana is nearing the end of its theatrical run as its JioHotstar pay-per-view premiere arrives on December 17. After 41 days, the film had earned Rs 1,096.75 crore net domestically and Rs 1,948.80 crore worldwide, including Rs 1.70 crore on its sixth Tuesday. That followed Rs 11.50 crore across the sixth weekend, while upcoming releases and streaming may affect cinema attendance.",
+    "img": "https://static.toiimg.com/photo/msid-136794557,imgsize-224666.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-box-office-collection-the-ranbir-kapoor-yash-sai-pallavi-film-earns-rs-1948-crore-worldwide-crosses-rs-1096-crore-net-in-india-ahead-of-ott-release/articleshow/136794362.cms",
+    "time": "2026-12-16T14:36:32.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "L&amp;T chairman emeritus AM Naik dies at 84 in Mumbai",
+    "desc": "Larsen & Toubro chairman emeritus AM Naik died in Mumbai Wednesday, aged 84, sources reported. He had been unwell for days and died at a private hospital in central Mumbai. Naik joined L&T as an engineer in 1965 and rose to become chairman and managing director. He became executive chairman for the group in 2012 and held the role until 2017.",
+    "img": "https://static.toiimg.com/photo/msid-136794367,imgsize-624691.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/lt-chairman-emeritus-am-naik-dies-at-84-in-mumbai/articleshow/136794244.cms",
+    "time": "2026-12-16T14:27:27.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Jaiswal explored options, but is now fully committed to RR: Sangakkara",
+    "desc": "Yashasvi Jaiswal was open to exploring a move away from Rajasthan Royals, with the franchise also holding discussions over his future, head coach Kumar Sangakkara has confirmed. Sangakkara said the India opener is now fully committed to the Royals, while also revealing that Jaiswal has been working on his wicketkeeping.",
+    "img": "https://static.toiimg.com/photo/msid-136794078,imgsize-27865.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/yashasvi-jaiswal-explored-options-held-talks-with-other-franchises-but-is-now-fully-committed-to-rajasthan-royals-kumar-sangakkara/articleshow/136793993.cms",
+    "time": "2026-12-16T14:15:42.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Rajinikanth, Salman Khan, Akshay Kumar, Kangana &amp; others attend",
+    "desc": "Kolkata’s 32nd KIFF began with a subdued opening at Victoria Memorial, where actors and other film figures gathered amid West Bengal’s mourning for the Chinakuri coal mine tragedy. Rajinikanth chose economy travel despite upgrade offers and joined Anupam Kher to light the inaugural lamp; Salman Khan attended with Chitrangada Singh. Running through December 23, the festival showcases 180 films representing 56 countries across 16 venues.",
+    "img": "https://static.toiimg.com/photo/msid-136793383,imgsize-291744.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kiff-opening-ceremony-rajinikanth-inaugurates-the-festival-salman-khan-akshay-kumar-kangana-ranaut-anupam-kher-johnny-lever-and-others-attend/articleshow/136793015.cms",
+    "time": "2026-12-16T13:49:49.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Saharan, Anmolpreet combine to steer Punjab past Delhi",
+    "desc": "The former smashes his maiden List-A hundred while the latter makes 96 as the team chases down 326 in the 49th over; Pant falls for a duck and later spends a considerable period off the field",
+    "img": "https://th-i.thgim.com/public/incoming/x20ktq/article71823261.ece/alternates/LANDSCAPE_1200/1982827081.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-saharan-anmolpreet-combine-to-steer-punjab-past-delhi/article71823234.ece",
+    "time": "2026-12-16T13:47:18.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Rs 28 cr record, Rs 19.75 cr uncapped jackpot! Why IPL 2027 mini-auction turned mega in Goa",
+    "desc": "Matheesha Pathirana set an IPL auction record, joining Mumbai Indians for Rs 28 crore. Sonny Baker signed with Delhi Capitals for Rs 24 crore, the highest bid for an English player ever. Lucknow Super Giants paid Rs 19.75 crore for uncapped wicketkeeper-batter Siddharth Joon. Bailapudi Yeswanth fetched Rs 15.25 crore, while Nahid Rana joined Rajasthan Royals for Rs 15 crore.",
+    "img": "https://static.toiimg.com/photo/msid-136792813,imgsize-721837.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/rs-28-crore-record-rs-19-75-crore-uncapped-jackpot-why-ipl-2027-mini-auction-turned-mega-in-goa/articleshow/136792359.cms",
+    "time": "2026-12-16T13:36:15.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'Stop bullets, save cinema': AICWA writes to PM Modi after firing at Ekta Kapoor's office",
+    "desc": "Following gunfire outside Balaji Telefilms’ Mumbai office, AICWA asked Prime Minister Narendra Modi to step in. Police said unidentified assailants fired shots on Tuesday; the association said they came by motorcycle. AICWA described the attack as an extortion attempt after the Lawrence Bishnoi gang reportedly claimed responsibility. It also requested security for Ekta Kapoor, Jeetendra, Tusshar Kapoor, their relatives, staff and partners, plus an NIA probe into the gang’s network.",
+    "img": "https://static.toiimg.com/photo/msid-136792807,imgsize-641661.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/stop-bullets-save-cinema-aicwa-writes-to-pm-narendra-modi-after-firing-at-ekta-kapoors-office-demands-his-intervention-and-nia-probe/articleshow/136792565.cms",
+    "time": "2026-12-16T13:34:29.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Pathirana to Green",
+    "desc": "At the IPL 2027 mini-auction, Mumbai Indians are set to sign Matheesha Pathirana for Rs 28 crore, surpassing Cameron Green’s Rs 25.20 crore record and making him the tournament’s costliest overseas player. The salary cap limits his pay to Rs 18 crore, with the balance going to welfare. Sonny Baker is expected to join Delhi Capitals for Rs 24 crore, after bids for Green, Mitchell Starc and Pat Cummins.",
+    "img": "https://static.toiimg.com/photo/msid-136792506,imgsize-1111770.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-auction-2027-matheesha-pathirana-to-cameron-green-top-5-most-expensive-overseas-buys-in-history/articleshow/136791646.cms",
+    "time": "2026-12-16T13:31:25.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Key tax rules to know",
+    "desc": "In reality, your tax obligations in India depend entirely on how many days you spend in the country during a tax year, where your income comes from, and how you use tax treaties between India and your country of residence. Understanding these rules does not require a law degree.",
+    "img": "https://static.toiimg.com/photo/msid-136792431,imgsize-583297.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/earning-abroad-investing-at-home-what-nris-need-to-know-about-indian-taxes/articleshow/136792228.cms",
+    "time": "2026-12-16T13:23:29.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Court extends police custody of alleged associate Kajal",
+    "desc": "A court extended Kajal’s police custody until December 19 while Mumbai Police investigate an alleged illegal arms network. Arrested in Punjab on December 11, she followed actress Anjali Verma, detained in Sewri on December 5. Police say a search of Verma’s bag found four foreign-made pistols, magazines and nine live cartridges. Investigators are tracing foreign-registered phone numbers to identify contacts and determine the weapons’ source.",
+    "img": "https://static.toiimg.com/photo/msid-136791694,imgsize-565875.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/actress-anjali-verma-arms-case-court-extends-police-custody-of-alleged-associate-kajal-till-december-19-after-her-arrest-from-punjab/articleshow/136791483.cms",
+    "time": "2026-12-16T12:57:55.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "‘King’ makers release Arabic version of Shah Rukh Khan’s ‘Tu Mil Jaaye’",
+    "desc": "An Arabic version of King’s song “Tu Mil Jaaye,” performed by Abdelfattah Grini, has been released. Jamila El Badaoui also sings the track, with lyrics by Jalal Hamdaoui and Grini. Listeners have shared reactions to the rendition. The original features Arijit Singh, Madhubanti Bagchi and Ed Sheeran, whose rap marks his Bollywood debut. King reunites Shah Rukh Khan and Deepika Padukone and is scheduled worldwide for December 24, 2026.",
+    "img": "https://static.toiimg.com/photo/msid-136791590,imgsize-87223.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-arabic-version-of-shah-rukh-khan-and-deepika-padukones-song-tu-mil-jaaye-released-listeners-praise-the-new-rendition/articleshow/136791473.cms",
+    "time": "2026-12-16T12:53:41.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Manikandan thanks audience and media for ‘Makkal Kaavalan’ support",
+    "desc": "Manikandan thanked audiences, media and the crew for supporting Makkal Kaavalan through its censor board dispute, calling ten days of support a victory. He shared a photograph of theatre viewers. The controversy centered on protagonist S Ambethkar’s name and references to Dr BR Ambedkar, initially censored by the CBFC before the board reversed its decision. The film earned Rs 12.72 crore net in India by day twelve.",
+    "img": "https://static.toiimg.com/photo/msid-136791422,imgsize-75956.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/manikandan-calls-makkal-kaavalan-audience-support-tremendous-victory-amid-cbfc-controversy-thanks-fans-media-and-film-crew/articleshow/136791231.cms",
+    "time": "2026-12-16T12:47:20.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Virat Kohli climbs up in ODI rankings after century against Sri Lanka",
+    "desc": "Virat Kohli rose to joint second in the ODI batting rankings after making a century in the opener, sharing the spot with Daryl Mitchell as Shubman Gill stayed number one. Sri Lanka’s Pavan Rathnayake broke into the top ten with 119 in the chase. Rohit Sharma remained sixth after scoring 116, adding 13 rating points and closing to seven points behind fifth. Sri Lanka chased 342 to lead India 1-0.",
+    "img": "https://static.toiimg.com/photo/msid-136790663,imgsize-90086.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/virat-kohli-climbs-up-in-odi-rankings-after-century-against-sri-lanka/articleshow/136790391.cms",
+    "time": "2026-12-16T12:31:26.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Huma Qureshi's rumoured partner Rachit shuts down relationship talk: 'I am not dating anyone'",
+    "desc": "Rachit Singh denied dating anyone on his chat show, responding to hints about his connection with Huma Qureshi. The speculation followed their appearances together at events, including Sonakshi Sinha and Zaheer Iqbal’s pre-wedding celebrations. Reports later suggested they were engaged, while Huma said she would share personal news when ready. Rachit subsequently rejected claims of an autumn wedding and joked about callers contacting him regarding the supposed event.",
+    "img": "https://static.toiimg.com/photo/msid-136790864,imgsize-440971.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/huma-qureshis-rumoured-partner-rachit-singh-shuts-down-relationship-talk-says-let-them-assume-no-i-am-not-dating-anyone/articleshow/136790638.cms",
+    "time": "2026-12-16T12:29:44.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Rs 15 crore bonanza! Nahid Rana becomes costliest Bangladesh player in IPL history",
+    "desc": "Nahid Rana secured a Rs 15 crore Rajasthan Royals deal after entering the 2027 IPL mini-auction, despite not featuring in its initial shortlist. The signing comes amid controversy over Bangladeshi players’ IPL participation, which intensified after Kolkata Knight Riders released Mustafizur Rahman in January 2026. Bangladesh later banned IPL broadcasts and withdrew from the 2026 T20 World Cup, citing security concerns.",
+    "img": "https://static.toiimg.com/photo/msid-136790807,imgsize-279389.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/from-late-entry-to-rs-15-crore-bonanza-nahid-rana-becomes-costliest-bangladesh-player-in-ipl-history/articleshow/136790609.cms",
+    "time": "2026-12-16T12:26:39.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Deepika sells 55 percent stake of her skincare brand for Rs 40 crore",
+    "desc": "Nykaa’s planned acquisition of a 55% stake in 82E gives Deepika Padukone’s skincare brand a new chapter four years after its launch. The deal values the business at Rs 72 crore and comes after sales dropped from Rs 27 crore to Rs 6 crore, alongside reported losses. Adwaita Nayar says Nykaa intends to refresh the label without losing its identity; its website currently lists every product as sold out online.",
+    "img": "https://static.toiimg.com/photo/msid-136790781,imgsize-275892.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/deepika-padukone-sells-55-percent-stake-of-her-skincare-brand-for-rs-40-crore-her-brand-is-currently-valued-at-rs-72-crore/articleshow/136790506.cms",
+    "time": "2026-12-16T12:26:13.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Ahead of FTA signing, EU lifts restrictions on ferrous scrap exports to India",
+    "desc": "EU lifted restrictions on ferrous scrap exports to India after approving it under new rules. India qualified after showing sustainable waste management, while Egypt received approval for ferrous metal waste. EU law will bar non-OECD waste exports from May 2027, with exemptions for qualifying countries. Recyclers favour export markets, while steelmakers seek to retain scrap for lower-emission production across industries.",
+    "img": "https://static.toiimg.com/photo/msid-136790398,imgsize-225658.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/ahead-of-fta-signing-eu-lifts-restrictions-on-ferrous-scrap-exports-to-india/articleshow/136789578.cms",
+    "time": "2026-12-16T12:14:21.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "CBI arrests IBM senior mining official in Raipur, recovers Rs 2.06 crore cash from residence",
+    "desc": "CBI arrested an IBM controller, assistant and middleman in Raipur in a bribery case. A complaint said they sought ₹1.5 lakh through an intermediary for a Trader Registration License; negotiations reduced it to ₹1.25 lakh. Sahu was caught taking ₹10,000 on December 15. Searches found ₹9.10 lakh at his office and ₹2.06 crore, locker keys and deeds at Prakash’s home.",
+    "img": "https://static.toiimg.com/photo/msid-136790271,imgsize-208494.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/cbi-arrests-senior-mining-official-and-a-middle-man-over-bribe-recovers-over-rs-2-crore-from-residence/articleshow/136789905.cms",
+    "time": "2026-12-16T12:13:18.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Father gave up business to fulfil son's dream; Siddharth gets Rs 19.75 crore IPL deal",
+    "desc": "For a youngster who entered the auction with a base price of just Rs 30 lakh, the price tag was nothing short of extraordinary. Siddharth became one of the most expensive uncapped Indian players in IPL history.",
+    "img": "https://static.toiimg.com/photo/msid-136791209,imgsize-126682.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/father-gave-up-business-to-fulfil-sons-cricketing-dream-siddharth-joon-hits-jackpot-with-rs-19-75-crore-ipl-deal/articleshow/136789868.cms",
+    "time": "2026-12-16T12:08:57.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Who is Pranav Bhasin? About director whose short 'We Were Here' is eyeing Oscar nomination",
+    "desc": "Pranav Bhasin’s film We Were Here has reached the Academy Awards live-action short shortlist. Supported by Chopra Jonas, the mockumentary follows an Indian man protesting fears that robots could replace workers. Chosen from 230 entries, it is among 15 contenders for five nominations. Bhasin wrote and filmed the 11-minute story in Ahmedabad, addressed questions about AI use, and is campaigning after festival honors as he develops a feature film.",
+    "img": "https://static.toiimg.com/photo/msid-136789969,imgsize-601657.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/who-is-pranav-bhasin-all-about-the-director-whose-priyanka-chopra-jonas-backed-short-we-were-here-is-eyeing-an-oscar-nomination/articleshow/136789218.cms",
+    "time": "2026-12-16T12:00:38.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Rohit Sharma sets world record, surpasses Gayle as oldest to achieve feat",
+    "desc": "Rohit Sharma scored 179 from 122 balls in India’s ODI against Sri Lanka in Bengaluru. His ninth ODI score above 150 extended the record, with David Warner next on seven. At 39, Rohit became the oldest batter to score 150 in men’s ODI cricket. He hit 16 boundaries and 11 sixes before Dushmantha Chameera dismissed him. Pavan Rathnayake caught his shot at cow corner as the crowd applauded him.",
+    "img": "https://static.toiimg.com/photo/msid-136789077,imgsize-54913.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/rohit-sharma-sets-new-world-record-with-37th-odi-ton-surpasses-chris-gayle-as-oldest-to-achieve-feat/articleshow/136788766.cms",
+    "time": "2026-12-16T11:55:39.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Why Siddharth Joon will earn more than Pathirana, Sonny Baker despite lower bids",
+    "desc": "Siddharth Joon will earn Rs 19.75 crore from Lucknow Super Giants at auction. Although bids for Pathirana and Baker were higher, overseas salaries remained capped at Rs 18 crore; excess amounts go to the BCCI welfare fund, while Joon receives his winning bid. The 20-year-old wicketkeeper-batter joined LSG after a contest with Delhi Capitals, setting an uncapped-player price record despite no senior debut for a Delhi team.",
+    "img": "https://static.toiimg.com/photo/msid-136789479,imgsize-128640.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-auction-2027-why-siddharth-joon-will-earn-more-than-matheesha-pathirana-sonny-baker-despite-lower-bids/articleshow/136789201.cms",
+    "time": "2026-12-16T11:45:01.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "5 sports disciplines added, 13 confirmed for Ahmedabad",
+    "desc": "Archery, badminton, shooting, squash and wrestling have been confirmed for the 2030 Commonwealth Games in Ahmedabad, taking the number of announced sports to 13. All five were excluded from the 2026 Glasgow edition. The complete programme, including at least two of hockey, rugby sevens and T20 cricket, will be finalised in 2027, with 16-17 disciplines expected overall.",
+    "img": "https://static.toiimg.com/photo/msid-136789228,imgsize-99914.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/more-sports/others/archery-badminton-shooting-squash-and-wrestling-return-to-commonwealth-games-2030-roster/articleshow/136788985.cms",
+    "time": "2026-12-16T11:39:41.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "RCB squad, IPL auction 2027: Full list of players bought, retained and more",
+    "desc": "RCB sealed a 25-player squad at the IPL 2027 auction in Goa, signing England all-rounder Tom Curran for ₹2 crore and Tamil Nadu batter Shah Rukh Khan for ₹1.60 crore; here’s the full squad list",
+    "img": "https://th-i.thgim.com/public/incoming/i48j86/article71819823.ece/alternates/LANDSCAPE_1200/VIS_2159.JPG",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/sport/cricket/rcb-squad-ipl-auction-2027-full-list-of-players-bought-retained-and-more/article71822221.ece",
+    "time": "2026-12-16T11:30:34.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Shekhar Kapur reveals he turned down MASSIVE Rs 300 crore offer for 'Mr India 2'",
+    "desc": "A lucrative Rs 300-crore offer couldn’t persuade Shekhar Kapur to make a Mr India sequel. He said he turned it down because the 1987 original kept bringing viewers back, making a lasting connection more important than quick profits. In an X exchange about repeat viewing, Kapur pointed to Shah Rukh Khan’s films as examples of stories that resonate across generations. Mr India featured Anil Kapoor, Sridevi and Amrish Puri.",
+    "img": "https://static.toiimg.com/photo/msid-136788584,imgsize-720355.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shekhar-kapur-reveals-he-turned-down-massive-rs-300-crore-offer-for-the-sequel-of-anil-kapoor-and-sridevis-mr-india-its-film-that-emotionally-move-generations/articleshow/136788312.cms",
+    "time": "2026-12-16T11:22:17.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "'Aamir Khan lectured me on commodity, superstars are self-consumed'",
+    "desc": "At a New York TIME magazine gathering in 2013, Aamir Khan reportedly spent close to half an hour discussing commodity prices with author Ruchir Sharma. Sharma recalled the conversation as an example of celebrities focusing on their own interests instead of asking others questions. His book Breakout Nations had forecast falling prices after a long boom. Khan joined TIME’s influential people list following the 2012 launch of Satyamev Jayate.",
+    "img": "https://static.toiimg.com/photo/msid-136788277,imgsize-166185.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aamir-khan-lectured-me-on-commodity-prices-for-30minutes-recalls-global-investor-and-author-ruchir-sharma-superstars-are-self-consumed-they-never-ask-about-you/articleshow/136788103.cms",
+    "time": "2026-12-16T11:10:52.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "Allu Arjun to host special screening of ‘Avengers Doomsday’ in Hyderabad",
+    "desc": "Allu Arjun will host a Hyderabad screening of Marvel’s Avengers Doomsday on December 16, alongside family. The event marks Marvel’s first celebrity partnership outside its cinematic universe. The Russo brothers direct the film, featuring Robert Downey Jr. as Doctor Victor von Doom. Avengers, X-Men and Fantastic Four heroes face incursions threatening worlds and timelines. Arjun films Raaka with Atlee; a future Lokesh Kanagaraj project is tentatively titled AA23.",
+    "img": "https://static.toiimg.com/photo/msid-136788265,imgsize-78147.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/allu-arjun-to-host-special-screening-of-avengers-doomsday-in-hyderabad-becomes-first-celebrity-outside-mcu-to-collaborate-with-marvel/articleshow/136788079.cms",
+    "time": "2026-12-16T11:10:43.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Sonny Baker scripts history, becomes IPL's costliest English player",
+    "desc": "Delhi Capitals made Sonny Baker the costliest English signing at auction with a Rs 24 crore bid, beating competition from Lucknow and Rajasthan; his salary, however, was capped at Rs 18 crore. In 2026, he took 21 wickets in eight Vitality Blast matches, helped Manchester Super Giants win The Hundred, and represented England across formats. After injuries at Somerset, he moved to Hampshire before entering his first IPL season.",
+    "img": "https://static.toiimg.com/photo/msid-136787919,imgsize-588626.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/sonny-baker-scripts-history-leaves-sam-curran-and-ben-stokes-behind-to-become-ipls-costliest-english-player/articleshow/136787710.cms",
+    "time": "2026-12-16T11:01:44.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Meet one of world’s toughest trade negotiators",
+    "desc": "Piyush Goyal took charge as commerce minister under the Modi government in 2019. In the last six years, India has managed to seal ten trade deals, with the US and EU agreements being the biggest. In fact, India now has trade agreements or understandings with all G7 countries, and barring Japan, all have been finalized in the last few years.",
+    "img": "https://static.toiimg.com/photo/msid-136784876,imgsize-668165.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/the-art-of-making-a-deal-meet-one-of-worlds-toughest-trade-negotiators-and-hes-from-india/articleshow/136784526.cms",
+    "time": "2026-12-16T10:48:54.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "‘Mahakali’ release postponed from January 2027 to Summer 2027",
+    "desc": "Mahakali's release has moved from January 8, 2027, to Summer 2027, with no new date confirmed. Puja Kolluru directs the PVCU's second instalment, introducing the franchise's first female superhero. Bhoomi Shetty plays a woman who discovers Goddess Kali's powers, and Akshaye Khanna appears as Shukracharya, guru of the Asuras. The War Cry glimpse reveals his look and hints at a battle between Dharma and Adharma.",
+    "img": "https://static.toiimg.com/photo/msid-136787295,imgsize-77868.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mahakali-release-prasanth-varmas-film-starring-bhoomi-shetty-and-akshaye-khanna-pushed-to-summer-2027/articleshow/136787181.cms",
+    "time": "2026-12-16T10:46:06.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Unsold twice in APL, poultry farmer's son hits Rs 15.25cr jackpot",
+    "desc": "Bailapudi Yeswanth joined Sunrisers Hyderabad for Rs 15.25 crore at the IPL 2027 mini-auction in Goa, ranking second among uncapped players behind Siddharth Joon’s Rs 19.75 crore deal. He took 12 wickets in 11 Syed Mushtaq Ali Trophy matches as Andhra reached its first final. After a finger injury, he bowled leg-spin at 100–110 kmph. He had been unsold in two Andhra Premier League editions and at IPL 2025.",
+    "img": "https://static.toiimg.com/photo/msid-136786526,imgsize-198423.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/bailapudi-yeswanth-unsold-twice-in-andhra-premier-league-poultry-farmers-son-strikes-rs-15-25-crore-ipl-jackpot/articleshow/136786254.cms",
+    "time": "2026-12-16T10:25:26.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Tata Motors to invest ₹4,000 crore in new Sanand plant",
+    "desc": "The proposed investment is part of TMPV’s broader capacity expansion through which it aims to scale its annual production capacity to 1.3 million vehicles by FY31, aiming 20% share of India’s growing passenger vehicle market.",
+    "img": "https://th-i.thgim.com/public/incoming/r4irb2/article71822132.ece/alternates/LANDSCAPE_1200/IMG_tata1_2_1_DPE9E03L.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/business/Industry/tata-motors-to-invest-4000-crore-in-new-sanand-plant/article71822080.ece",
+    "time": "2026-12-16T10:24:14.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Rohit Sharma scripts history, becomes first opener to smash 600 international sixes",
+    "desc": "Rohit Sharma struck his 37th ODI century against Sri Lanka in Bengaluru, reaching the milestone in just 72 balls. The innings also made him the first opener in international cricket to hit 600 sixes, well ahead of Chris Gayle’s 529 and Martin Guptill’s 352. Sharma additionally recorded his 100th ODI half-century, becoming the third Indian with 100 fifty-plus scores, after Sachin Tendulkar (145) and Virat Kohli (136).",
+    "img": "https://static.toiimg.com/photo/msid-136786100,imgsize-470296.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/rohit-sharma-scripts-history-becomes-first-opener-to-smash-600-international-sixes/articleshow/136785806.cms",
+    "time": "2026-12-16T10:21:32.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Middle East share rises to 46%, Russia goes down to 32%",
+    "desc": "India, the world's third-largest oil importer and consumer, meets more than 90% of its oil requirements through imports. Refiners have been exploring supplies from almost every available source in an effort to reduce the cost of crude purchases. However, Russia continued to be India's largest oil supplier in November as well.",
+    "img": "https://static.toiimg.com/photo/msid-136785857,imgsize-845348.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/indias-crude-oil-imports-from-russia-plunge-to-7-month-low-middle-easts-share-rises-to-46/articleshow/136785709.cms",
+    "time": "2026-12-16T10:08:54.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Accenture drops 50-plus IIT hires; campuses scramble to find alternative jobs",
+    "desc": "Accenture, among the largest campus recruiters this placement season, had informed some of the students it selected from IITs that it would not go ahead with their hiring. The decision has put the affected graduates in an uncertain position and led the institutes to seek an explanation from the company.",
+    "img": "https://static.toiimg.com/photo/msid-136779957,imgsize-666243.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/accentures-hiring-reversal-hits-50-plus-iit-students-selected-for-rs-22-23-lakh-jobs-iits-scramble-to-find-alternative-jobs-reopen-placement-drives-and-approach-companies-with-unfilled-vacancies-as-they-await-an-explanation-from-it-major/articleshow/136779810.cms",
+    "time": "2026-12-16T09:38:00.000Z"
+  },
+  {
+    "cat": "World",
+    "title": "Revisiting the Bangladesh war of 1971",
+    "desc": "On the 55th anniversary of Bangladesh’s liberation, it is crucial to recall that India’s support for a people’s struggle for freedom coincided with its assessment that continued repression and displacement in East Pakistan threatened its own security; India’s enduring diplomatic obligation is to respect the sovereignty it helped establish and defend",
+    "img": "https://th-i.thgim.com/public/incoming/hzl9lc/article71819514.ece/alternates/LANDSCAPE_1200/HP17429.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/international/revisiting-the-bangladesh-war-of-1971/article71819503.ece",
+    "time": "2026-12-16T08:44:10.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Will Nifty50 touch 29,500 by 2027 end? Jefferies sees 12% upside, bets on earnings growth",
+    "desc": "Jefferies sees the Nifty 50 reaching 29,500 by December 2027, with 12% potential upside. Stronger sales and recovering margins could raise MSCI India earnings per share by roughly 15% in FY28. It forecasts real GDP growth of 7% to 7.5%, supporting revenues and earnings. Improving prospects may sustain foreign inflows in 2027, though share issuance could constrain valuations; oil below $90 per barrel may bolster the rupee.",
+    "img": "https://static.toiimg.com/photo/msid-136783218,imgsize-239054.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/will-nifty50-touch-29500-by-2027-end-jefferies-sees-12-upside-bets-on-earnings-growth/articleshow/136783114.cms",
+    "time": "2026-12-16T08:24:23.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+    "desc": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean-Eric Paquet",
+    "img": "https://th-i.thgim.com/public/incoming/syjy6h/article71819079.ece/alternates/LANDSCAPE_1200/Jean-Eric%20Paquet%20European%20Union%20Ambassador%20to%20India%20%208.JPG",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+    "time": "2026-12-16T08:12:45.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "BMWs, chocolates, wines &amp; more: What could get cheaper in India after EU trade deal",
+    "desc": "India and the European Union are set to sign an agreement lowering tariffs on imports of cars, wine, spirits, beer, chocolate, medicines, machinery and medical equipment. Indian exports worth nearly $33 billion will gain duty-free access, while selected farm sectors remain protected. The deal also opens European service markets, supports worker mobility, student visas and small businesses, and promotes technology and emissions cooperation following completed negotiations.",
+    "img": "https://static.toiimg.com/photo/msid-136782619,imgsize-245418.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/bmws-chocolates-wines-more-what-could-get-cheaper-in-india-after-india-eu-trade-deal/articleshow/136782382.cms",
+    "time": "2026-12-16T08:02:20.000Z"
   },
   {
     "cat": "Business",
@@ -117,24 +594,6 @@ const newsData_en = [
     "time": "2026-12-16T07:02:44.000Z"
   },
   {
-    "cat": "Business",
-    "title": "What we know so far about the IIT-Accenture campus recruitment row",
-    "desc": "Once candidates clear all the stages, companies generally pass the details of the shortlisted students to the campus, a student said. “So, immediately after a company communicated the list of shortlisted students, the institute froze their accounts on the placement portal.”",
-    "img": "https://th-i.thgim.com/public/education/pkhren/article71821343.ece/alternates/LANDSCAPE_1200/image%2016.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
-    "time": "2026-12-16T07:00:21.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Will BJP pop the pill? Sanjay Nishad turns to SC quota stir for political survival",
-    "desc": "Ahead of the Assembly elections, Sanjay Nishad demanded 37 seats, more than double the 16 contested in 2022; currently, the party has five MLAs, none from the Nishad community, which comprises around 20 sub-castes and accounts for around 8% to 9% of the State’s population",
-    "img": "https://th-i.thgim.com/public/incoming/pj77cd/article71821396.ece/alternates/LANDSCAPE_1200/BJP-ally-in-U.PGQ5FONC79.3.jpg.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/uttar-pradesh/will-bjp-pop-the-pill-sanjay-nishad-turns-to-sc-quota-stir-for-political-survival/article71821353.ece",
-    "time": "2026-12-16T06:55:14.000Z"
-  },
-  {
     "cat": "Entertainment",
     "title": "‘The Odyssey’ leads with seven mentions as ‘Dune: Part Three’, ‘La Bola Negra’, ‘Project Hail Mary’ and more advance",
     "desc": "Part Three’, ‘Project Hail Mary’, ‘Wildwood’ and ‘La Bola Negra’ are among the other prominent titles featuring across multiple categories, while India has failed to secure a place in the International Feature Film and Visual Effects shortlists",
@@ -142,15 +601,6 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/entertainment/movies/oscars-2027-shortlists-the-odyssey-leads-with-seven-mentions-as-dune-part-three-la-bola-negra-project-hail-mary-and-more-advance/article71821291.ece",
     "time": "2026-12-16T06:46:08.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
-    "desc": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean-Eric Paquet",
-    "img": "https://th-i.thgim.com/public/incoming/syjy6h/article71819079.ece/alternates/LANDSCAPE_1200/Jean-Eric%20Paquet%20European%20Union%20Ambassador%20to%20India%20%208.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
-    "time": "2026-12-16T06:42:37.000Z"
   },
   {
     "cat": "Sports",
@@ -162,105 +612,6 @@ const newsData_en = [
     "time": "2026-12-16T06:40:17.000Z"
   },
   {
-    "cat": "Entertainment",
-    "title": "Fans stunned by Suhana's resemblance to Deepika",
-    "desc": "Viewers have compared Suhana Khan’s appearance with Deepika Padukone’s after Shah Rukh Khan’s King trailer was released. Users online said Suhana resembles Deepika, while others imagined her as the daughter of Shah Rukh and Deepika. The trailer suggests a connection between the actresses’ characters, though neither production nor cast has confirmed a relationship.",
-    "img": "https://static.toiimg.com/photo/msid-136778576,imgsize-168665.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-trailer-shah-rukh-khans-daughter-suhana-khans-striking-resemblance-to-deepika-padukone-takes-centre-stage-fans-say-sach-me-deepika-ki-beti-lag-rahi-hai/articleshow/136778568.cms",
-    "time": "2026-12-16T06:40:16.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "G-20 Doral Declaration reflects Indian positions: Foreign Secretary",
-    "desc": "Foreign Secretary Vikram Misri pointed out that the Declaration condemned terrorism in all its forms and underlined the sovereign right of member countries to choose their suitable energy mix, which is in line with India’s approach",
-    "img": "https://th-i.thgim.com/public/incoming/wmcz93/article71821050.ece/alternates/LANDSCAPE_1200/20261215125L.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece",
-    "time": "2026-12-16T06:36:22.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Anurag calls Vedika’s best actress win for Musafir Cafe poetic justice",
-    "desc": "Vedika Pinto won Best Actress for Musafir Cafe at the 26th ITA Awards. Filmmaker Anurag Kashyap, who directed her in Nishaanchi, called it \"poetic justice,\" noting the same platform once wanted her replaced in his film. Musafir Cafe, a romantic drama, streams on Netflix.",
-    "img": "https://static.toiimg.com/photo/msid-136780208,imgsize-377485.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/anurag-calls-vedika-pintos-best-actress-win-for-musafir-cafe-poetic-justice-reveals-platform-wanted-to-replace-her/articleshow/136780119.cms",
-    "time": "2026-12-16T06:35:20.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Sita-Ravana ad row: Kerala Police issue lookout notice against furniture brand owner, influencers who acted",
-    "desc": "Brand proprietor Zakkeer Hussain and influencers Mukesh M. Nair and Prarthana R., who played the roles of Ravana and Sita, were booked on charges of hurting religious feelings and promoting enmity. Police said all three went into hiding after case registration",
-    "img": "https://th-i.thgim.com/public/news/national/kerala/vfrcdw/article71821350.ece/alternates/LANDSCAPE_1200/ad.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/kerala/sita-ravana-ad-row-kerala-police-issue-lookout-notice-against-furniture-brand-owner-influencers-who-acted/article71821313.ece",
-    "time": "2026-12-16T06:34:57.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "KKR beat RCB in bidding war to sign Ben Stokes for Rs 14 crore",
-    "desc": "Ben Stokes joined Kolkata Knight Riders for Rs 14 crore at the IPL 2027 auction in Goa. Royal Challengers Bengaluru exited once bidding hit Rs 14 crore, as they have only Rs 14.15 crore in their purse. The bidding began at Rs 2 crore. Across 45 IPL appearances for Pune, Rajasthan and Chennai, Stokes scored 935 runs and took 28 wickets. His return comes with KKR.",
-    "img": "https://static.toiimg.com/photo/msid-136780095,imgsize-25269.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ben-stokes-sparks-bidding-war-as-kkr-beat-rcb-to-sign-england-star-for-rs-14-crore/articleshow/136779926.cms",
-    "time": "2026-12-16T06:31:43.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Sekhar reacts to ‘Dabidi Dibidi’ trolling",
-    "desc": "Choreographer Sekhar addressed criticism of “Dabidi Dibidi” during a press meet for Prabhu Deva’s film “Moonwalk”. He said choreographers cannot predict audience responses and can only focus on what they intend to deliver. Sekhar noted that families had danced to the song at sangeets, despite criticism following its release. The choreography drew complaints about its steps and the age gap between Balakrishna and Urvashi Rautela.",
-    "img": "https://static.toiimg.com/photo/msid-136780090,imgsize-382017.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/choreographer-sekhar-reacts-to-backlash-over-balakrishnas-dabidi-dibidi-song-says-we-cant-anticipate-how-song-will-be-received/articleshow/136780023.cms",
-    "time": "2026-12-16T06:30:43.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Kolkata Knight Riders team full players list",
-    "desc": "Check the Kolkata Knight Riders (KKR) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The three-time IPL champions will look to strengthen their squad ahead of the new season. Follow live updates on the KKR team 2027 players list, auction purchases, most expensive players, remaining purse and available squad slots.",
-    "img": "https://static.toiimg.com/photo/msid-136780322,imgsize-58768.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/kkr-ipl-squad-2027-kolkata-knight-riders-full-players-list-with-prices-complete-list-of-players-bought-at-ipl-auction-retained-and-released-players/articleshow/136767885.cms",
-    "time": "2026-12-16T06:20:58.000Z"
-  },
-  {
-    "cat": "World",
-    "title": "Revisiting the Bangladesh war of 1971",
-    "desc": "On the 55th anniversary of Bangladesh’s liberation, it is crucial to recall that India’s support for a people’s struggle for freedom coincided with its assessment that continued repression and displacement in East Pakistan threatened its own security; India’s enduring diplomatic obligation is to respect the sovereignty it helped establish and defend",
-    "img": "https://th-i.thgim.com/public/incoming/hzl9lc/article71819514.ece/alternates/LANDSCAPE_1200/HP17429.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/international/revisiting-the-bangladesh-war-of-1971/article71819503.ece",
-    "time": "2026-12-16T06:20:40.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Chennai Super Kings team full players list",
-    "desc": "Check the Chennai Super Kings (CSK) team full players list for IPL 2027 with prices, retained players, released players, traded players and new players bought at the IPL 2027 auction. The five-time IPL champions will look to strengthen their squad ahead of the new season. Follow live updates on the CSK team 2027 players list, auction purchases, most expensive players, remaining purse and available squad slots.",
-    "img": "https://static.toiimg.com/photo/msid-136766197,imgsize-113289.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/csk-ipl-squad-2027-chennai-super-kings-full-players-list-with-prices-complete-list-of-players-bought-at-ipl-auction-retained-and-released-players/articleshow/136765826.cms",
-    "time": "2026-12-16T06:15:53.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "IPL 2027 auction kicks off with steal buy as Hetmyer joins SRH for base price",
-    "desc": "Sunrisers Hyderabad (SRH) opened their IPL 2027 auction campaign with a bargain signing, acquiring West Indies batter Shimron Hetmyer for his base price of Rs 2 crore. Known for his explosive batting and finishing abilities, Hetmyer adds valuable firepower to SRH's middle order ahead of the league's landmark 20th season.",
-    "img": "https://static.toiimg.com/photo/msid-136779660,imgsize-24832.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-2027-auction-kicks-off-with-steal-buy-as-shimron-hetmyer-joins-srh-for-base-price/articleshow/136778837.cms",
-    "time": "2026-12-16T06:14:46.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Varun Tej calls Lavanya Tripathi his ‘best friend’ in birthday wish",
-    "desc": "Varun Tej wished Lavanya Tripathi on Tuesday, December 15, praising her as his friend and their son's mother. He shared photographs of the couple with their son, Vaayuv Tej Konidela, through an Instagram post. The pair met during filming of Mister in 2016, reunited for Antariksham 9000 KMPH, and married in Tuscany in 2023. They welcomed their son in September 2025 and later announced his name as Vaayuv Tej Konidela.",
-    "img": "https://static.toiimg.com/photo/msid-136778756,imgsize-494285.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/varun-tej-wishes-wife-lavanya-tripathi-on-birthday-calls-her-his-best-friend-and-bestest-mother-to-their-son-vaayuv/articleshow/136778703.cms",
-    "time": "2026-12-16T05:34:17.000Z"
-  },
-  {
     "cat": "Business",
     "title": "Rupee gives up nine-month high, slips 11 paise against dollar as crude prices rise",
     "desc": "The rupee slipped 11 paise to 92.10 against the dollar after touching a nine-month high. A stronger dollar and rising crude prices weighed on the currency, though foreign investment and optimism over trade limited its decline. The rupee had advanced 18 paise on Tuesday to close at 91.99. Meanwhile, Brent crude and the dollar index climbed, while Indian shares fell in early trading.",
@@ -268,51 +619,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-gives-up-nine-month-high-slips-11-paise-against-dollar-as-crude-prices-rise/articleshow/136778417.cms",
     "time": "2026-12-16T05:22:59.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Justin addresses Britney's abortion revelation",
-    "desc": "Timberlake addressed Spears' abortion revelation, saying they made the decision together during their early relationship. He said both partners had tried to approach the decision thoughtfully with care and love. Spears' memoir said she loved Timberlake, wanted the pregnancy, and found the abortion deeply painful. She wrote Timberlake had considered them too young and unprepared to raise a child together.",
-    "img": "https://static.toiimg.com/photo/msid-136778323,imgsize-113142.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/justin-timberlake-addresses-britney-spears-abortion-revelation-sam-asghari-urges-singer-just-be-a-man-and-apologise/articleshow/136777724.cms",
-    "time": "2026-12-16T05:13:45.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Vaibhav Sooryavanshi falls for 35 after record-breaking century in Vijay Hazare Trophy",
-    "desc": "Vaibhav Sooryavanshi had made a stunning 102 off just 42 balls against Tamil Nadu in Bihar's opening match of the tournament. However, he managed only 35 runs off 36 balls against Baroda, hitting three fours and three sixes.",
-    "img": "https://static.toiimg.com/photo/msid-136778103,imgsize-24713.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/vaibhav-sooryavanshi-falls-for-35-after-record-breaking-century-in-vijay-hazare-trophy/articleshow/136777980.cms",
-    "time": "2026-12-16T05:01:19.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Vishnu Manchu warns of legal action over trolling and AI misuse",
-    "desc": "Vishnu Manchu has warned that those responsible for trolling and misusing AI in Telugu cinema could face legal action. Industry representatives met in Hyderabad to discuss propaganda and attacks targeting actors. Manchu said industry leaders knew who was behind the conduct and urged them to stop. He added that teams would pursue offenders if it continued, with another meeting planned next month.",
-    "img": "https://static.toiimg.com/photo/msid-136778071,imgsize-190667.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vishnu-manchu-warns-of-legal-action-against-online-trolls-and-ai-misuse-targeting-telugu-actors-says-we-already-know-who-is-behind-it/articleshow/136778030.cms",
-    "time": "2026-12-16T05:00:32.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Bus carrying pilgrims from T.N. to Sabarimala meets with accident in Kottayam; 17 injured",
-    "desc": "In the visuals of the accident, the vehicle, a mini bus, can be seen veering off the road while trying to avoid another vehicle in front of it. The mini bus then slightly tilted to one side, resting on the wall",
-    "img": "https://th-i.thgim.com/public/news/national/kerala/9koo18/article71821016.ece/alternates/LANDSCAPE_1200/Accident%20stock.jpeg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/kerala/bus-carrying-pilgrims-from-tn-to-sabarimala-meets-with-accident-in-kottayam-17-injured/article71821015.ece",
-    "time": "2026-12-16T04:52:21.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Sex abuse charges refiled by prosecutors in New Mexico against Timothy Busfield",
-    "desc": "four counts of criminal sexual contact involving a minor and one of child abuse. The allegations concern twin brothers, reportedly seven or eight at the time, and Busfield’s directing work on The Cleaning Lady between 2022 and 2024. His attorney says Busfield is innocent and welcomes a court hearing.",
-    "img": "https://static.toiimg.com/photo/msid-136777925,imgsize-170549.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/sex-abuse-charges-refiled-against-actor-timothy-busfield-in-new-mexico-the-civil-attorney-says-they-are-confident-the-evidence-will-lead-to-full-exoneration/articleshow/136777864.cms",
-    "time": "2026-12-16T04:52:06.000Z"
   },
   {
     "cat": "Sports",
@@ -324,24 +630,6 @@ const newsData_en = [
     "time": "2026-12-16T04:47:32.000Z"
   },
   {
-    "cat": "Politics",
-    "title": "As India and Canada ambitiously target doubling of bilateral trade by 2030, what are the prospects and hurdles",
-    "desc": "Prime Minister Narendra Modi and his Canadian counterpart Mark Carney have reaffirmed their ambition to increase bilateral trade to 70 billion Canadian dollars in four years through CEPA. If India rises up to the occasion, the target could unlock huge potential, as the charts in this article show",
-    "img": "https://th-i.thgim.com/public/incoming/8c6qa8/article71821004.ece/alternates/LANDSCAPE_1200/TH13-Varghese-IGV6GU6V98.3.jpg.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/data/as-india-and-canada-ambitiously-target-doubling-of-bilateral-trade-by-2030-what-are-the-prospects-and-hurdles/article71821001.ece",
-    "time": "2026-12-16T04:44:15.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Another blow for IPL! Livingstone joins Marsh, Jansen in announcing retirement",
-    "desc": "England all-rounder Liam Livingstone has retired from the IPL ahead of the 2027 mini-auction, freeing up Rs 6 crore for Chennai Super Kings and taking their purse to Rs 34.05 crore. Australia’s Mitchell Marsh and South Africa’s Marco Jansen have also withdrawn. Livingstone last played for SRH, scoring just 15 runs in two matches during IPL 2026.",
-    "img": "https://static.toiimg.com/photo/msid-136777815,imgsize-125560.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/another-blow-for-ipl-liam-livingstone-joins-mitchell-marsh-marco-jansen-in-announcing-retirement/articleshow/136777622.cms",
-    "time": "2026-12-16T04:42:58.000Z"
-  },
-  {
     "cat": "Business",
     "title": "India's current account deficit may hit 1.7% of GDP in FY27, crude could offer relief",
     "desc": "Several banks project India's current account deficit at 1.7% of GDP in the coming FY27 fiscal year. The record trade gap widened as imports of oil, gold and silver rose, while services exports offered less support. Emkay says the deficit could fall to 1.4% if Brent averages $90 per barrel, while UBI assumes prices of $90-$92. ICICI expects the deficit to rise from 0.",
@@ -349,24 +637,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/business/india-business/indias-current-account-deficit-may-hit-1-7-of-gdp-in-fy27-easing-crude-could-offer-relief/articleshow/136777400.cms",
     "time": "2026-12-16T04:28:16.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "India’s deadliest coal mine disasters: Major tragedies since 1936",
-    "desc": "India’s long history of deadly coal mine disasters is further driven by aging infrastructure, weak safety enforcement, and limited training, with a 2026 government report showing deaths rising from 28 in 2022 to 54 in 2025 across the sector.",
-    "img": "https://th-i.thgim.com/public/incoming/c7r05d/article71820934.ece/alternates/LANDSCAPE_1200/2026-12-15T065014Z_529307975_RC268PAEL4B4_RTRMADP_3_INDIA-BLAST-MINE.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
-    "time": "2026-12-16T04:14:33.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Brooke Shields' husband arrested on DWI charge",
-    "desc": "Chris Henchy was arrested on suspicion of DWI after an alleged hit-and-run in Southampton Village. Police records placed the incident around midnight between December 4 and 5, before Henchy was taken into custody. His attorney denied Henchy fled, saying he parked nearby and cooperated with arriving police officers. The driver was taken to hospital, while their condition was not disclosed by Henchy’s attorney.",
-    "img": "https://static.toiimg.com/photo/msid-136777043,imgsize-296807.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/brooke-shields-husband-chris-henchy-arrested-on-suspicion-of-dwi-attorney-denies-hit-and-run-allegations-reports/articleshow/136776512.cms",
-    "time": "2026-12-16T03:53:59.000Z"
   },
   {
     "cat": "Entertainment",
@@ -378,24 +648,6 @@ const newsData_en = [
     "time": "2026-12-16T03:45:48.000Z"
   },
   {
-    "cat": "Entertainment",
-    "title": "Meghan Markle wears a $21,000 necklace in new family photos that was gifted to her by Prince Harry",
-    "desc": "Meghan Markle’s emerald-and-diamond necklace has become a recurring family keepsake, appearing in new photographs and at public outings. Prince Harry reportedly gave her the piece, valued at about $21,000, for Mother’s Day; it features Archie’s birthstone. Chris Allerton photographed the family’s Christmas card at their English home. After visiting Winter Wonderland, they plan to spend the holidays in Montecito with Doria Ragland.",
-    "img": "https://static.toiimg.com/photo/msid-136776842,imgsize-107640.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/meghan-markle-sports-a-21000-necklace-for-new-christmas-card-family-photos/articleshow/136776789.cms",
-    "time": "2026-12-16T03:38:27.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Sydney Sweeney shares a glimpse of her home decked in Christmas and Hanukkah decor",
-    "desc": "From twinkling trees to a menorah, Sydney Sweeney’s Florida home embraced both Christmas and Hanukkah in festive Instagram photos. She hosted a Hanukkah dinner with boyfriend Scooter Braun, and a gingerbread house featured his children’s names. Purchased in June 2024 for USD 13.5 million, her waterfront property includes six bedrooms and a 7,720-square-foot main house, plus an aquarium, wine room, elevator, and gym.",
-    "img": "https://static.toiimg.com/photo/msid-136776782,imgsize-421485.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/sydney-sweeney-decorates-her-13-5m-florida-home-for-the-festivals-puts-scooter-brauns-childrens-names-on-a-gingerbread-house/articleshow/136776696.cms",
-    "time": "2026-12-16T03:33:45.000Z"
-  },
-  {
     "cat": "Business",
     "title": "India mines 1.6 tonnes of gold vs China's 370 tonnes; why 27 blocks remain idle",
     "desc": "India imports between 650 and 800 tonnes of gold annually to meet approximately 98.5% of its requirements, while domestic mines produce only about 1.6 tonnes, the report said. The country's gold import bill stood at around $72 billion in the 2025-26 fiscal year. The report noted that all three gold mines currently operating in India were established before the auction system was introduced.",
@@ -403,60 +655,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/business/india-business/india-produces-just-1-6-tonnes-of-gold-a-year-compared-with-chinas-370-tonnes-nearly-230-times-indias-output-while-importing-98-5-of-its-gold-needs-at-a-cost-of-72-billion-why-27-auctioned-mining-blocks-are-yet-to-start-production/articleshow/136761391.cms",
     "time": "2026-12-16T03:31:00.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Channing Tatum attends ‘Avengers: Doomsday’ LA premiere with 13-year-old daughter Everly Tatum",
-    "desc": "Doomsday at Inglewood’s Intuit Dome with daughter Everly. They arrived together, Tatum wearing a black suit and Everly a black dress, sandals, and ankle-length coat. He shared that he nearly declined the role because filming would separate him from family for months. Everly is generally kept out of public view but has attended events with both parents.",
-    "img": "https://static.toiimg.com/photo/msid-136776667,imgsize-49494.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/channing-tatum-and-daughter-everly-tatum-walk-the-green-carpet-together-at-the-doomsday-la-premiere-the-actor-says-his-daughter-is-his-big-supporter/articleshow/136776535.cms",
-    "time": "2026-12-16T03:26:48.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Atlee lauds Shah Rukh Khan's new avatar in 'King'",
-    "desc": "Atlee praised Shah Rukh Khan’s King trailer, celebrating actor’s appearance and Suhana Khan’s screen presence. He praised Deepika Padukone, Rani Mukerji, Kareena Kapoor, Anil Kapoor and Abhishek Bachchan for performances. Atlee congratulated Siddharth Anand, Anirudh Ravichander and production teams while praising songs and theme music. King follows an assassin and protégé, with Shah Rukh Khan, Suhana Khan and Abhishek Bachchan.",
-    "img": "https://static.toiimg.com/photo/msid-136776594,imgsize-40170.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sid-bro-one-more-banger-atlee-lauds-shah-rukh-khans-new-avatar-in-king-calls-suhana-khan-a-future-superstar/articleshow/136776587.cms",
-    "time": "2026-12-16T03:20:47.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "'King' trailer: Abhay Verma's bloodied look sparks speculation",
-    "desc": "Abhay Verma’s trailer appearance in King prompted questions about his undisclosed character and possible allegiance. Viewers speculate he may be an antagonist or have a connection to Suhana Khan’s character. Reports suggest he may join Anil Kapoor’s villainous group, though his allegiance remains officially unconfirmed. Social media users praised his screen presence and anticipated seeing him take on different roles.",
-    "img": "https://static.toiimg.com/photo/msid-136776483,imgsize-134502.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-trailer-abhay-vermas-bloodied-look-sparks-speculation-is-he-playing-a-villain-netizens-discuss-possible-suhana-khan-connection/articleshow/136776426.cms",
-    "time": "2026-12-16T03:10:40.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Sindarov pulls out of Wijk aan Zee Masters; Indian GM among replacements",
-    "desc": "Newly crowned World Chess Champion Javokhir Sindarov has withdrawn from the Tata Steel Chess Tournament 2027, with Indian GM Arjun Erigaisi joining the line-up alongside Wesley So and Parham Maghsoodloo. Erigaisi also clarified that he did not help Sindarov prepare for his World Championship match against D Gukesh, as the contest was against a fellow Indian.",
-    "img": "https://static.toiimg.com/photo/msid-136776416,imgsize-107933.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/chess/world-chess-champion-javokhir-sindarov-pulls-out-of-wijk-aan-zee-masters-indian-gm-among-replacements/articleshow/136776032.cms",
-    "time": "2026-12-16T03:05:48.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Docu-series on Johnny Depp's life and career in the works",
-    "desc": "Johnny Depp will headline a four-part Netflix documentary directed by Allen Hughes, with a 2027 premiere planned. The series will include interviews and access to Depp’s journals, sketches, artwork, music, and other personal archives. Hughes said Depp discussed his artistic and personal journey from childhood, while Netflix will retain final-cut approval.",
-    "img": "https://static.toiimg.com/photo/msid-136776303,imgsize-84478.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/johnny-depp-to-headline-documentary-on-his-life-and-career-four-part-series-set-for-2027-release/articleshow/136775895.cms",
-    "time": "2026-12-16T02:59:09.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "Prabhas teams up with 'Scene' director Jithu Madhavan",
-    "desc": "Prabhas and director Jithu Madhavan have confirmed their first film together, unveiling a poster that places the actor in an upward beam of light and teases “madness.” The project remains shrouded in mystery, with no title, plot, full cast, or character details announced. Gulte reports a theatrical release is planned by or before summer 2028, as Prabhas also prepares several other major films.",
-    "img": "https://static.toiimg.com/photo/msid-136776203,imgsize-207039.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/prabhas-teams-up-with-scene-director-jithu-madhavan-first-poster-promises-unfamiliar-madness-/articleshow/136776174.cms",
-    "time": "2026-12-16T02:54:05.000Z"
   },
   {
     "cat": "Business",
@@ -477,15 +675,6 @@ const newsData_en = [
     "time": "2026-12-16T02:10:51.000Z"
   },
   {
-    "cat": "Sports",
-    "title": "Four players make late entry",
-    "desc": "Four Bangladesh cricketers have been added to the IPL 2027 auction shortlist at the last minute. Fast bowlers Nahid Rana, Hasan Mahmud and Taskin Ahmed, along with batter Shamim Hossain, will take part in the accelerated round of the auction on Wednesday.",
-    "img": "https://static.toiimg.com/photo/msid-136775216,imgsize-62856.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/bangladesh-twist-in-ipl-2027-auction-nahid-rana-taskin-ahmed-among-four-late-entries/articleshow/136775142.cms",
-    "time": "2026-12-16T01:50:11.000Z"
-  },
-  {
     "cat": "Business",
     "title": "Woman faces tax on Rs 3.69 crore cash deposits from bangle traders; ITAT grants relief",
     "desc": "A woman was running a successful handicrafts business for several years. A few years ago, she began an additional business in which she handled cash for a commission. Under this arrangement, bangle traders from different parts of India deposited money into her current accounts. She would then withdraw the cash and use it to make payments to bangle suppliers in Firozabad.",
@@ -493,33 +682,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/business/india-business/a-woman-received-rs-rs-3-69-crore-from-bangle-traders-in-her-bank-accounts-as-part-of-her-commission-based-business-but-income-tax-department-treats-it-as-unexplained-income-under-section-69a-and-imposes-higher-tax-itat-agra-overturns-addition-after-finding-no-evidence/articleshow/136754153.cms",
     "time": "2026-12-16T01:31:00.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Varanasi to host two LSG home matches in IPL 2027",
-    "desc": "Varanasi is set to enter the IPL map, with its newly constructed international cricket stadium in Ganjari scheduled to host two Lucknow Super Giants home matches during the 2027 season. The 35,000-capacity venue will bring IPL action to eastern Uttar Pradesh and mark a significant milestone for the region's cricketing infrastructure.",
-    "img": "https://static.toiimg.com/photo/msid-136774875,imgsize-52957.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/varanasi-to-host-two-lsg-home-matches-in-ipl-2027/articleshow/136774821.cms",
-    "time": "2026-12-16T01:23:23.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "'Doomsday' advance hits Rs 250 cr; film secures Rs 100 cr opening",
-    "desc": "Doomsday has earned Rs 248.74 crore in Indian advance bookings ahead of its December 17 release. Excluding blocked seats, sales total Rs 223.13 crore from 50.78 lakh tickets, according to Sacnilk. Opening-day advance sales are estimated at Rs 100.24 crore, while reported gross bookings have reached Rs 109.68 crore. Trade estimates put its opening near Rs 150 crore, which would set a record for Hollywood films in India.",
-    "img": "https://static.toiimg.com/photo/msid-136774490,imgsize-433189.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-advance-booking-robert-downey-jr-and-chris-evans-starrer-hits-rs-250-crore-in-india-becomes-first-hollywood-film-with-rs-100-crore-opening/articleshow/136774438.cms",
-    "time": "2026-12-16T00:58:18.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "'Shoot us', tempers flare as victims' families demand answers",
-    "desc": "An explosion at an Asansol coal mine has killed 18 people, and rescue teams are still searching for workers believed trapped underground. Eastern Coalfields Limited said eight bodies were brought to the surface, while ten remained below. The victims were sent to Bardhaman Medical College for post-mortem examinations because identification was not possible at the site. Army personnel and specialist teams continue operations amid hazardous conditions.",
-    "img": "https://static.toiimg.com/photo/msid-136774457,imgsize-195674.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms",
-    "time": "2026-12-16T00:43:34.000Z"
   },
   {
     "cat": "World",
@@ -613,39 +775,12 @@ const newsData_en = [
   },
   {
     "cat": "Business",
-    "title": "Dairy, cereals and sugar off the table: Understanding India's red lines in US trade deal",
-    "desc": "India is expanding trade access through agreements while shielding sensitive sectors such as agriculture and dairy. An interim deal with the United States targets $500 billion in bilateral trade by 2030, with improved opportunities for exporters. Similar agreements with the EU, New Zealand, Oman and Canada preserve safeguards while opening markets. The strategy supports farmers and smaller firms, but competitiveness and consumer prices remain concerns.",
-    "img": "https://static.toiimg.com/photo/msid-136759158,imgsize-316084.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/dairy-cereals-and-sugar-off-the-table-understanding-indias-red-lines-in-us-trade-deal/articleshow/136758678.cms",
-    "time": "2026-12-15T12:34:37.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "India's labour force participation rate rises to 56.3% in Nov, female participation up",
-    "desc": "Overall India’s participation rate rose to 56.3% in November 2026, from 55.7% in October. Unemployment among those aged 15-plus declined from 4.9% in October to 4.7% in November. Female participation climbed 1.1 points to 36.1%, with rural and urban rates also rising. The worker population ratio increased to 53.7%, while rural and urban figures also rose. Worker population ratio for women reached 34.4%, while male unemployment fell across both regions.",
-    "img": "https://static.toiimg.com/photo/msid-136756963,imgsize-229386.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/indias-labour-force-participation-rate-rises-to-56-3-in-november-female-participation-up/articleshow/136756805.cms",
-    "time": "2026-12-15T11:45:18.000Z"
-  },
-  {
-    "cat": "Business",
     "title": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February",
     "desc": "The new joint statement on the deal and supporting documents by the Commerce Ministry show the latest version of the interim trade deal does not differ in substance from what was agreed in February 2026",
     "img": "https://th-i.thgim.com/public/incoming/wlcaj2/article71817004.ece/alternates/LANDSCAPE_1200/20261215009L.jpg",
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/business/Economy/india-us-deal-moves-forward-but-tariffs-not-set-and-other-terms-largely-the-same-as-in-february/article71816993.ece",
     "time": "2026-12-15T11:19:55.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Gold imports drop 40% after duty hike, but smuggling may be rising",
-    "desc": "Official gold imports fell 40% year-on-year to $25 billion in the first seven months of FY27. Although the decline could suggest that higher duties have helped restrain gold demand and reduce pressure on India's current account deficit (CAD), Kotak cautioned that official data may not capture the actual volume of gold entering the country.",
-    "img": "https://static.toiimg.com/photo/msid-136752485,imgsize-830488.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/indias-official-gold-imports-fall-40-to-25-billion-in-seven-months-after-import-duty-hike-but-unofficial-imports-may-be-rising-via-smuggling-50-tonnes-worth-6-billion-may-have-entered-through-unofficial-channels-in-third-quarter/articleshow/136752340.cms",
-    "time": "2026-12-15T11:16:39.000Z"
   },
   {
     "cat": "Business",
@@ -666,15 +801,6 @@ const newsData_en = [
     "time": "2026-12-15T10:58:43.000Z"
   },
   {
-    "cat": "Business",
-    "title": "Sebi proposes 24-month dormancy period for demat accounts, debit freeze after 5 years",
-    "desc": "Sebi proposed treating demat accounts as dormant after 24 inactive months, aligning them with trading accounts. The plan would freeze debits after five inactive years but permit credits and require investor notifications. Zero-balance accounts with no linked trading account could close after seven years. Sebi says aligned timelines may ease compliance and reactivation while addressing fraud and upkeep concerns; 3% meet closure criteria.",
-    "img": "https://static.toiimg.com/photo/msid-136755321,imgsize-60520.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/sebi-proposes-24-month-dormancy-period-for-demat-accounts-debit-freeze-after-5-years/articleshow/136755221.cms",
-    "time": "2026-12-15T10:46:59.000Z"
-  },
-  {
     "cat": "World",
     "title": "India-Canada relations: Can new agreements put past tensions to rest?",
     "desc": "India and Canada are moving towards a major diplomatic reset under Prime Ministers Narendra Modi and Mark Carney, with agreements covering trade, defence, energy, security and mobility. The proposed Comprehensive Economic Partnership Agreement (CEPA), expected to be signed in 2027, could eliminate tariffs on nearly all goods and potentially double bilateral trade from around $30 billion.",
@@ -684,33 +810,6 @@ const newsData_en = [
     "time": "2026-12-15T10:27:43.000Z"
   },
   {
-    "cat": "Business",
-    "title": "Farmers' interests fully protected in India-US FTA, says Shivraj; hits back at Rahul",
-    "desc": "Shivraj Singh Chouhan said India’s interim trade agreement with the United States protected key agricultural products. He said dairy, poultry, wheat, rice, maize, soybeans, pulses and oilseeds received no tariff concessions. Chouhan said selected Indian exports, including spices, tea and coffee, would gain American market access. Goyal said $500 billion represented an intention to purchase US goods, not a binding commitment.",
-    "img": "https://static.toiimg.com/photo/msid-136754126,imgsize-1105647.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/farmers-interests-fully-protected-in-india-us-trade-deal-says-shivraj-singh-chouhan-hits-back-at-rahul-gandhi/articleshow/136753935.cms",
-    "time": "2026-12-15T10:06:57.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Another blow to crisis-hit SpiceJet; Tribunal rejects plea to resume share trading",
-    "desc": "SAT dismissed SpiceJet’s appeal against BSE’s trading suspension after two missed financial-results deadlines. The airline said it had appointed SRGA as statutory auditor and would file June-quarter results by December 31. Sebi was examining former auditor Kalyaniwalla and Mistry’s resignation after its disclaimer. SpiceJet also cancelled flights through December 17 amid financial strain, pursued up to Rs 5,500 crore in fundraising, and owed employees about Rs 450 crore.",
-    "img": "https://static.toiimg.com/photo/msid-136751118,imgsize-108145.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/another-blow-to-crisis-hit-spicejet-tribunal-rejects-plea-to-resume-share-trading/articleshow/136750178.cms",
-    "time": "2026-12-15T08:05:27.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "India-US trade breakthrough and the Section 301 probe that still hangs over it",
-    "desc": "Phase one of the India–US trade agreement is moving through formal review, though the announcement does not settle duties. Stakeholders can submit comments by January 5, ahead of January 25 hearings, as US officials consider final rates. Current export costs include a 10% tariff and additional levies on steel, aluminium and auto components; legal review could last two to three months before signing and rollout.",
-    "img": "https://static.toiimg.com/photo/msid-136750989,imgsize-143456.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-trade-breakthrough-and-the-section-301-probe-that-still-hangs-over-it/articleshow/136750383.cms",
-    "time": "2026-12-15T08:02:32.000Z"
-  },
-  {
     "cat": "World",
     "title": "While IPCC scientists wait, nations spend years squabbling over a calendar",
     "desc": "At the heart of their disagreement is whether the IPCC should publish its reports in time for a global review of climate action due in 2028. India and some other developing countries have argued that doing so would compromise their ability to participate on equitable terms",
@@ -718,15 +817,6 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
     "time": "2026-12-15T06:38:22.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "What is the gold price outlook on December 15, 2026?",
-    "desc": "Gold is expected to trade with a bearish bias amid choppy and volatile market conditions, as the US Dollar Index could extend its rally towards 107. The metal may find some support if technology stocks come under pressure. However, the overall hawkish FOMC outcome is likely to keep the US Dollar firm.",
-    "img": "https://static.toiimg.com/photo/msid-136747848,imgsize-591403.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-where-are-gold-rates-headed-on-december-15-2026-and-in-the-near-term-mcx-gold-silver-prices/articleshow/136747783.cms",
-    "time": "2026-12-15T05:52:05.000Z"
   },
   {
     "cat": "Tech",
@@ -739,30 +829,12 @@ const newsData_en = [
   },
   {
     "cat": "Business",
-    "title": "Rupee rises 15 paise to 92.02 against US dollar; India-US trade deal lifts sentiment",
-    "desc": "The rupee strengthened 15 paise to 92.02 per dollar in early Tuesday trade, buoyed by inflows, softer crude prices and optimism surrounding the India-US trade agreement. The deal reduced uncertainty after negotiations and may support investment and equity inflows, analysts said. Indian shares advanced despite losses in Asian markets, but November’s record trade deficit may curb further gains.",
-    "img": "https://static.toiimg.com/photo/msid-136746781,imgsize-49374.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-rises-15-paise-to-92-02-against-us-dollar-india-us-trade-deal-lifts-sentiment/articleshow/136746762.cms",
-    "time": "2026-12-15T05:03:19.000Z"
-  },
-  {
-    "cat": "Business",
     "title": "Stock markets pare early gains on elevated domestic inflation reading, weak global trends",
     "desc": "Retail inflation rose to a more than a two-year high of 6.17% in November on higher food prices, with the reading remaining above the RBI's 6% upper tolerance limit for the second month in a row",
     "img": "https://th-i.thgim.com/public/incoming/9kovek/article71816599.ece/alternates/LANDSCAPE_1200/4_Union%20budget_Mumbai.jpg",
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/business/markets/stock-markets-india-us-trade-deal-talks-inflation-december-15-2026/article71816576.ece",
     "time": "2026-12-15T04:56:32.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Why does the interim India-US trade deal matter? 12 key FAQs answered",
-    "desc": "India and the United States have signed an interim trade agreement designed to widen market access and boost bilateral commerce. It spans textiles, pharmaceuticals, manufacturing, fisheries and agriculture, while shielding sensitive Indian dairy and farm products. Tariff exemptions across more than 1,850 product categories could benefit exporters, workers, farmers and manufacturers. Further steps are needed before implementation, with predictable tariffs and stronger supply chains among its goals.",
-    "img": "https://static.toiimg.com/photo/msid-136746204,imgsize-117618.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/what-does-the-interim-india-us-trade-deal-mean-for-india-12-key-faqs-answered/articleshow/136746102.cms",
-    "time": "2026-12-15T04:19:29.000Z"
   },
   {
     "cat": "World",
@@ -772,33 +844,6 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/news/international/vietnam-says-trade-talks-with-us-concluded-joint-statement-signed/article71816371.ece",
     "time": "2026-12-15T02:14:14.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "At 17% tariff, what India gains from interim trade deal with US: Explained",
-    "desc": "The agreement is expected to give Indian exporters access to new opportunities in the world's largest economy, strengthen existing market access and help move bilateral trade between the two countries towards $500 billion (Rs 46.20 lakh crore) by 2030.",
-    "img": "https://static.toiimg.com/photo/msid-136742973,imgsize-637232.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-interim-trade-deal-signed-at-17-tariff-how-india-benefits-from-500-billion-agreement/articleshow/136740674.cms",
-    "time": "2026-12-14T23:14:52.000Z"
-  },
-  {
-    "cat": "World",
-    "title": "U.K. PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
-    "desc": "Speaking at the G20 summit in Florida, Andy Burnham reiterated that Britain will put AI safety at the top of the agenda when it assumes the grouping's presidency next year and bids to secure an international pact",
-    "img": "https://th-i.thgim.com/public/incoming/z5jh1y/article71815690.ece/alternates/LANDSCAPE_1200/2026-12-14T202803Z_1408941911_RC2W7PAWYZK5_RTRMADP_3_G20-SUMMIT.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/international/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027/article71815688.ece",
-    "time": "2026-12-14T22:39:26.000Z"
-  },
-  {
-    "cat": "World",
-    "title": "North Korea’s Kim visits nuclear base, eyes weapons push",
-    "desc": "During his visit to the base, Kim Jong Un laid out ‘extensive goals’ for the years ahead and said an ‘elevated nuclear posture, will make a great contribution to preserve the security of the state,’",
-    "img": "https://th-i.thgim.com/public/incoming/poh5w1/article71815687.ece/alternates/LANDSCAPE_1200/2026-12-14T221617Z_718244699_RC2BVOA41BZ4_RTRMADP_3_NORTHKOREA-NUCLEAR.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/international/north-koreas-kim-visits-nuclear-base-eyes-weapons-push/article71815686.ece",
-    "time": "2026-12-14T22:25:48.000Z"
   },
   {
     "cat": "Business",
@@ -819,15 +864,6 @@ const newsData_en = [
     "time": "2026-12-14T16:51:17.000Z"
   },
   {
-    "cat": "World",
-    "title": "Trump hosts G20 amid tensions over Russia",
-    "desc": "The G20 leaders will get a very Trumpian welcome to the summit, arriving on one of the greens outside the opulent clubhouse, next to a supersized gold statue of himself that Trump installed earlier this year.",
-    "img": "https://th-i.thgim.com/public/incoming/vk9dtl/article71815255.ece/alternates/LANDSCAPE_1200/2026-12-14T161342Z_1258176776_RC2R7PARKLVN_RTRMADP_3_G20-SUMMIT.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/international/trump-hosts-g20-amid-tensions-over-russia/article71815236.ece",
-    "time": "2026-12-14T16:22:21.000Z"
-  },
-  {
     "cat": "Business",
     "title": "PV, three-wheeler wholesales post strongest November growth; 2Ws skid",
     "desc": "“While the growth rates of all segments have moderated due to higher base compared to last year arising out of GST demand push, the overall demand outlook remains positive,” said Rajesh Menon, Director General, SIAM.",
@@ -835,15 +871,6 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/business/Industry/pv-three-wheeler-wholesales-post-strongest-november-growth-2ws-skid/article71814683.ece",
     "time": "2026-12-14T14:55:58.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Khutkar’s knock sets up Goa’s victory over Pant’s Delhi",
-    "desc": "The No. 3 batter’s 100-ball 94 and Kauthankar’s breezy 63 help the side notch up 267 for eight; Misal follows up his unbeaten 53 with two wickets as the Southern outfit wins by 24 runs",
-    "img": "https://th-i.thgim.com/public/sport/tovbgi/article71814597.ece/alternates/LANDSCAPE_1200/IMG_20261214_170710.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-khutkars-knock-sets-up-goas-victory-over-pants-delhi/article71814590.ece",
-    "time": "2026-12-14T14:08:40.000Z"
   },
   {
     "cat": "Entertainment",
@@ -856,30 +883,12 @@ const newsData_en = [
   },
   {
     "cat": "Entertainment",
-    "title": "IFFK 2026",
-    "desc": "Sharon Kleinberg says that her profession as a therapist has helped her to understand the psychology of the characters in ‘I Am Mario’. The film stands out for the director’s moving and masterful handling of a delicate subject",
-    "img": "https://th-i.thgim.com/public/news/national/kerala/y6586u/article71813971.ece/alternates/LANDSCAPE_1200/i%20am%20mario.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-mexican-psychotherapist-turned-filmmaker-sharon-kleinberg-on-her-sensitive-handling-of-a-complex-subject-in-i-am-mario/article71813980.ece",
-    "time": "2026-12-14T13:08:34.000Z"
-  },
-  {
-    "cat": "Entertainment",
     "title": "‘A Million Churnings’: Nakul Singh Sawhney’s docu-series frames how the farm stir bridged deep divides",
     "desc": "Originally conceived as a standard 90-minute documentary when independent filmmaker Nakul Singh Sawhney began filming in late 2020, the sheer scale of the protest, where farmers built self-sustaining townships 200 to 300 kilometres from home, braving rain, heat and a section of hostile media, demanded a much broader canvas",
     "img": "https://th-i.thgim.com/public/news/national/m38evk/article71811219.ece/alternates/LANDSCAPE_1200/Picture%202.jpg",
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/entertainment/movies/a-million-churnings-nakul-singh-sawhneys-docu-series-frames-how-the-farm-stir-bridged-deep-divides/article71811191.ece",
     "time": "2026-12-14T13:04:44.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "Why the RBI may raise rates further",
-    "desc": "RBI’s efforts to stabilise the rupee brought a surge of liquidity into the banking system, accelerating money and credit growth and adding to inflationary pressures; with core inflation rising, fuel price adjustments looming and the rupee’s recovery carrying costs, further rate hikes may be needed",
-    "img": "https://th-i.thgim.com/public/incoming/gdsd02/article71811662.ece/alternates/LANDSCAPE_1200/2026-12-08T105002Z_7876400_RC2V80ALHBZK_RTRMADP_3_INDIA-INVESTMENTS-DEBT-TAX-EXCLUSIVE.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/business/Economy/why-the-rbi-may-raise-rates-further/article71810713.ece",
-    "time": "2026-12-14T07:25:26.000Z"
   },
   {
     "cat": "Tech",
@@ -889,14 +898,5 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/news/international/why-the-world-needs-a-treaty-on-autonomous-weapons-even-without-a-consensus/article71810726.ece",
     "time": "2026-12-13T19:41:17.000Z"
-  },
-  {
-    "cat": "Business",
-    "title": "The case for a universal Public Distribution System",
-    "desc": "Universal PDS would help all workers cope with rising inflation; targeted food support is hard to implement effectively when 90% of the workforce is in the informal sector, many are underpaid and do not have social security",
-    "img": "https://th-i.thgim.com/public/incoming/gv67mx/article71811692.ece/alternates/LANDSCAPE_1200/MEMAU_6_8_2026_13_32_50_3_3000.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/the-case-for-a-universal-public-distribution-system/article71811534.ece",
-    "time": "2026-12-13T17:38:55.000Z"
   }
 ];
