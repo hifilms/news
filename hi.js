@@ -1,6 +1,51 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "PBKS consider legal action against Marco Jansen after IPL 2027 withdrawal, confirms co-owner Ness Wadia",
+    "desc": "Punjab Kings co-owner Ness Wadia has confirmed that the franchise is considering legal proceedings against Marco Jansen following the South African all-rounder’s decision to withdraw from the IPL 2027 season. The development comes after BCCI...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/pbks-consider-legal-action-against-marco-jansen-after-ipl-2027-withdrawal-confirms-co-owner-ness-wadia-2026-12-17-1062164",
+    "time": "2026-12-17T14:16:46.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "How many runs does Virat Kohli need to break Sachin Tendulkar's record for most runs in ODI history?",
+    "desc": "Star India batter Virat Kohli had a stellar season with the bat in 2026. After retiring from T20Is in 2024 and Tests in 2025, the senior batter has changed gears in ODIs and has rediscovered...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/how-many-runs-does-virat-kohli-need-to-break-sachin-tendulkar-s-record-for-most-runs-in-odi-history-2026-12-17-1062160",
+    "time": "2026-12-17T13:42:50.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Amit Shah to head group of ministers overseeing Ahmedabad Commonwealth Games 2030",
+    "desc": "Union Home Minister Amit Shah will lead the Group of Ministers (GoM) responsible for overseeing preparations for the Commonwealth Games 2030 in Ahmedabad. With him, several senior Union ministers and Gujarat’s top leadership are included...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/other/amit-shah-to-head-group-of-ministers-overseeing-ahmedabad-commonwealth-games-2030-2026-12-17-1062149",
+    "time": "2026-12-17T12:10:17.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Temba Bavuma backs Marco Jansen's decision to retire from IPL, says 'it's a sign of times to come'",
+    "desc": "South Africa captain Temba Bavuma has backed Marco Jansen’s decision to withdraw from the Indian Premier League. He was retained by Punjab Kings ahead of the 20th season, but soon after the retention deadline, the...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/temba-bavuma-backs-marco-jansen-s-decision-to-retire-from-ipl-says-it-s-a-sign-of-times-to-come-2026-12-17-1062142",
+    "time": "2026-12-17T10:57:32.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Dinesh Karthik explains details",
+    "desc": "Ben Stokes was expected to be a popular figure in the IPL auction, but Royal Challengers Bengaluru's bidding for him wasn’t expected by many. The defending champions were quick to raise their paddle for the...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/rcb-were-ready-to-spend-entire-auction-budget-on-ben-stokes-dinesh-karthik-explains-details-2026-12-17-1062133",
+    "time": "2026-12-17T09:51:05.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "Tamim Iqbal dismisses Mohsin Naqvi's concerns over India's participation in Asia Cup 2027",
     "desc": "BCB president Tamim Iqbal has expressed confidence in Bangladesh’s preparations to host the Asia Cup 2027. Recently, ACC and PCB chief Mohsin Naqvi questioned whether the Indian team would travel to Bangladesh for the continental...",
     "img": "",
@@ -43,50 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/mi-assessed-matheesha-pathirana-in-mumbai-before-spending-rs-28-crore-in-auction-owner-akash-ambani-reveals-2026-12-16-1062074",
     "time": "2026-12-16T17:32:36.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Rohit Sharma smashes 179, but plenty of concerns remain for India despite series-levelling win vs Sri Lanka",
-    "desc": "India beat Sri Lanka by 96 runs at the M Chinnaswamy Stadium in Bengaluru. Rohit Sharma set the tone of the day with a blistering 179-run knock off just 122 balls, but the middle order...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/rohit-sharma-smashes-179-but-plenty-of-concerns-remain-for-india-despite-series-levelling-win-vs-sri-lanka-in-bengaluru-2026-12-16-1062070",
-    "time": "2026-12-16T16:28:57.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Full squads of all 10 teams after blockbuster auction",
-    "desc": "IPL 2027 mini-auction was a blockbuster affair in Goa. Sri Lanka’s Matheesha Pathirana, who hasn’t played professional cricket since his eight-ball cameo with Kolkata Knight Riders in 2026, was bought for Rs 28 crore, while...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/ipl-2027-full-squads-of-all-10-teams-after-blockbuster-auction-2026-12-16-1062067",
-    "time": "2026-12-16T15:35:02.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "KKR drop massive hint on possible captaincy choice after IPL 2027 auction in Goa",
-    "desc": "Kolkata Knight Riders are considering Ben Stokes as a potential captain for IPL 2027 after investing Rs 14 crore in the former England skipper at the IPL 2027 mini-auction in Goa. KKR head of cricket...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/kkr-drop-massive-hint-on-possible-captaincy-choice-after-ipl-2027-auction-in-goa-2026-12-16-1062061",
-    "time": "2026-12-16T14:43:48.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "BCCI plans lifetime ban on Jansen, Marsh, Livingstone; secretary says 'no concept of retiring from IPL'",
-    "desc": "The Board of Control for Cricket in India (BCCI) has threatened Marco Jansen, Mitchell Marsh, and Liam Livingstone with the possibility that their association with the Indian Premier League could be permanently over after the...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/bcci-plans-lifetime-ban-on-jansen-marsh-livingstone-secretary-says-no-concept-of-retiring-from-ipl-2026-12-16-1062058",
-    "time": "2026-12-16T14:10:54.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Sonny Baker becomes most expensive England cricketer in IPL history; DC buy pacer for 24 crore",
-    "desc": "Delhi Capitals have roped in England fast bowler Sonny Baker for Rs 24 crore in the IPL 2027 mini-auction in Goa. The purchase made the 23-year-old the second-most expensive player at this auction and the...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/sonny-baker-becomes-most-expensive-england-cricketer-in-ipl-history-dc-buy-pacer-for-24-crore-2026-12-16-1062051",
-    "time": "2026-12-16T12:29:09.000Z"
   }
 ];
