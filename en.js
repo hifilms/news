@@ -1,12 +1,111 @@
 const newsData_en = [
   {
-    "cat": "World",
-    "title": "Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir",
-    "desc": "Humayun Kobir’s remarks came on a day when New Delhi hosted Bangladesh’s Health and Family Welfare Minister Sardar Md. Sakhawat Husain who chaired the Candidates’ Forum organised as part of the election of the World Health Organisation (WHO) Regional Director for South-East Asia",
-    "img": "https://th-i.thgim.com/public/incoming/afuegs/article71828463.ece/alternates/LANDSCAPE_1200/HXjPgs2bcAATfOF.jpg",
+    "cat": "Politics",
+    "title": "Anti-doping bill among 6 listed for winter session",
+    "desc": "Parliament’s winter session, set for December 21–30, will take up six government bills alongside spending proposals. Three GST measures would amend central, integrated and territory tax laws to implement recommendations made by the Council in October. Members will also consider anti-doping rule changes, a proposed extension of Delhi’s law through 2030, banking governance reforms and supplementary grants for 2026–27.",
+    "img": "https://static.toiimg.com/photo/msid-136833196,imgsize-1217973.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/anti-doping-bill-among-6-listed-for-winter-session/articleshow/136833044.cms",
+    "time": "2026-12-17T21:21:38.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "2 Indian sailors missing after attack on vessel off Djibouti coast",
+    "desc": "India condemned the attack that set fire to MT Lilac off Djibouti on Thursday, after two Indian sailors were reported missing. The vessel had 23 sailors and three security personnel aboard, including 12 Indian nationals. India's embassy coordinated with local authorities on search and rescue efforts and aid for survivors, while the Indian Navy joined the operation. India urged an end to attacks and the restoration of navigation.",
+    "img": "https://static.toiimg.com/photo/msid-136833183,imgsize-106622.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/2-indian-sailors-missing-after-attack-on-vessel-off-djibouti-coast/articleshow/136833045.cms",
+    "time": "2026-12-17T21:15:17.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Supreme Court stays Karnataka high court relief to Vijay Mallya",
+    "desc": "The Supreme Court paused Karnataka high court orders directing SBI-led lenders to end proceedings against Vijay Mallya and barring claims on United Breweries shares, after recoveries were deemed greater than loan claims. SBI said substantial dues remained and the finance minister’s parliamentary remarks were not properly pleaded. The Court suspended the ruling, barred SBI from selling attached shares, and requested details of recoveries; Mallya’s UK extradition remained a concern.",
+    "img": "https://static.toiimg.com/photo/msid-136833169,imgsize-50816.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/supreme-court-stays-karnataka-high-court-relief-to-vijay-mallya/articleshow/136833046.cms",
+    "time": "2026-12-17T21:12:35.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "BJP netas counter Rahul, say LK Adavni slide began after Jinnah remark",
+    "desc": "At a rally in Saharanpur, Rahul Gandhi said Rajendra Pal Gautam faced BJP criticism even after apologizing, alleging the party targeted him for being Dalit. Gandhi contrasted this with the controversy over L.K. Advani’s 2005 praise of Jinnah in Karachi, which drew objections from BJP leaders and Hindu groups. Advani later clarified his comments, withdrew his resignation as party president, and went on to lead the BJP’s 2009 election campaign.",
+    "img": "https://static.toiimg.com/photo/msid-136833141,imgsize-47708.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/bjp-netas-counter-rahul-say-lk-adavni-slide-began-after-jinnah-remark/articleshow/136833041.cms",
+    "time": "2026-12-17T21:05:46.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Woman held in Baku over Rohtak dhaba gang killings, hunt now on for gangster-BF Rathi",
+    "desc": "Jahanvi Malik and associate Keshav Shivala were detained in Azerbaijan while attempting to reach Georgia. Malik allegedly lured rival Ritolia to Rohtak's Milan Dhaba, where a shootout killed four people. After the attack, Malik was driven to Delhi airport and flew to Bangkok the following morning. Investigators traced Malik and Shivala through social media and surveillance, and authorities planned their extradition to India.",
+    "img": "https://static.toiimg.com/photo/msid-136833126,imgsize-75847.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/woman-held-in-baku-over-rohtak-dhaba-gang-killings-hunt-now-on-for-gangster-bf-rathi/articleshow/136833042.cms",
+    "time": "2026-12-17T21:02:09.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Supreme Court lets off 10 for murder of 2 who reaped their crop",
+    "desc": "The Supreme Court acquitted ten farmers, ruling they could defend their crops against forcible harvesting. The case arose from a 1997 land dispute in Surajpur, Chhattisgarh, where two people died in a confrontation. Lower courts had sentenced all ten to life imprisonment, but the bench overturned their convictions, finding the victims’ armed attempt to harvest could amount to robbery or dacoity under Section 103 of the Indian Penal Code.",
+    "img": "https://static.toiimg.com/photo/msid-136833113,imgsize-184772.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/supreme-court-lets-off-10-for-murder-of-2-who-reaped-their-crop/articleshow/136833043.cms",
+    "time": "2026-12-17T20:57:04.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Zelenskyy meets PM, accuses Russia of blocking India's proposal; EU stresses India's role in ending war",
+    "desc": "PM Modi and Zelenskyy met in Brussels, reaffirming India's commitment to dialogue and diplomacy to resolve the conflict. They reviewed cooperation and discussed safe Black Sea routes for grain and energy exports. Zelenskyy said Russia blocked India's proposal, while Ukraine remained ready for de-escalation and reciprocal steps. He thanked Modi for inviting him to India; teams coordinated a future visit. Costa urged India to press Russia for peace.",
+    "img": "https://static.toiimg.com/photo/msid-136832661,imgsize-52216.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/zelenskyy-meets-pm-accuses-russia-of-blocking-indias-proposal-eu-stresses-indias-role-in-ending-war/articleshow/136832644.cms",
+    "time": "2026-12-17T19:54:48.000Z"
+  },
+  {
+    "cat": "Entertainment",
+    "title": "IFFK 2026",
+    "desc": "Grand in its ambition and sweeping in its execution, La Bola Negra glides seamlessly across three time periods, with the Spanish Civil War setting and the poetry of Spanish poet and playwright Federico Garcia Lorca serving as the binding thread to create a powerful queer drama",
+    "img": "https://th-i.thgim.com/public/news/national/kerala/k2eu45/article71827312.ece/alternates/LANDSCAPE_1200/la%20bola%20negra.jpg",
     "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece",
-    "time": "2026-12-17T17:24:01.000Z"
+    "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-la-bola-negra-movie-review-powerful-queer-drama-that-pulses-with-life-poetry-and-the-voices-of-the-silenced-across-generations/article71827341.ece",
+    "time": "2026-12-17T19:08:20.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Sugar supplies to remain tight in 2027-28 too, Govt urges industry for max import",
+    "desc": "Imports could help steady sugar prices as supplies tighten, Food Secretary Sanjeev Chopra told industry stakeholders, encouraging them to maximise purchases. Production is projected at 270 lakh tonnes, compared with consumption of 290 lakh tonnes, while the season began with 35 lakh tonnes in stock. After quota-based imports, uncapped registrations opened; 2.5 lakh tonnes have arrived, with another 25–30 lakh tonnes expected this marketing year.",
+    "img": "https://static.toiimg.com/photo/msid-136831944,imgsize-80458.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/sugar-supplies-to-remain-tight-in-2027-28-too-govt-urges-industry-for-max-import/articleshow/136831901.cms",
+    "time": "2026-12-17T19:05:57.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Two-day special session of Karnataka legislature to be held from December 21",
+    "desc": "The Karnataka Cabinet formally decided to convene a two-day special session of the State legislature to consider two Bills pertaining to State identity, flag and symbols, and also discuss the delimitation Bill passed by Parliament",
+    "img": "https://th-i.thgim.com/public/incoming/yr5jn/article71828578.ece/alternates/LANDSCAPE_1200/Karnataka-GoverGSMGALC12.3.jpg.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/national/karnataka/two-day-special-session-of-karnataka-legislature-to-be-held-from-december-21/article71828240.ece",
+    "time": "2026-12-17T18:43:23.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Amid ski boom, J&amp;K rolls out powerful snow groomer to add more slopes",
+    "desc": "Jammu and Kashmir has added a PistenBully 600 snow groomer to improve Gulmarg’s ski slopes. Imported from Germany, the machine compacts snow and creates smoother runs for visitors. Its monitor tracks snow depth and flags stones, while two drivers receive training. Officials say demand from residents, tourists, and athletes is driving slope expansion and seasonal ski passes. Courses also prepare trainees for varied terrain across all three destinations.",
+    "img": "https://static.toiimg.com/photo/msid-136831147,imgsize-256494.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/amid-ski-boom-jk-rolls-out-powerful-snow-groomer-to-add-more-slopes/articleshow/136830991.cms",
+    "time": "2026-12-17T18:24:12.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "BJP’s bid to destabilise govt will not succeed: Omar Abdullah",
+    "desc": "Five assembly members nominated by the lieutenant governor have become the focus of a political dispute in Jammu and Kashmir. Omar Abdullah said their inclusion strengthened his government, while Mehbooba Mufti and Sajad Lone opposed BJP efforts to dislodge it. He accused Sunil Sharma of seeking to destabilise his administration from the outset. Sharma’s meeting with Amit Shah sparked speculation; he defended representation for Kashmiri Pandits and other communities.",
+    "img": "https://static.toiimg.com/photo/msid-136831067,imgsize-1798469.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/bjps-bid-to-destabilise-govt-will-not-succeed-omar-abdullah/articleshow/136830982.cms",
+    "time": "2026-12-17T18:23:36.000Z"
   },
   {
     "cat": "World",
@@ -15,7 +114,34 @@ const newsData_en = [
     "img": "https://th-i.thgim.com/public/incoming/g6sjmo/article71828336.ece/alternates/LANDSCAPE_1200/2026-12-16T001601Z_1940544566_RC2N8PAQ2F3L_RTRMADP_3_G20-SUMMIT.JPG",
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/news/international/tensions-between-milei-and-lula-cast-a-shadow-over-the-unity-of-mercosur/article71827273.ece",
-    "time": "2026-12-17T17:10:54.000Z"
+    "time": "2026-12-17T18:06:38.000Z"
+  },
+  {
+    "cat": "Politics",
+    "title": "Nepal, India hold bilateral talks to strengthen defence and security cooperation",
+    "desc": "Nepal and India opened a two-day security consultative meeting on Thursday, with defence ties and cooperation at the centre. Delegations led by Munu Mahawar and Gehendra Rajbhandari discussed military training, capacity building and stronger bilateral relations. The group, established in 2003, also reviewed agreements from Prime Minister Balendra Shah’s New Delhi visit, while both sides stressed timely implementation and closer security cooperation.",
+    "img": "https://static.toiimg.com/photo/msid-136829944,imgsize-128372.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/india/nepal-india-hold-bilateral-talks-to-strengthen-defence-and-security-cooperation/articleshow/136829626.cms",
+    "time": "2026-12-17T17:43:42.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "New owners complete acquisition of IPL, WPL champs",
+    "desc": "A consortium featuring Aditya Birla Group, The Times of India Group, Bolt Ventures and Blackstone has completed its Rs 16,660 crore acquisition of Royal Challengers Bengaluru from United Spirits after securing the necessary approvals. The deal covers the franchise’s men’s IPL and women’s WPL teams. Aryaman Birla is RCB chairman, with Satyan Gajwani as vice chairman.",
+    "img": "https://static.toiimg.com/photo/msid-136829667,imgsize-1180062.cms",
+    "src": "indiatimes.com",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/rcb-enters-a-new-era-new-owners-complete-acquisition-of-ipl-wpl-champs/articleshow/136828979.cms",
+    "time": "2026-12-17T17:37:12.000Z"
+  },
+  {
+    "cat": "World",
+    "title": "Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir",
+    "desc": "Humayun Kobir’s remarks came on a day when New Delhi hosted Bangladesh’s Health and Family Welfare Minister Sardar Md. Sakhawat Husain who chaired the Candidates’ Forum organised as part of the election of the World Health Organisation (WHO) Regional Director for South-East Asia",
+    "img": "https://th-i.thgim.com/public/incoming/afuegs/article71828463.ece/alternates/LANDSCAPE_1200/HXjPgs2bcAATfOF.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece",
+    "time": "2026-12-17T17:24:01.000Z"
   },
   {
     "cat": "Politics",
@@ -34,15 +160,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/rakhi-sawant-recalls-being-called-uneducated-fat-and-ugly-when-she-joined-bollywood-says-nobody-attended-her-mothers-funeral-except-farah-khan-salman-khan-called-to-offer-condolences-im-not-aishwarya-rai/articleshow/136828260.cms",
     "time": "2026-12-17T16:56:55.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Brahmapuram land debt takes a toll on Kochi Corporation’s Plan fund",
-    "desc": "Corporation gets no allocation under the second Plan fund instalment, with little prospect of a substantial final allotment; annual deductions of nearly ₹17 crore towards Brahmapuram land purchase leave the civic body with just over ₹6 crore from its reduced Plan fund allocation; Corporation seeks waiver of deductions as outstanding dues on the land purchase stand at ₹50 crore",
-    "img": "https://th-i.thgim.com/public/incoming/x31xev/article71828271.ece/alternates/LANDSCAPE_1200/Edit_second-leaG4NGIDV9T.3.jpg.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/kerala/brahmapuram-land-debt-takes-a-toll-on-kochi-corporations-plan-fund/article71826555.ece",
-    "time": "2026-12-17T16:14:59.000Z"
   },
   {
     "cat": "Entertainment",
@@ -72,33 +189,6 @@ const newsData_en = [
     "time": "2026-12-17T16:03:45.000Z"
   },
   {
-    "cat": "Politics",
-    "title": "Congress, SP must fight U.P. Assembly polls together to defeat BJP: Venugopal",
-    "desc": "Congress, according to sources, wants the 2024 Lok Sabha formula to be applied for seat-sharing in the 2027 Assembly elections, which makes Congress’ claim to 85 seats while the Samajwadi Party is ready to accommodate only up to 60 seats; disagreement over the choice of constituencies also complicates negotiations",
-    "img": "https://th-i.thgim.com/public/incoming/y27d9f/article71827737.ece/alternates/LANDSCAPE_1200/20261210347L.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/congress-sp-must-fight-up-assembly-polls-together-to-defeat-bjp-venugopal/article71827554.ece",
-    "time": "2026-12-17T15:58:44.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "18 more bodies located in the Chinakuri mine, death toll rises to 36",
-    "desc": "Coal Minister says 70% of rescue operation has been completed; the last working point where the explosion occurred remains unexplored; bodies have been decomposed and identities cannot be ascertained without DNA tests, says West Bengal CM",
-    "img": "https://th-i.thgim.com/public/incoming/ck14r4/article71826322.ece/alternates/LANDSCAPE_1200/2026-12-16T193636Z_1073095110_RC2U8PAMA308_RTRMADP_3_INDIA-BLAST-MINE.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/west-bengal/15-more-bodies-located-in-the-chinakuri-mine-toll-rises-to-33/article71826204.ece",
-    "time": "2026-12-17T15:50:44.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Assailants of Punjab Congress leader remain at large; key accused identified, say police",
-    "desc": "An Assistant Sub-Inspector from the Punjab Police reportedly called Kamal Kishore Sharma and informed him in advance about the vehicle and other details. This clearly indicates that the police had prior information about the threat, yet took no steps to ensure his safety, says Punjab Congress president Pargat Singh",
-    "img": "https://th-i.thgim.com/public/incoming/o0prcu/article71826118.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000512B.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-murder-shooters-alto-car-spotted-in-nayagaon-area-search-on/article71826094.ece",
-    "time": "2026-12-17T15:48:28.000Z"
-  },
-  {
     "cat": "Business",
     "title": "Textile exporters seek policy stability to capitalise on trade pacts",
     "desc": "The exemption from import duty on cotton is due to expire this month, while the continuation of the Remission of Duties and Taxes on Exported Products (RoDTEP) and the Rebate of State and Central Taxes and Levies (RoSCTL) schemes beyond this month remains uncertain.",
@@ -108,24 +198,6 @@ const newsData_en = [
     "time": "2026-12-17T15:47:37.000Z"
   },
   {
-    "cat": "Politics",
-    "title": "SEIAA to hear stakeholders before deciding on Anakkampoyil-Kalladi-Meppadi tunnel road project’s environmental clearance",
-    "desc": "SEIAA cites ‘serious safety and environmental concerns’ flagged in the field inspection report on the July 7 landslide, including the instability of the affected slope, the need for comprehensive geological, geotechnical and hydrogeological investigations, and the adequacy of existing slope stabilisation and drainage arrangements",
-    "img": "https://th-i.thgim.com/public/incoming/sxlbeq/article71827917.ece/alternates/LANDSCAPE_1200/-Updated-for-PrGFFG7VK9F.5.jpg.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/kerala/seiaa-to-hear-stakeholders-before-deciding-on-anakkampoyil-kalladi-meppadi-tunnel-road-projects-environmental-clearance/article71826822.ece",
-    "time": "2026-12-17T15:43:29.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Amaravati Quantum Valley set to export indigenous systems to U.S., Europe",
-    "desc": "Chief Minister N. Chandrababu Naidu reportedly will flag off the consignments at Quantum Leap on December 21; the event is expected to see a slew of launches related to quantum technology, including an indigenously designed quantum chip and Bharat Quantum OS, a national quantum operating system, besides announcement of various new initiatives in the area",
-    "img": "https://th-i.thgim.com/public/incoming/z4j22f/article71828089.ece/alternates/LANDSCAPE_1200/vjkvg-quantum%205.JPG",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valley-set-to-export-indigenous-systems-to-us-europe/article71827569.ece",
-    "time": "2026-12-17T15:36:29.000Z"
-  },
-  {
     "cat": "Entertainment",
     "title": "Vishnu Vishal, Mamitha Baiju's 'Irandu Vaanam' explore love and fantasy",
     "desc": "The trailer for Irandu Vaanam spotlights romance and fantasy in a hill-town story starring Vishnu Vishal and Mamitha Baiju. Directed by Ramkumar, the film follows two lives transformed by love, marking his third collaboration with Vishnu Vishal after Mundasupatti and Ratsasan. It is Mamitha Baiju’s first film with the actor, features songs by Dhibu Ninan Thomas, and arrives in cinemas worldwide on December 25 after moving from October 23.",
@@ -133,33 +205,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-trailer-vishnu-vishal-and-mamitha-baiju-explore-love-and-fantasy-in-ramkumars-romantic-drama/articleshow/136826158.cms",
     "time": "2026-12-17T15:25:14.000Z"
-  },
-  {
-    "cat": "Entertainment",
-    "title": "IFFK 2026",
-    "desc": "Grand in its ambition and sweeping in its execution, La Bola Negra glides seamlessly across three time periods, with the Spanish Civil War setting and the poetry of Spanish poet and playwright Federico Garcia Lorca serving as the binding thread to create a powerful queer drama",
-    "img": "https://th-i.thgim.com/public/news/national/kerala/k2eu45/article71827312.ece/alternates/LANDSCAPE_1200/la%20bola%20negra.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-la-bola-negra-movie-review-powerful-queer-drama-that-pulses-with-life-poetry-and-the-voices-of-the-silenced-across-generations/article71827341.ece",
-    "time": "2026-12-17T15:24:29.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "'Those corrupt bowed down': Rahul's broadside against Sharad Pawar, DMK amid tussle with Akhilesh over seat-sharing for UP assembly elections",
-    "desc": "Rahul Gandhi criticized former INDIA allies for backing delimitation, accusing them of yielding to pressure from Modi. He portrayed Congress as the sole party able to challenge the BJP, citing its MPs’ parliamentary opposition. Gandhi accused Sharad Pawar, the DMK, Asaduddin Owaisi and Chandrashekhar Aazad of failing to resist Modi. The delimitation bill became law as opposition unity weakened. Meanwhile, allies questioned Congress’s leadership and Tamil Nadu decisions.",
-    "img": "https://static.toiimg.com/photo/msid-136827391,imgsize-1352448.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/india/those-corrupt-bowed-down-rahuls-broadside-against-sharad-pawar-dmk-amid-tussle-with-akhilesh-over-up-seats/articleshow/136824791.cms",
-    "time": "2026-12-17T15:03:59.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Pakistan extends airspace ban on India by another month",
-    "desc": "Pakistan has extended its ban on Indian aircraft using its airspace until January 24 again. The notice covers Karachi and Lahore FIRs and includes Indian military flights and airline-operated aircraft. Indian carriers take longer routes to avoid Pakistan, increasing fuel use, costs, and travel time. Reciprocal bans began in April 2025 after the Pahalgam attack killed 26 people in Kashmir.",
-    "img": "https://static.toiimg.com/photo/msid-136826190,imgsize-102250.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/india/20-months-and-counting-pakistan-extends-airspace-ban-on-india-by-another-month/articleshow/136826137.cms",
-    "time": "2026-12-17T15:02:11.000Z"
   },
   {
     "cat": "World",
@@ -189,15 +234,6 @@ const newsData_en = [
     "time": "2026-12-17T14:42:23.000Z"
   },
   {
-    "cat": "Politics",
-    "title": "319 Tihar inmates HIV-positive including 276 IV drug users, RTI reveals",
-    "desc": "Delhi’s prisons reported 345 HIV-positive inmates, including 319 at Tihar; nearly 80% were intravenous drug users. By August, Tihar had diagnosed 140 inmates, including six women, and its ART centre recorded three deaths. Officials said testing was voluntary, while stigma and low awareness hindered uptake. Experts urged counselling, voluntary testing and non-discriminatory care, alongside scrutiny of drug access. RTI data listed 117 bail releases and 90 transfers.",
-    "img": "https://static.toiimg.com/photo/msid-136825598,imgsize-75804.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/india/319-tihar-inmates-hiv-positive-including-276-iv-drug-users-rti-reveals/articleshow/136825307.cms",
-    "time": "2026-12-17T14:41:34.000Z"
-  },
-  {
     "cat": "Business",
     "title": "A.M. Naik, the man who kept L&T independent, dies at 84",
     "desc": "He steered the company through turbulent times, including hostile takeover attempts by Reliance. Among his landmark decisions was the demerger of the cement business, which was transferred to the Aditya Birla Group, helping avert a takeover threat.",
@@ -205,24 +241,6 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/business/Industry/am-naik-the-man-who-kept-lt-independent-dies-at-84/article71823512.ece",
     "time": "2026-12-17T14:33:28.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Nishad puts BJP under pressure; Akhilesh sees an opening: Can NDA pass alliance test ahead of UP elections?",
-    "desc": "The BJP faced an alliance test today after UP minister Sanjay Nishad took to the streets demanding SC reservation for his community. While the government managed to pacify its ally for now, Akhilesh Yadav stepped up his outreach to Nishad voters. With reservation and seat-sharing demands unresolved, challenges remain for the NDA ahead of the 2027 UP elections.",
-    "img": "https://static.toiimg.com/photo/msid-136825109,imgsize-1771869.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/india/nishad-puts-bjp-under-pressure-akhilesh-sees-an-opening-can-nda-pass-alliance-test-ahead-of-up-elections/articleshow/136824325.cms",
-    "time": "2026-12-17T14:31:05.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "Toxic gases, 720 metres to go &amp; fear of another blast: Race against time to rescue trapped Bengal miners",
-    "desc": "Rescue teams continued clearing a toxic-gas-filled tunnel in Asansol on the fourth day of operations. Officials said 720 metres remained, while the death toll reached 36 and 26 workers remained trapped. Australian expert warned another blast could occur, as rescuers restored ventilation damaged by the underground explosion. The government announced compensation, jobs, education and medical assistance for bereaved families, while DNA identification was expedited.",
-    "img": "https://static.toiimg.com/photo/msid-136825220,imgsize-258156.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/india/toxic-gases-720-metres-to-go-fear-of-another-blast-race-against-time-to-rescue-trapped-bengal-miners/articleshow/136824853.cms",
-    "time": "2026-12-17T14:25:18.000Z"
   },
   {
     "cat": "Entertainment",
@@ -277,15 +295,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/never-taken-for-granted-liam-livingstone-retires-from-ipl-with-immediate-effect/articleshow/136823262.cms",
     "time": "2026-12-17T13:22:11.000Z"
-  },
-  {
-    "cat": "Politics",
-    "title": "European leaders hail India-EU trade pact, see gains beyond commerce",
-    "desc": "European leaders welcomed the India-EU pact for connecting commerce with jobs, security cooperation and strategic autonomy. After signing, Prime Minister Modi met EU leaders. The agreement covers two billion people and liberalises trade for 99% of Indian exports and 96% of EU exports. It brings India into Horizon Europe, advances maritime security cooperation and upgrades the Trade and Technology Council. Approval remains pending, with application targeted for summer 2027.",
-    "img": "https://static.toiimg.com/photo/msid-136822798,imgsize-105892.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/india/european-leaders-hail-india-eu-trade-pact-see-gains-beyond-commerce/articleshow/136822092.cms",
-    "time": "2026-12-17T13:03:32.000Z"
   },
   {
     "cat": "Entertainment",
@@ -540,15 +549,6 @@ const newsData_en = [
     "time": "2026-12-17T08:02:24.000Z"
   },
   {
-    "cat": "Sports",
-    "title": "Carey's throw hits umpire Adrian Holdstock during AUS vs NZ 2nd Test",
-    "desc": "Australia wicketkeeper Alex Carey accidentally struck umpire Adrian Holdstock on the lower lip while returning the ball after Devon Conway's dismissal during the second Test against New Zealand. Play briefly stopped as Holdstock received medical attention before resuming. Carey had taken the catch off Scott Boland's bowling to dismiss Conway for 61. The incident happened at Adelaide Oval.",
-    "img": "https://static.toiimg.com/photo/msid-136813249,imgsize-91165.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/watch-alex-careys-throw-hits-umpire-adrian-holdstock-during-aus-vs-nz-2nd-test/articleshow/136812195.cms",
-    "time": "2026-12-17T07:26:15.000Z"
-  },
-  {
     "cat": "Business",
     "title": "What's the gold and silver price outlook on December 17, 2026?",
     "desc": "MCX Gold has remained in a consolidation phase over the past two weeks, as the lack of a clear trend and lower volatility have kept prices moving sideways. If recent lows hold, prices may rise further, maintaining the intermediate-term bullish bias. A breakdown below those lows, however, could revive the bearish trend.",
@@ -583,15 +583,6 @@ const newsData_en = [
     "src": "indiatimes.com",
     "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/he-did-not-show-he-was-sad-ishan-kishan-reveals-what-impressed-him-about-siraj-during-his-absence-from-playing-xi/articleshow/136810703.cms",
     "time": "2026-12-17T05:53:41.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Caught hiding a mobile phone, Sindarov's second Shevchenko issues public apology",
-    "desc": "Kirill Shevchenko, who assisted Javokhir Sindarov during his World Championship campaign against Gukesh, has issued a public apology ahead of his chess comeback. Suspended until October 2026 after concealing a mobile phone during a 2024 tournament, the Romanian Grandmaster cited psychological pressure and personal difficulties while accepting responsibility. He also thanked Sindarov for trusting him during a difficult period.",
-    "img": "https://static.toiimg.com/photo/msid-136810617,imgsize-96281.cms",
-    "src": "indiatimes.com",
-    "url": "https://timesofindia.indiatimes.com/sports/chess/caught-hiding-a-mobile-phone-new-world-chess-champion-javokhir-sindarovs-second-kirill-shevchenko-issues-public-apology/articleshow/136809596.cms",
-    "time": "2026-12-17T05:42:55.000Z"
   },
   {
     "cat": "Entertainment",
@@ -828,15 +819,6 @@ const newsData_en = [
     "time": "2026-12-16T06:40:17.000Z"
   },
   {
-    "cat": "Sports",
-    "title": "Retro jerseys, home-and-away kits mooted for 20th season",
-    "desc": "While franchises such as Royal Challengers Bengaluru, Kolkata Knight Riders and Rajasthan Royals have experimented with different home and away kits in the past, the proposal this time is to make it a uniform practice across all 10 teams for the entire 20th season",
-    "img": "https://th-i.thgim.com/public/sport/cricket/ibi60l/article71821006.ece/alternates/LANDSCAPE_1200/IPLauction.jpg",
-    "src": "thehindu.com",
-    "url": "https://www.thehindu.com/sport/cricket/retro-jerseys-home-and-away-kits-mooted-for-ipls-20th-season/article71820998.ece",
-    "time": "2026-12-16T04:47:32.000Z"
-  },
-  {
     "cat": "Entertainment",
     "title": "Arohanam and avarohanam of a row over ragas",
     "desc": "In the late 70s, the sabha circuit witnessed a clash of the titans between ‘Veena’ Balachander and M. Balamuralikrishna over what constitutes a new raga. Balamuralikrishna even went to the extent filing a defamation suit against Semmangudi Srinivasa Aiyar.",
@@ -898,5 +880,23 @@ const newsData_en = [
     "src": "thehindu.com",
     "url": "https://www.thehindu.com/life-and-style/decoding-the-kitchen-with-data-how-an-iiit-delhi-scientist-is-teaching-ai-to-decode-indian-flavours-and-invent-healthier-recipes/article71794163.ece",
     "time": "2026-12-15T05:39:05.000Z"
+  },
+  {
+    "cat": "Business",
+    "title": "Stock markets pare early gains on elevated domestic inflation reading, weak global trends",
+    "desc": "Retail inflation rose to a more than a two-year high of 6.17% in November on higher food prices, with the reading remaining above the RBI's 6% upper tolerance limit for the second month in a row",
+    "img": "https://th-i.thgim.com/public/incoming/9kovek/article71816599.ece/alternates/LANDSCAPE_1200/4_Union%20budget_Mumbai.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/business/markets/stock-markets-india-us-trade-deal-talks-inflation-december-15-2026/article71816576.ece",
+    "time": "2026-12-15T04:56:32.000Z"
+  },
+  {
+    "cat": "Tech",
+    "title": "Why the world needs a treaty on autonomous weapons, even without a consensus",
+    "desc": "The failure of the Convention on Certain Conventional Weapons to initiate negotiations on a binding treaty on lethal autonomous weapons shows how strategic interests of powerful countries are delaying accountability norms; states must explore alternatives if the CCW fails to act by 2028",
+    "img": "https://th-i.thgim.com/public/incoming/dikccv/article71811698.ece/alternates/LANDSCAPE_1200/AP_UN_Killer_Robots_5_56_.jpg",
+    "src": "thehindu.com",
+    "url": "https://www.thehindu.com/news/international/why-the-world-needs-a-treaty-on-autonomous-weapons-even-without-a-consensus/article71810726.ece",
+    "time": "2026-12-13T19:41:17.000Z"
   }
 ];
