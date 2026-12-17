@@ -1,6 +1,42 @@
 const newsData_hi = [
   {
     "cat": "Sports",
+    "title": "Tamim Iqbal dismisses Mohsin Naqvi's concerns over India's participation in Asia Cup 2027",
+    "desc": "BCB president Tamim Iqbal has expressed confidence in Bangladesh’s preparations to host the Asia Cup 2027. Recently, ACC and PCB chief Mohsin Naqvi questioned whether the Indian team would travel to Bangladesh for the continental...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/tamim-iqbal-dismisses-mohsin-naqvi-s-concerns-over-india-s-participation-in-asia-cup-2027-2026-12-17-1062122",
+    "time": "2026-12-17T08:27:24.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "HI puts viewership numbers forward after Hockey misses automatic Olympic 2032 spot in Brisbane",
+    "desc": "India’s growing audience for hockey could become a significant factor in the sport’s attempt to secure a place at the Olympic Games 2032. On Thursday, December 17, Hockey India presented viewership figures of more than...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/hi-puts-viewership-numbers-forward-after-hockey-misses-automatic-olympic-2032-spot-in-brisbane-2026-12-17-1062118",
+    "time": "2026-12-17T07:42:45.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Will Bangladesh's Nahid Rana be allowed to play in IPL 2027 after Rajasthan Royals' Rs 15 crore buy?",
+    "desc": "Rajasthan Royals broke the bank to sign Bangladesh pacer Nahid Rana in the IPL 2027 mini-auction. They arrived in Goa with a purse of Rs 27.05 crore and spent more than half on getting Rana,...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/will-bangladesh-s-nahid-rana-be-allowed-to-play-in-ipl-2027-after-rajasthan-royals-rs-15-crore-buy-2026-12-17-1062113",
+    "time": "2026-12-17T06:56:23.000Z"
+  },
+  {
+    "cat": "Sports",
+    "title": "Yashasvi Jaiswal commits to Rajasthan Royals for IPL 2027, Kumar Sangakkara confirms",
+    "desc": "Rajasthan Royals head coach Kumar Sangakkara confirmed that star opener Yashasvi Jaiswal was exploring other franchises for IPL 2027, but eventually decided to continue his association with the inaugural champions. Ahead of the retention deadline...",
+    "img": "",
+    "src": "indiatvnews.com",
+    "url": "https://www.indiatvnews.com/sports/cricket/yashasvi-jaiswal-commits-to-rajasthan-royals-for-ipl-2027-kumar-sangakkara-confirms-2026-12-17-1062108",
+    "time": "2026-12-17T06:25:14.000Z"
+  },
+  {
+    "cat": "Sports",
     "title": "MI assessed Matheesha Pathirana in Mumbai before spending Rs 28 crore in auction, owner Akash Ambani reveals",
     "desc": "Mumbai Indians broke the bank for Matheesha Pathirana in the IPL 2027 mini-auction in Goa. They arrived at the auction with Rs 30.25 crore and, out of this budget, the five-time champions spent Rs 28...",
     "img": "",
@@ -52,41 +88,5 @@ const newsData_hi = [
     "src": "indiatvnews.com",
     "url": "https://www.indiatvnews.com/sports/cricket/sonny-baker-becomes-most-expensive-england-cricketer-in-ipl-history-dc-buy-pacer-for-24-crore-2026-12-16-1062051",
     "time": "2026-12-16T12:29:09.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Vinesh Phogat's National Championship hopes end after shocking defeat to Kajal in Haryana trials",
-    "desc": "Indian wrestling star Vinesh Phogat's hopes of competing at the Senior National Wrestling Championships suffered a major setback on Wednesday after she lost to Rohtak's Kajal in the Haryana Senior State Wrestling selection trials. The...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/other/vinesh-phogat-s-national-championship-hopes-end-after-shocking-defeat-to-kajal-in-haryana-trials-2026-12-16-1062042",
-    "time": "2026-12-16T11:28:43.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Who is B Yeshwanth? Sunrisers Hyderabad sign Andhra mystery spinner for staggering Rs 15.25 crore",
-    "desc": "Sunrisers Hyderabad broke the bank to sign Andhra leg-spinner Bailapudi Yeswanth for a staggering Rs 15.25 crore in the IPL 2027 mini-auction. Initially, Royal Challengers Bengaluru and Punjab Kings showed interest in the 21-year-old, before...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/who-is-b-yeshwanth-sunrisers-hyderabad-sign-andhra-mystery-spinner-for-staggering-rs-15-25-crore-2026-12-16-1062040",
-    "time": "2026-12-16T11:15:57.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Who is Siddharth Joon? LSG buy 20-year-old for Rs 19.75 cr, becomes most expensive uncapped cricketer in IPL",
-    "desc": "Lucknow Super Giants broke the bank for uncapped India wicketkeeper-batter Siddharth Joon as the franchise signed the 20-year-old for a whopping Rs 19.75 crore at the IPL 2027 mini-auction in Goa. With that, he became...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/who-is-siddharth-joon-lsg-buy-20-year-old-for-rs-19-75-crore-becomes-most-expensive-uncapped-cricketer-in-ipl-2026-12-16-1062032",
-    "time": "2026-12-16T10:16:08.000Z"
-  },
-  {
-    "cat": "Sports",
-    "title": "Rohit Sharma smacks 37th ODI century, equals David Warner's elite record with stellar show",
-    "desc": "Rohit Sharma continued his brilliance as he smashed yet another century in the second ODI of the ongoing series against Sri Lanka. The two sides met at the M. Chinnaswamy Stadium in Bengaluru for the...",
-    "img": "",
-    "src": "indiatvnews.com",
-    "url": "https://www.indiatvnews.com/sports/cricket/rohit-sharma-smacks-37th-odi-century-dominates-sri-lanka-with-stellar-show-in-bengaluru-2026-12-16-1062030",
-    "time": "2026-12-16T10:07:38.000Z"
   }
 ];
